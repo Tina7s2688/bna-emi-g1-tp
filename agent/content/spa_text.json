@@ -1,0 +1,474 @@
+{
+  "_note": "SPA 文字內容。E 統整、各角色提供；status 為 draft 的段落會在網頁上標示「草稿」。Text for the SPA. Sections with status 'draft' show a Draft badge.",
+  "title": {
+    "zh": "星巴克財務 KPI、收入來源與成本結構",
+    "en": "Starbucks Financial KPIs, Revenue Streams & Cost Structure"
+  },
+  "headline": {
+    "status": "final",
+    "question": {
+      "zh": "Back to Starbucks 有改善北美獲利嗎？",
+      "en": "Has Back to Starbucks improved North America profitability?"
+    }
+  },
+  "subtitle": {
+    "zh": "Daily Grind｜G1｜W12 報告",
+    "en": "Daily Grind | G1 | W12 Presentation"
+  },
+  "opening": {
+    "status": "final",
+    "conclusion": {
+      "zh": "「Back to Starbucks」改革後，北美營業利益率從 FY2025 的低點 11.5% 小幅回升到 FY2026 的 12.0%，但仍遠低於改革前 FY2024 的 19.8%；目前只有一年回升，還不能說獲利已經恢復。",
+      "en": "After \"Back to Starbucks\", North America operating margin rose slightly from its FY2025 low of 11.5% to 12.0% in FY2026, but it is still far below the pre-plan 19.8% in FY2024. With only one year of recovery, it is too early to say profitability has returned."
+    },
+    "scope": {
+      "zh": "資料範圍：星巴克 FY2024–FY2026 三個完整會計年度，數字取自 SEC EDGAR 的 FY2026 年報（10-K）。星巴克在美國上市，不在台灣公開資訊觀測站（MOPS）。全公司數字與北美部門數字分開呈現。",
+      "en": "Scope: Starbucks fiscal years FY2024–FY2026, taken from the FY2026 annual report (10-K) on SEC EDGAR. Starbucks is US-listed and not on Taiwan's MOPS. Company-wide and North America segment figures are shown separately."
+    }
+  },
+  "opening_background": {
+    "status": "final",
+    "zh": "Back to Starbucks 是星巴克提出的營運改革計畫，聚焦門市服務、顧客體驗與門市營運。下圖以北美部門營業利益除以部門營收，觀察 FY2024 至 FY2026 的變化。",
+    "en": "Back to Starbucks is Starbucks' operating plan focused on store service, customer experience and coffeehouse operations. The chart tracks North America segment operating income divided by segment revenue from FY2024 to FY2026."
+  },
+  "opening_chart_event": {
+    "status": "final",
+    "zh": "改革開始",
+    "en": "Plan begins"
+  },
+  "method": {
+    "status": "final",
+    "items": [
+      {
+        "analysis": {
+          "zh": "KPI",
+          "en": "KPI"
+        },
+        "method": {
+          "zh": "比率分析：毛利率、營業利益率",
+          "en": "Ratio analysis: gross margin and operating margin"
+        },
+        "owner": {
+          "zh": "Python 計算",
+          "en": "Calculated in Python"
+        }
+      },
+      {
+        "analysis": {
+          "zh": "成長",
+          "en": "Growth"
+        },
+        "method": {
+          "zh": "水平分析：年增率",
+          "en": "Horizontal analysis: year-over-year growth"
+        },
+        "owner": {
+          "zh": "Python",
+          "en": "Python"
+        }
+      },
+      {
+        "analysis": {
+          "zh": "成本結構",
+          "en": "Cost structure"
+        },
+        "method": {
+          "zh": "共同比分析：各項成本 ÷ 營收",
+          "en": "Common-size analysis: each cost ÷ revenue"
+        },
+        "owner": {
+          "zh": "Python 計算、C 解讀",
+          "en": "Calculated in Python; interpreted by C"
+        }
+      },
+      {
+        "analysis": {
+          "zh": "利益率變化",
+          "en": "Margin change"
+        },
+        "method": {
+          "zh": "差異拆解：各成本占比變動（百分點）",
+          "en": "Variance decomposition: change in each cost share (percentage points)"
+        },
+        "owner": {
+          "zh": "計算，標示【計算】",
+          "en": "Calculated and labeled [Calculation]"
+        }
+      },
+      {
+        "analysis": {
+          "zh": "北美 vs 全公司",
+          "en": "North America vs. company-wide"
+        },
+        "method": {
+          "zh": "部門分析：10-K 附註 17",
+          "en": "Segment analysis: 10-K Note 17"
+        },
+        "owner": {
+          "zh": "B 登錄、A 核對",
+          "en": "Entered by B; checked by A"
+        }
+      },
+      {
+        "analysis": {
+          "zh": "新聞",
+          "en": "News"
+        },
+        "method": {
+          "zh": "五步分析，事實與解讀分開，對照 10-K",
+          "en": "Five-step analysis; facts and interpretations separated and checked against the 10-K"
+        },
+        "owner": {
+          "zh": "AI 起草、D 逐句複核",
+          "en": "Drafted by AI; reviewed sentence by sentence by D"
+        }
+      },
+      {
+        "analysis": {
+          "zh": "商業模式",
+          "en": "Business model"
+        },
+        "method": {
+          "zh": "BMC 九宮格",
+          "en": "Nine-block BMC"
+        },
+        "owner": {
+          "zh": "D 撰寫",
+          "en": "Written by D"
+        }
+      }
+    ],
+    "note": {
+      "zh": "AI 只寫程式和起草文字；數字來自 SEC、由 Python 計算並由組員核對；結論由組員判斷。",
+      "en": "AI was used only to write code and draft text. Figures come from SEC filings, are calculated in Python and checked by team members; the team makes the conclusions."
+    }
+  },
+  "tests": {
+    "status": "final",
+    "items": [
+      {
+        "error": {
+          "zh": "抓錯會計科目",
+          "en": "Wrong accounting line item"
+        },
+        "example": {
+          "zh": "成本加總少 64.6 億美元（SEC API 無門市營運費用科目、誤用附註人事費用）",
+          "en": "Costs were short by USD 6.46 billion (the SEC API lacked a coffeehouse operating expense tag, and a note-level labor expense was used by mistake)."
+        },
+        "check": {
+          "zh": "成本加總檢查＋自動對照 10-K（check_10k.py）",
+          "en": "Cost-sum check plus automatic 10-K comparison (check_10k.py)"
+        },
+        "result": {
+          "zh": "54 格 53 格相符、0 格不符",
+          "en": "53 of 54 cells match; 0 mismatches"
+        }
+      },
+      {
+        "error": {
+          "zh": "金額單位換錯",
+          "en": "Wrong amount conversion"
+        },
+        "example": {
+          "zh": "把 $300 million 寫成「3 億美元」",
+          "en": "Rendering $300 million as '3 hundred million US dollars' in Chinese."
+        },
+        "check": {
+          "zh": "億／萬金額比對檢查",
+          "en": "Amount comparison check for hundred-million and ten-thousand units"
+        },
+        "result": {
+          "zh": "已能自動抓到",
+          "en": "The check can now catch it automatically"
+        }
+      },
+      {
+        "error": {
+          "zh": "用語翻錯",
+          "en": "Mistranslated terminology"
+        },
+        "example": {
+          "zh": "operating income 譯成「營業收入」",
+          "en": "Translating operating income as revenue."
+        },
+        "check": {
+          "zh": "用語對照表",
+          "en": "Terminology glossary"
+        },
+        "result": {
+          "zh": "已修正",
+          "en": "Corrected"
+        }
+      },
+      {
+        "error": {
+          "zh": "混淆期間",
+          "en": "Mixed reporting periods"
+        },
+        "example": {
+          "zh": "第四季與全年數字混用",
+          "en": "Mixing fourth-quarter and full-year figures."
+        },
+        "check": {
+          "zh": "期間檢查：每個數字須寫明期間",
+          "en": "Period check: every figure must state its period"
+        },
+        "result": {
+          "zh": "已加入 prompt v3",
+          "en": "Added to prompt v3"
+        }
+      },
+      {
+        "error": {
+          "zh": "把計算值當原文",
+          "en": "Treating a calculated value as a reported figure"
+        },
+        "example": {
+          "zh": "自己算的比例當成公司揭露",
+          "en": "Presenting a self-calculated ratio as company-reported."
+        },
+        "check": {
+          "zh": "「計算」標籤檢查",
+          "en": "[Calculation] label check"
+        },
+        "result": {
+          "zh": "已加入",
+          "en": "Added"
+        }
+      },
+      {
+        "error": {
+          "zh": "檢查本身失效",
+          "en": "The check itself fails"
+        },
+        "example": {
+          "zh": "檢查永遠顯示通過",
+          "en": "A check that always reports success."
+        },
+        "check": {
+          "zh": "負向測試：故意改錯數字",
+          "en": "Negative test: deliberately alter a figure"
+        },
+        "result": {
+          "zh": "有抓到",
+          "en": "Detected"
+        }
+      },
+      {
+        "error": {
+          "zh": "解讀超出原文",
+          "en": "Interpretation goes beyond the source"
+        },
+        "example": {
+          "zh": "新聞推論寫成事實",
+          "en": "Presenting a news inference as fact."
+        },
+        "check": {
+          "zh": "B 獨立抽查、D 逐句複核",
+          "en": "Independent spot-check by B and sentence-by-sentence review by D"
+        },
+        "result": {
+          "zh": "6 個數字一致；N1–N3 已修正",
+          "en": "All 6 figures agree; N1–N3 were corrected"
+        }
+      }
+    ],
+    "conclusion": {
+      "zh": "我們建的是套在 AI 外面的 harness：給資料、定步驟、檢查輸出、留紀錄，最後由人把關。",
+      "en": "We built a harness around AI: provide data, define steps, check outputs, keep records, and leave final review to people."
+    }
+  },
+  "automation": {
+    "status": "final",
+    "items": [
+      {
+        "step": {
+          "zh": "GitHub Actions 定期觸發",
+          "en": "GitHub Actions scheduled trigger"
+        },
+        "state": "next"
+      },
+      {
+        "step": {
+          "zh": "run_all.py 串起流程：抓 SEC 資料並計算 KPI",
+          "en": "run_all.py orchestrates SEC data retrieval and KPI calculation"
+        },
+        "state": "next"
+      },
+      {
+        "step": {
+          "zh": "parse_segments.py 自動解析北美部門數字，取代人工登錄",
+          "en": "parse_segments.py automatically parses North America segment figures, replacing manual entry"
+        },
+        "state": "next"
+      },
+      {
+        "step": {
+          "zh": "check_10k.py 自動對照 10-K，不符就停止",
+          "en": "check_10k.py compares figures with the 10-K and stops on mismatches"
+        },
+        "state": "complete"
+      },
+      {
+        "step": {
+          "zh": "discover_sec_news.py 自動尋找新的 8-K 新聞",
+          "en": "discover_sec_news.py automatically finds new 8-K news"
+        },
+        "state": "next"
+      },
+      {
+        "step": {
+          "zh": "Gemini 新聞分析，再由 Python 檢查",
+          "en": "Gemini analyzes news, followed by Python checks"
+        },
+        "state": "next"
+      },
+      {
+        "step": {
+          "zh": "組員複核新聞與結論",
+          "en": "Team members review the news and conclusions"
+        },
+        "state": "human"
+      },
+      {
+        "step": {
+          "zh": "build_spa.py 產生新一期網頁",
+          "en": "build_spa.py generates the next issue's webpage"
+        },
+        "state": "complete"
+      },
+      {
+        "step": {
+          "zh": "發布新一期網頁",
+          "en": "Publish the new issue's webpage"
+        },
+        "state": "next"
+      }
+    ]
+  },
+  "next_steps": {
+    "status": "final",
+    "items": [
+      {
+        "zh": "每期使用獨立資料夾，例如 periods/2026-W12/，讓各期可比較且不互相覆蓋。",
+        "en": "Use a separate folder for each period, such as periods/2026-W12/, so issues can be compared without overwriting one another."
+      },
+      {
+        "zh": "累積多期資料後，再評估 RAG（先檢索相關檔案，再讓 AI 回答）。",
+        "en": "After collecting multiple periods, evaluate RAG (retrieve relevant files before asking AI to answer)."
+      },
+      {
+        "zh": "FY2027 追蹤指標：門市營運費用占比、北美營業利益率。",
+        "en": "FY2027 tracking metrics: coffeehouse operating expenses as a share of revenue and North America operating margin."
+      }
+    ]
+  },
+  "workflow": {
+    "status": "final",
+    "steps": [
+      {
+        "zh": "Python 從 SEC EDGAR 抓取星巴克申報資料（自動）",
+        "en": "Python fetches Starbucks filings from SEC EDGAR (automated)"
+      },
+      {
+        "zh": "Python 計算營收成長、毛利率、營業利益率與成本占比（自動）",
+        "en": "Python calculates revenue growth, margins and cost ratios (automated)"
+      },
+      {
+        "zh": "組員從年報登錄北美部門數字並雙人核對（人工）",
+        "en": "Members enter North America segment figures from the 10-K and double-check them (manual)"
+      },
+      {
+        "zh": "Gemini 對新聞做五步分析，Python 檢查數字與標籤（自動）",
+        "en": "Gemini runs a five-step news analysis; Python checks numbers and labels (automated)"
+      },
+      {
+        "zh": "組員檢查 AI 解讀並連結到 RS、CS 與 BMC（人工）",
+        "en": "Members review AI interpretations and link them to RS, CS and the BMC (manual)"
+      }
+    ]
+  },
+  "verification": {
+    "status": "final",
+    "items": [
+      {
+        "zh": "第一次產生 KPI 表時，成本科目加總比營業費用合計少約 64.6 億美元：SEC API 沒有「門市營運費用」科目，且誤用了屬於附註細項的人事費用。修正為推算值並標示待核對。",
+        "en": "The first KPI run was about USD 6.46 billion short of total operating expenses: the SEC API has no 'store operating expenses' tag, and a note-level labor expense had been included. Fixed by deriving the line and flagging it for checking."
+      },
+      {
+        "zh": "AI 新聞分析曾把「$300 million」寫成「3 億美元」、把 operating income 譯成「營業收入」。已加入金額比對檢查與用語對照表。",
+        "en": "The AI analysis converted '$300 million' to 「3 億美元」 and mistranslated operating income. Added an amount-matching check and a terminology glossary."
+      },
+      {
+        "zh": "KPI 表自動對照 10-K 損益表：54 格中 53 格相符、0 格不符（FY2024 年增率刻意留空）。並確認兩個疑點：推算的門市營運費用等於 10-K 的 Coffeehouse operating expenses；每年 2.5–3 億美元差額正好是權益法投資收益。",
+        "en": "Automatic check of the KPI table against the 10-K income statement: 53 of 54 cells match, 0 mismatch (FY2024 growth is blank on purpose). It also settled two questions: the derived store operating expenses equal the 10-K's coffeehouse operating expenses, and the yearly USD 250–300 million gap is exactly income from equity investees."
+      },
+      {
+        "zh": "B 獨立抽查（由 AI 工具 Codex 執行）：不使用我們的程式，直接讀 10-K 原文，抽查 6 個數字並重算毛利率，全部一致。北美部門數字由 B 從年報登錄，A 對照 SEC 財報新聞稿，6 個數字全部相符。（C 複查待補）",
+        "en": "B's independent spot-check (run with the AI tool Codex): read the 10-K directly without our script, checked 6 figures and recomputed gross margin; all agree. B entered the North America figures from the 10-K and A checked all 6 against the SEC earnings releases. (C's re-check to be added)"
+      }
+    ]
+  },
+  "rs": {
+    "status": "final",
+    "conclusion": {
+      "zh": "星巴克的收入以自營門市為主（FY2026 占全公司 81.6%、占北美 91.2%），北美部門占全公司營收 76.2%。FY2026 北美營收 +5.6%，主要來自自營門市（+6.3%）；北美授權收入連兩年下降，國際部門因中國業務改為授權合資模式而下降 13.8%。",
+      "en": "Starbucks earns most of its revenue from company-operated stores (81.6% of the total and 91.2% of North America in FY2026), and North America is 76.2% of total revenue. FY2026 North America revenue grew 5.6%, mainly from company-operated stores (+6.3%); NA licensed revenue fell for two years, and International fell 13.8% after China moved to a licensed joint venture model."
+    },
+    "interpretation": {
+      "zh": "北美自營門市減少 116 家（11,018 → 10,902），營收仍成長，成長來自既有門市的銷售：FY2026 第四季北美同店銷售 +7.9%（客單價 +5.0%、交易量 +2.7%）。（C 的解讀）",
+      "en": "NA company-operated stores fell by 116 (11,018 → 10,902) while revenue still grew, so growth came from existing stores: Q4 FY2026 NA comparable sales +7.9% (ticket +5.0%, transactions +2.7%). (C's interpretation)"
+    }
+  },
+  "cs": {
+    "status": "final",
+    "conclusion": {
+      "zh": "最大成本是門市營運費用（約占營收 45%）與產品與配送成本（約 32%）。在北美，門市營運費用占北美營收由 FY2024 的 46.2% 升到 FY2025 的 51.0%、FY2026 的 51.5%；重組與減損在 FY2025、FY2026 分別占北美營收 2.4% 與 1.7%。",
+      "en": "The largest costs are coffeehouse operating expenses (about 45% of revenue) and product and distribution costs (about 32%). In North America, coffeehouse operating expenses rose from 46.2% of NA revenue in FY2024 to 51.0% in FY2025 and 51.5% in FY2026; restructuring and impairments were 2.4% and 1.7% of NA revenue in FY2025 and FY2026."
+    },
+    "interpretation": {
+      "zh": "北美營業利益率 19.8% → 11.5% → 12.0%。公司說明 FY2025 下降與重組成本、人力時數投入、通膨有關，FY2026 回升來自重組成本降低與銷售槓桿。【計算】FY2025 → FY2026，北美重組與減損占比 −0.7 個百分點、一般及行政 −0.5、折舊攤銷與其他營業費用各 −0.2，但產品與配送成本 +0.8、門市營運費用 +0.4：回升來自重組與管理成本下降，門市成本占比仍在上升。",
+      "en": "NA operating margin went 19.8% → 11.5% → 12.0%. The company links the FY2025 drop to restructuring costs, labor-hour investments and inflation, and the FY2026 recovery to lower restructuring costs and sales leverage. [Calculation] From FY2025 to FY2026, NA restructuring fell 0.7 pp of revenue, G&A 0.5 pp, and D&A and other operating expenses 0.2 pp each, while product and distribution rose 0.8 pp and coffeehouse operating expenses 0.4 pp: the recovery came from lower restructuring and overhead, while store costs kept rising."
+    }
+  },
+  "news_bmc": {
+    "status": "final",
+    "intro": {
+      "zh": "以下新聞由 Agent 先做 AI 分析，再由 D 對照原文逐句複核修正；展開每則下方的清單，可看到組員修正了 AI 哪些地方。「組員解讀」是推論，不是事實；同時發生不代表已證明因果。",
+      "en": "The Agent drafted each analysis with AI; D then checked every sentence against the source and corrected it. Open the list under each item to see what the team corrected. 'Team interpretation' is inference, not fact; co-occurrence does not prove causation."
+    }
+  },
+  "conclusion": {
+    "status": "final",
+    "meaning": {
+      "zh": "星巴克北美的商業模式靠自營門市賺錢，也承擔門市的全部成本。改革先付出關店與人力成本（FY2025），FY2026 營收回升、重組成本減少，但門市營運費用占比仍在上升。要判斷改革是否成功，需要再觀察 FY2027 門市成本與利益率能否持續改善。",
+      "en": "Starbucks North America earns its money from company-operated stores and carries all their costs. The plan first paid for closures and labor (FY2025); in FY2026 revenue recovered and restructuring costs fell, but store operating costs kept rising as a share of revenue. Judging success requires watching whether store costs and margins keep improving in FY2027."
+    },
+    "limits": [
+      {
+        "zh": "毛利率為計算值（總營收 − 產品與配送成本）÷ 總營收，非官方揭露。",
+        "en": "Gross margin is calculated: (revenue − product and distribution costs) ÷ revenue; not officially reported."
+      },
+      {
+        "zh": "門市營運費用為推算值，已確認等於 10-K 的 Coffeehouse operating expenses。",
+        "en": "Store operating expenses are derived; confirmed equal to the 10-K line \"Coffeehouse operating expenses\"."
+      },
+      {
+        "zh": "FY2024 營收年增率留空，因 FY2023 營收不在 FY2026 年報中。",
+        "en": "FY2024 revenue growth is blank because FY2023 revenue is not in the FY2026 10-K."
+      },
+      {
+        "zh": "北美部門數字包含自營與授權門市，公司未拆開利潤，不可當成自營門市的利潤。",
+        "en": "North America segment figures include company-operated and licensed stores; the company does not split profit, so they are not company-operated-only results."
+      },
+      {
+        "zh": "只有一年回升，無法分辨是策略效果，還是重組成本減少的一次性影響。",
+        "en": "With one year of recovery, we cannot separate the plan's effect from a one-off drop in restructuring costs."
+      }
+    ],
+    "ai_disclosure": {
+      "zh": "AI 使用揭露：約 65–70%。估算方式：依 13 個工作檔案開頭的「AI 使用」自述，AI 參與程度為「高」（AI 產生主要內容或執行檢查）的有 9 個（約 69%）；這是按檔案數量估算，不是工時或字數比例。整理由 Codex 協助。AI 用於：抓取與計算財報數字的 Agent 程式、新聞分析草稿、抽查、BMC 與 RS/CS 起草；所有數字均對照 SEC 原文，新聞分析經 D 逐句複核。",
+      "en": "AI use disclosure: about 65–70%. Method: based on the \"AI use\" line in 13 working files, 9 have high AI involvement (AI produced the main content or ran the check), about 69%; this counts files, not hours or words. Compiled with help from Codex. AI was used for the Agent code that fetches and calculates figures, news-analysis drafts, the spot-check, and drafting the BMC and RS/CS. All figures were checked against SEC filings, and D reviewed the news analyses sentence by sentence."
+    }
+  }
+}

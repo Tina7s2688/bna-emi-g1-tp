@@ -1,0 +1,55 @@
+﻿Metric,Period,Unit,agent_value,filing_value,Match,How
+Total net revenues,FY2024,USD millions,36176.2,36176.2,Y,10-K income statement figure
+Total net revenues,FY2025,USD millions,37184.4,37184.4,Y,10-K income statement figure
+Total net revenues,FY2026,USD millions,37910.6,37910.6,Y,10-K income statement figure
+Product and distribution costs,FY2024,USD millions,11180.6,11180.6,Y,10-K income statement figure
+Product and distribution costs,FY2025,USD millions,11658.2,11658.2,Y,10-K income statement figure
+Product and distribution costs,FY2026,USD millions,12235.2,12235.2,Y,10-K income statement figure
+Other operating expenses,FY2024,USD millions,565.6,565.6,Y,10-K income statement figure
+Other operating expenses,FY2025,USD millions,584.6,584.6,Y,10-K income statement figure
+Other operating expenses,FY2026,USD millions,544.5,544.5,Y,10-K income statement figure
+Depreciation and amortization,FY2024,USD millions,1512.6,1512.6,Y,10-K income statement figure
+Depreciation and amortization,FY2025,USD millions,1684.7,1684.7,Y,10-K income statement figure
+Depreciation and amortization,FY2026,USD millions,1483.3,1483.3,Y,10-K income statement figure
+General and administrative expenses,FY2024,USD millions,2523.3,2523.3,Y,10-K income statement figure
+General and administrative expenses,FY2025,USD millions,2617.2,2617.2,Y,10-K income statement figure
+General and administrative expenses,FY2026,USD millions,2372.9,2372.9,Y,10-K income statement figure
+Restructuring and impairments,FY2024,USD millions,0.0,0.0,Y,10-K income statement figure
+Restructuring and impairments,FY2025,USD millions,892.0,892.0,Y,10-K income statement figure
+Restructuring and impairments,FY2026,USD millions,688.6,688.6,Y,10-K income statement figure
+Total operating expenses,FY2024,USD millions,31068.6,31068.6,Y,10-K income statement figure
+Total operating expenses,FY2025,USD millions,34495.6,34495.6,Y,10-K income statement figure
+Total operating expenses,FY2026,USD millions,34514.3,34514.3,Y,10-K income statement figure
+Operating income,FY2024,USD millions,5408.8,5408.8,Y,10-K income statement figure
+Operating income,FY2025,USD millions,2936.6,2936.6,Y,10-K income statement figure
+Operating income,FY2026,USD millions,3691.1,3691.1,Y,10-K income statement figure
+Store operating expenses (derived),FY2024,USD millions,15286.5,15286.5,Y,10-K income statement figure
+Store operating expenses (derived),FY2025,USD millions,17058.9,17058.9,Y,10-K income statement figure
+Store operating expenses (derived),FY2026,USD millions,17189.8,17189.8,Y,10-K income statement figure
+Revenue growth,FY2024,%,,,N/A (blank on purpose),Recomputed from 10-K figures with the same formula
+Gross margin,FY2024,%,69.09,69.09,Y,Recomputed from 10-K figures with the same formula
+Operating margin,FY2024,%,14.95,14.95,Y,Recomputed from 10-K figures with the same formula
+Product and distribution costs % of revenue,FY2024,%,30.91,30.91,Y,Recomputed from 10-K figures with the same formula
+Other operating expenses % of revenue,FY2024,%,1.56,1.56,Y,Recomputed from 10-K figures with the same formula
+Depreciation and amortization % of revenue,FY2024,%,4.18,4.18,Y,Recomputed from 10-K figures with the same formula
+General and administrative expenses % of revenue,FY2024,%,6.98,6.98,Y,Recomputed from 10-K figures with the same formula
+Restructuring and impairments % of revenue,FY2024,%,0.0,0.0,Y,Recomputed from 10-K figures with the same formula
+Store operating expenses (derived) % of revenue,FY2024,%,42.26,42.26,Y,Recomputed from 10-K figures with the same formula
+Revenue growth,FY2025,%,2.79,2.79,Y,Recomputed from 10-K figures with the same formula
+Gross margin,FY2025,%,68.65,68.65,Y,Recomputed from 10-K figures with the same formula
+Operating margin,FY2025,%,7.9,7.9,Y,Recomputed from 10-K figures with the same formula
+Product and distribution costs % of revenue,FY2025,%,31.35,31.35,Y,Recomputed from 10-K figures with the same formula
+Other operating expenses % of revenue,FY2025,%,1.57,1.57,Y,Recomputed from 10-K figures with the same formula
+Depreciation and amortization % of revenue,FY2025,%,4.53,4.53,Y,Recomputed from 10-K figures with the same formula
+General and administrative expenses % of revenue,FY2025,%,7.04,7.04,Y,Recomputed from 10-K figures with the same formula
+Restructuring and impairments % of revenue,FY2025,%,2.4,2.4,Y,Recomputed from 10-K figures with the same formula
+Store operating expenses (derived) % of revenue,FY2025,%,45.88,45.88,Y,Recomputed from 10-K figures with the same formula
+Revenue growth,FY2026,%,1.95,1.95,Y,Recomputed from 10-K figures with the same formula
+Gross margin,FY2026,%,67.73,67.73,Y,Recomputed from 10-K figures with the same formula
+Operating margin,FY2026,%,9.74,9.74,Y,Recomputed from 10-K figures with the same formula
+Product and distribution costs % of revenue,FY2026,%,32.27,32.27,Y,Recomputed from 10-K figures with the same formula
+Other operating expenses % of revenue,FY2026,%,1.44,1.44,Y,Recomputed from 10-K figures with the same formula
+Depreciation and amortization % of revenue,FY2026,%,3.91,3.91,Y,Recomputed from 10-K figures with the same formula
+General and administrative expenses % of revenue,FY2026,%,6.26,6.26,Y,Recomputed from 10-K figures with the same formula
+Restructuring and impairments % of revenue,FY2026,%,1.82,1.82,Y,Recomputed from 10-K figures with the same formula
+Store operating expenses (derived) % of revenue,FY2026,%,45.34,45.34,Y,Recomputed from 10-K figures with the same formula

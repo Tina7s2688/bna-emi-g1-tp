@@ -1,0 +1,8 @@
+agent/.env
+.env
+__pycache__/
+agent/data/gdelt_cache/
+agent/data/raw/
+agent/data/news_text/
+_private_billing_evidence/
+N1.txt

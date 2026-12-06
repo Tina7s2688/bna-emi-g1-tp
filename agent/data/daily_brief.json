@@ -1,0 +1,188 @@
+{
+ "run": "2026-12-05 06:01 UTC",
+ "date": "2026-12-05",
+ "stale": false,
+ "headlines": [
+  {
+   "title": "Starbucks Stock Yields 2 . 3 %. Here How Much $10 , 000 Invested Pays in 2027 , Even Without Another Raise .",
+   "url": "https://www.fool.com/investing/2026/12/04/starbucks-yields-23-heres-how-much-10000-invested-pays-2027/",
+   "domain": "fool.com",
+   "date": "20261204",
+   "tags": [
+    "earnings"
+   ]
+  },
+  {
+   "title": "Starbucks Workers United : Raging Against the Coffee Machine !",
+   "url": "https://wibailoutpeople.org/2026/12/03/starbucks-workers-united-raging-against-the-coffee-machine/",
+   "domain": "wibailoutpeople.org",
+   "date": "20261204",
+   "tags": [
+    "labor"
+   ]
+  },
+  {
+   "title": "Starbucks wants signs at Pizza Hut Rom Valley Way Romford",
+   "url": "https://www.romfordrecorder.co.uk/news/26779522.starbucks-wants-signs-pizza-hut-rom-valley-way-romford/",
+   "domain": "romfordrecorder.co.uk",
+   "date": "20261202",
+   "tags": []
+  },
+  {
+   "title": "Starbucks launches 5 new Christmas favourite drinks in united kingdom",
+   "url": "https://www.westerntelegraph.co.uk/news/national/uk-today/26779711.starbucks-launches-5-new-christmas-favourite-drinks-uk/",
+   "domain": "westerntelegraph.co.uk",
+   "date": "20261201",
+   "tags": [
+    "menu"
+   ]
+  },
+  {
+   "title": "Coca - Cola vs . Starbucks : Two Iconic Brands , but One Generates Nearly 6 Times More Profit . Which Stock Wins in 2027 ?",
+   "url": "https://www.fool.com/coverage/better-buy/2026/11/29/coca-cola-vs-starbucks-two-iconic-brands-but-one-generates-nearly-6-times-more-profit-which-stock-wins-in-2027/",
+   "domain": "fool.com",
+   "date": "20261130",
+   "tags": [
+    "earnings"
+   ]
+  },
+  {
+   "title": "Starbucks ( SBUX ) Reported Earnings on Oct . 29 . Here What a $10 , 000 Investment Could Be Worth by the End of 2027 .",
+   "url": "https://www.fool.com/investing/2026/11/29/starbucks-sbux-reported-earnings-on-oct-29-heres-w/",
+   "domain": "fool.com",
+   "date": "20261129",
+   "tags": [
+    "earnings"
+   ]
+  },
+  {
+   "title": "Starbucks selling Japan stores : price , timeline and what comes next",
+   "url": "https://www.lehighvalleylive.com/business/2026/11/starbucks-may-be-walking-away-from-japan-and-it-could-be-worth-billions.html",
+   "domain": "lehighvalleylive.com",
+   "date": "20261129",
+   "tags": [
+    "intl"
+   ]
+  }
+ ],
+ "tags": [
+  {
+   "tag": "earnings",
+   "count": 3,
+   "share": 0.429,
+   "base": 0.06,
+   "bmc": [
+    "revenue_streams"
+   ],
+   "pestel": "E"
+  },
+  {
+   "tag": "closures",
+   "count": 0,
+   "share": 0.0,
+   "base": 0.045,
+   "bmc": [
+    "cost_structure",
+    "key_resources"
+   ],
+   "pestel": "E"
+  },
+  {
+   "tag": "labor",
+   "count": 1,
+   "share": 0.143,
+   "base": 0.249,
+   "bmc": [
+    "key_resources",
+    "cost_structure"
+   ],
+   "pestel": "S"
+  },
+  {
+   "tag": "menu",
+   "count": 1,
+   "share": 0.143,
+   "base": 0.288,
+   "bmc": [
+    "value_propositions"
+   ],
+   "pestel": "S"
+  },
+  {
+   "tag": "digital",
+   "count": 0,
+   "share": 0.0,
+   "base": 0.041,
+   "bmc": [
+    "channels",
+    "customer_relationships"
+   ],
+   "pestel": "T"
+  },
+  {
+   "tag": "intl",
+   "count": 1,
+   "share": 0.143,
+   "base": 0.059,
+   "bmc": [
+    "key_partners"
+   ],
+   "pestel": "P"
+  },
+  {
+   "tag": "strategy",
+   "count": 0,
+   "share": 0.0,
+   "base": 0.093,
+   "bmc": [
+    "key_activities"
+   ],
+   "pestel": ""
+  }
+ ],
+ "ai": {
+  "stance": "mixed",
+  "summary_en": "Recent reports highlight Starbucks' ongoing financial struggles compared to peers and labor tensions, while the company continues to expand its physical footprint and product offerings globally.",
+  "summary_zh": "近期報導凸顯星巴克相較於同業的財務困境與勞資緊張，同時該公司仍持續擴張全球實體據點與產品線。",
+  "points": [
+   {
+    "en": "Starbucks faces significant profitability challenges compared to other iconic brands like Coca-Cola.",
+    "zh": "相較於可口可樂等標誌性品牌，星巴克面臨顯著的獲利挑戰。",
+    "headlines": [
+     5
+    ],
+    "bmc": [
+     "cost_structure",
+     "revenue_streams"
+    ]
+   },
+   {
+    "en": "Labor relations remain strained as Starbucks Workers United continues to challenge company operations.",
+    "zh": "隨著星巴克工會持續挑戰公司營運，勞資關係依然緊張。",
+    "headlines": [
+     2
+    ],
+    "bmc": [
+     "key_activities",
+     "key_resources"
+    ]
+   },
+   {
+    "en": "The company continues to pursue growth through new store signage, product launches, and strategic asset divestitures in Japan.",
+    "zh": "公司持續透過新招牌、產品發布及日本資產處分等策略追求成長。",
+    "headlines": [
+     3,
+     4,
+     7
+    ],
+    "bmc": [
+     "channels",
+     "value_propositions",
+     "key_resources"
+    ]
+   }
+  ]
+ },
+ "check": [],
+ "model": "gemini-3.1-flash-lite"
+}

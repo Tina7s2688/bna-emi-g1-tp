@@ -1,0 +1,69 @@
+{
+ "summary": "Starbucks' value chain centers on a complex supply chain and coffeehouse operations, with the company focusing on improving forecasting, logistics, and production capabilities.",
+ "points": [
+  {
+   "text": "Starbucks' value chain activities include sourcing, procuring, manufacturing, warehousing, and transporting products for both company-operated and licensed coffeehouses. [E076]",
+   "type": "fact",
+   "evidence": [
+    "E076"
+   ],
+   "quote": "sourcing, procuring, manufacturing, warehousing, and transportation of products",
+   "bmc_blocks": [
+    "key_activities",
+    "key_resources"
+   ],
+   "check": "pass",
+   "problems": []
+  },
+  {
+   "text": "The company identifies the ability to scale and improve forecasting, planning, production, and logistics management as a critical component of its supply chain operations. [E005]",
+   "type": "fact",
+   "evidence": [
+    "E005"
+   ],
+   "quote": "ability to scale and improve our forecasting, planning, production, and logistics management",
+   "bmc_blocks": [
+    "key_activities",
+    "key_partners"
+   ],
+   "check": "pass",
+   "problems": []
+  },
+  {
+   "text": "Product and distribution costs, which include raw materials, packaging, and supply chain operational costs, represent a significant portion of the company's financial structure. [E076]",
+   "type": "fact",
+   "evidence": [
+    "E076"
+   ],
+   "quote": "Product and distribution costs primarily include expenses related to raw materials, purchased goods, packaging, delivery, and tariff impacts",
+   "bmc_blocks": [
+    "cost_structure"
+   ],
+   "check": "pass",
+   "problems": []
+  }
+ ],
+ "not_enough_evidence": [
+  "The provided evidence does not explicitly detail which specific value-chain activities are being changed by the 'Back to Starbucks' plan, only that the company aims to improve its existing supply chain management capabilities generally. There is also no evidence naming specific competitors to compare value-chain activities against."
+ ],
+ "section": "value_chain",
+ "owner": "C",
+ "title": "Value chain",
+ "model": "gemini-3.1-flash-lite",
+ "playbook": "playbook-v1",
+ "status": "ai_draft",
+ "evidence_ids": [
+  "E004",
+  "E005",
+  "E007",
+  "E008",
+  "E012",
+  "E076",
+  "E077",
+  "E078",
+  "E079",
+  "E080",
+  "E081",
+  "E082"
+ ]
+}

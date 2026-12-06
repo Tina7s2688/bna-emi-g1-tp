@@ -1,0 +1,266 @@
+{
+  "_note": "D 複核後的新聞分析。網頁使用這份；AI 原稿保留在 data/news_analysis.json 供比較。數字皆經 A 對照 SEC 原文。Team-reviewed news analyses (by D). The SPA uses these; the AI drafts stay in data/news_analysis.json for comparison. Figures checked by A against SEC sources.",
+  "reviewed_by": "D",
+  "checked_by": "A",
+  "reviewed_at": "2026-11-23",
+  "items": {
+    "N1": {
+      "status": "reviewed",
+      "basis": {
+        "zh": "依 D 提供的文章摘錄",
+        "en": "Based on an excerpt provided by D"
+      },
+      "result": {
+        "summary": {
+          "zh": "星巴克執行長信件表示，2026 年 11 月 5 日的假期新品上市日，是美國自營門市史上單日銷售最高的一天。FY2026 第四季北美營收為 $7.3 billion，北美部門營業利益率為 12.3%。",
+          "en": "Starbucks' CEO letter says the November 5, 2026 holiday launch was the highest U.S. company-operated sales day ever. In Q4 FY2026, North America revenue was $7.3 billion and the North America segment operating margin was 12.3%."
+        },
+        "steps": {
+          "fact": {
+            "label": "source_fact",
+            "zh": "公司說法（文章引述執行長信件）：11 月 5 日假期新品上市日是美國自營門市史上單日銷售最高，當天假期飲品占飲品銷量超過三分之一。",
+            "en": "Company statement (CEO letter, cited by the article): the November 5 holiday launch was the highest U.S. company-operated sales day ever, and holiday drinks were more than one in three beverages sold that day."
+          },
+          "relevance": {
+            "label": "source_fact",
+            "zh": "FY2026 第四季北美營收為 $7.3 billion，占全公司當季 $9.1 billion 的大部分；北美部門營業利益率由 Q4 FY2025 的 4.5% 升至 12.3%。",
+            "en": "Q4 FY2026 North America revenue was $7.3 billion of the company's $9.1 billion; the North America segment operating margin rose from 4.5% in Q4 FY2025 to 12.3%."
+          },
+          "mechanism": {
+            "label": "source_fact",
+            "zh": "FY2026 第四季北美營收成長來自自營門市營收：北美 Q4 同店銷售 +7.9%（客單價 +5.0%、交易量 +2.7%）。文章中的 7.7% 是「美國」同店銷售，不是北美。",
+            "en": "Q4 FY2026 North America growth came from company-operated store revenue: NA Q4 comparable sales +7.9% (ticket +5.0%, transactions +2.7%). The article's 7.7% is U.S. comparable sales, not North America."
+          },
+          "affected": {
+            "label": "team_interpretation",
+            "zh": "Q4 利益率的大幅上升有一部分來自基期偏低：Q4 FY2025 北美利益率被 $628.7 million 的北美重組成本壓低。是否真正改善，要看全年數字（北美 FY2026 12.0%，FY2025 11.5%）。",
+            "en": "Part of the Q4 margin jump reflects a low base: the Q4 FY2025 North America margin was reduced by $628.7 million of North America restructuring costs. Whether profitability truly improved depends on full-year figures (NA FY2026 12.0% vs FY2025 11.5%)."
+          },
+          "directions": {
+            "label": "team_interpretation",
+            "zh": "追蹤假期需求是否在上市日之後持續，例如 Q1 FY2027 北美同店銷售。作者說「主要靠客單價」，但用的是全球數字（全球交易量 +1.8%）；北美 Q4 客單價和交易量都有成長。",
+            "en": "Track whether holiday demand lasts beyond the launch day, e.g. Q1 FY2027 NA comparable sales. The author says 'ticket did most of the work' using global figures (global transactions +1.8%); in North America both ticket and transactions grew in Q4."
+          }
+        },
+        "bmc_blocks": [
+          {
+            "block": "revenue_streams",
+            "reason": {
+              "zh": "北美 Q4 成長來自自營門市營收：同店銷售 +7.9%（客單價 +5.0%、交易量 +2.7%）。",
+              "en": "NA Q4 growth came from company-operated store revenue: comparable sales +7.9% (ticket +5.0%, transactions +2.7%)."
+            }
+          }
+        ],
+        "bmc_indicator": {
+          "color": "green",
+          "reason": {
+            "zh": "銷售動能的更新，不是結構性改變。",
+            "en": "An update on sales momentum, not a structural change."
+          }
+        },
+        "evidence_status": "sufficient"
+      },
+      "changes": [
+        {
+          "zh": "「美國」同店銷售 7.7% 被 AI 說成北美 → 改為北美 Q4 +7.9%",
+          "en": "AI called the U.S. 7.7% 'North America' → corrected to NA Q4 +7.9%"
+        },
+        {
+          "zh": "刪除「股價上漲是節日商品帶動」：原文沒有證明因果",
+          "en": "Removed 'stock up 16%, driven by holiday merchandise': no proof of causation"
+        },
+        {
+          "zh": "刪除「營收 6.2% 與同店銷售 7.7% 相呼應，顯示效率提升」：兩者是不同指標，也不能證明效率",
+          "en": "Removed '6.2% revenue aligns with 7.7% comps, showing efficiency': different measures, and neither shows efficiency"
+        },
+        {
+          "zh": "利益率上升加上基期說明（Q4 FY2025 北美重組成本 $628.7 million）",
+          "en": "Added the low-base context for the margin rise (Q4 FY2025 NA restructuring $628.7 million)"
+        },
+        {
+          "zh": "刪除「價值主張」連結；KPI 改用北美數字；燈號黃 → 綠",
+          "en": "Removed the Value Propositions link; KPIs now use NA figures; indicator yellow → green"
+        }
+      ],
+      "open_items": [],
+      "source_id": "S9"
+    },
+    "N2": {
+      "status": "reviewed",
+      "basis": {
+        "zh": "依 SEC 財報新聞稿全文",
+        "en": "Based on the full SEC earnings release"
+      },
+      "result": {
+        "summary": {
+          "zh": "FY2026 北美部門營收 $28,897.8 million（+5.6%），全年營業利益率 12.0%（FY2025 為 11.5%）。公司表示成長來自其「Back to Starbucks」計畫（公司說法）。",
+          "en": "FY2026 North America revenue was $28,897.8 million (+5.6%), with a full-year operating margin of 12.0% (FY2025: 11.5%). The company attributes the growth to its 'Back to Starbucks' plan (company statement)."
+        },
+        "steps": {
+          "fact": {
+            "label": "source_fact",
+            "zh": "FY2026 第四季北美營收 $7,328.4 million（Q4 FY2025 為 $6,901.5 million，+6%）；FY2026 第四季北美同店銷售 +7.9%（客單價 +5.0%、交易量 +2.7%）。",
+            "en": "Q4 FY2026 North America revenue was $7,328.4 million (Q4 FY2025: $6,901.5 million, +6%); Q4 FY2026 NA comparable sales +7.9% (ticket +5.0%, transactions +2.7%)."
+          },
+          "relevance": {
+            "label": "source_fact",
+            "zh": "自營門市約占北美營收 91%（FY2026 全年 91.2%，FY2025 90.6%），所以北美表現主要由自營門市決定。",
+            "en": "Company-operated coffeehouses are about 91% of North America revenue (full-year FY2026 91.2%, FY2025 90.6%), so NA results are driven mainly by company-operated stores."
+          },
+          "mechanism": {
+            "label": "source_fact",
+            "zh": "公司在 2026 年 9 月關閉約 250 家北美自營門市；FY2026 第四季北美利益率 12.3%（Q4 FY2025 為 4.5%），公司說明主要來自重組成本降低與銷售槓桿。",
+            "en": "In September 2026 the company closed about 250 North America company-operated coffeehouses; the Q4 FY2026 NA margin was 12.3% (Q4 FY2025: 4.5%), which the company attributes mainly to lower restructuring costs and sales leverage."
+          },
+          "affected": {
+            "label": "source_fact",
+            "zh": "北美全年重組與減損由 FY2025 的 $653.2 million 降至 FY2026 的 $489.8 million。",
+            "en": "North America full-year restructuring and impairments fell from $653.2 million in FY2025 to $489.8 million in FY2026."
+          },
+          "directions": {
+            "label": "team_interpretation",
+            "zh": "評估北美全年利益率（12.0%）能否持續回升，接近 FY2024 的 19.8%；以及關店對門市數的影響（北美自營門市 11,018 → 10,902 家）。",
+            "en": "Evaluate whether the NA full-year margin (12.0%) keeps recovering toward FY2024's 19.8%, and how closures affect the store base (NA company-operated stores 11,018 → 10,902)."
+          }
+        },
+        "bmc_blocks": [
+          {
+            "block": "revenue_streams",
+            "reason": {
+              "zh": "北美收入以自營門市為主（約 91%）。",
+              "en": "NA revenue comes mainly from company-operated stores (about 91%)."
+            }
+          },
+          {
+            "block": "cost_structure",
+            "reason": {
+              "zh": "北美重組與減損：FY2025 $653.2 million → FY2026 $489.8 million。",
+              "en": "NA restructuring and impairments: FY2025 $653.2 million → FY2026 $489.8 million."
+            }
+          }
+        ],
+        "bmc_indicator": {
+          "color": "yellow",
+          "reason": {
+            "zh": "約 250 家北美自營門市關閉與重組成本，屬於特定變化。",
+            "en": "About 250 NA company-operated closures and restructuring costs: a specific change."
+          }
+        },
+        "evidence_status": "sufficient"
+      },
+      "changes": [
+        {
+          "zh": "「73.284 億美元」改回原文單位 $7,328.4 million",
+          "en": "'73.284 億美元' restored to the source unit, $7,328.4 million"
+        },
+        {
+          "zh": "營收成長、同店銷售、利益率的句子都加上「Q4 FY2026」",
+          "en": "Added 'Q4 FY2026' to the revenue growth, comps and margin sentences"
+        },
+        {
+          "zh": "刪除中國／國際授權的內容：不在北美範圍，改為北美自營門市營收占比",
+          "en": "Removed China/International licensing: outside NA scope; replaced with NA company-operated revenue share"
+        },
+        {
+          "zh": "成本結構改用北美重組成本，不用全公司數字",
+          "en": "Cost structure now uses NA restructuring costs, not consolidated figures"
+        },
+        {
+          "zh": "「Back to Starbucks 帶動成長」標示為公司說法",
+          "en": "'Growth driven by Back to Starbucks' labeled as a company statement"
+        }
+      ],
+      "open_items": [],
+      "source_id": "S7"
+    },
+    "N3": {
+      "status": "reviewed",
+      "basis": {
+        "zh": "依 SEC 財報新聞稿全文",
+        "en": "Based on the full SEC earnings release"
+      },
+      "result": {
+        "summary": {
+          "zh": "FY2025 北美營收 $27,373.1 million（+1.3%），全年營業利益率由 FY2024 的 19.8% 降至 11.5%。北美全年同店銷售 −2%（交易量 −4%、客單價 +2%）。",
+          "en": "FY2025 North America revenue was $27,373.1 million (+1.3%); the full-year operating margin fell from 19.8% in FY2024 to 11.5%. NA full-year comparable sales −2% (transactions −4%, ticket +2%)."
+        },
+        "steps": {
+          "fact": {
+            "label": "source_fact",
+            "zh": "FY2025 北美全年同店銷售 −2%，來自交易量 −4%，客單價 +2% 部分抵銷。",
+            "en": "FY2025 NA full-year comparable sales declined 2%, driven by a 4% decline in transactions, partly offset by a 2% increase in ticket."
+          },
+          "relevance": {
+            "label": "source_fact",
+            "zh": "北美 FY2025 全年重組與減損 $653.2 million（FY2024 沒有這項成本）。",
+            "en": "NA FY2025 full-year restructuring and impairments were $653.2 million (none in FY2024)."
+          },
+          "mechanism": {
+            "label": "source_fact",
+            "zh": "公司說法：北美 Q4 FY2025 利益率由 18.7% 降至 4.5%，原因包括關店與簡化支援組織的重組成本、固定成本攤提變重（deleverage）、Back to Starbucks 的人力時數投入、通膨。4.5% 是北美部門（自營加授權）數字。",
+            "en": "Company statement: the NA Q4 FY2025 margin fell from 18.7% to 4.5% due to restructuring costs from closures and support-organization simplification, deleverage, labor-hour investments under 'Back to Starbucks', and inflation. The 4.5% is the NA segment (company-operated plus licensed)."
+          },
+          "affected": {
+            "label": "source_fact",
+            "zh": "FY2025 第四季北美關閉 584 家門市，屬於 Back to Starbucks 重組計畫；北美 Q4 重組與減損 $628.7 million。",
+            "en": "584 NA stores closed in Q4 FY2025 under the 'Back to Starbucks' restructuring plan; NA Q4 restructuring and impairments were $628.7 million."
+          },
+          "directions": {
+            "label": "team_interpretation",
+            "zh": "FY2025 是改革成本最重的起始年，要和 FY2026 比較才能判斷是否回升。",
+            "en": "FY2025 is the cost-heavy start of the plan; compare it with FY2026 to judge whether profitability is recovering."
+          }
+        },
+        "bmc_blocks": [
+          {
+            "block": "cost_structure",
+            "reason": {
+              "zh": "北美重組成本 $653.2 million、人力時數投入與通膨推高成本。",
+              "en": "NA restructuring costs of $653.2 million, labor-hour investments and inflation raised costs."
+            }
+          },
+          {
+            "block": "revenue_streams",
+            "reason": {
+              "zh": "北美營收僅 +1.3%，同店銷售 −2%（交易量 −4%）。",
+              "en": "NA revenue grew only 1.3%; comparable sales −2% (transactions −4%)."
+            }
+          }
+        ],
+        "bmc_indicator": {
+          "color": "red",
+          "reason": {
+            "zh": "紅燈：FY2025 第四季關閉 584 家北美門市；北美 Q4 利益率由 18.7% 降至 4.5%。",
+            "en": "Red: 584 NA stores closed in Q4 FY2025; NA Q4 margin fell from 18.7% to 4.5%."
+          }
+        },
+        "evidence_status": "sufficient"
+      },
+      "changes": [
+        {
+          "zh": "刪除「營收成長反映 Back to Starbucks 初步成效」：北美營收只 +1.3%，同店銷售 −2%",
+          "en": "Removed 'revenue growth reflects early Back to Starbucks results': NA revenue +1.3%, comps −2%"
+        },
+        {
+          "zh": "7.9% 利益率與 $892.0 million 重組成本是全公司數字 → 改用北美 11.5% 與 $653.2 million",
+          "en": "7.9% margin and $892.0 million restructuring are consolidated → replaced with NA 11.5% and $653.2 million"
+        },
+        {
+          "zh": "4.5% 是北美部門（自營加授權），不是只有自營門市；補上公司列的四個原因",
+          "en": "4.5% is the NA segment (company-operated plus licensed), not company-operated only; added the company's four reasons"
+        },
+        {
+          "zh": "刪除「價值主張」連結：原文沒有提到重建品牌價值",
+          "en": "Removed the Value Propositions link: the release does not mention rebuilding brand value"
+        }
+      ],
+      "open_items": [
+        {
+          "zh": "紅燈須團隊確認後才算正式",
+          "en": "Red indicator needs team confirmation"
+        }
+      ],
+      "source_id": "S8"
+    }
+  }
+}

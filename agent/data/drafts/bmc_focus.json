@@ -1,0 +1,89 @@
+{
+ "summary": "The \"Back to Starbucks\" plan balances both sides of the Business Model Canvas by simultaneously investing in customer-facing service improvements and infrastructure-focused operational efficiencies.",
+ "points": [
+  {
+   "text": "The plan focuses on the right side of the BMC by prioritizing customer experience, human connection, and the \"third place\" environment to drive growth.",
+   "type": "fact",
+   "evidence": [
+    "E020",
+    "E075"
+   ],
+   "quote": "exceptional coffee, a moment of connection and a world-class customer experience",
+   "bmc_blocks": [
+    "customer_segments",
+    "value_propositions",
+    "customer_relationships"
+   ],
+   "check": "pass",
+   "problems": []
+  },
+  {
+   "text": "The plan also targets the left side of the BMC by restructuring the support organization, closing underperforming coffeehouses, and leveraging technology to improve operational efficiency.",
+   "type": "fact",
+   "evidence": [
+    "E038",
+    "E071"
+   ],
+   "quote": "restructure our support organization in an effort to operate more efficiently",
+   "bmc_blocks": [
+    "key_activities",
+    "key_resources",
+    "cost_structure"
+   ],
+   "check": "pass",
+   "problems": []
+  },
+  {
+   "text": "Investments in labor hours and the \"Green Apron Service\" model represent a strategic shift toward enhancing the customer-facing value proposition.",
+   "type": "fact",
+   "evidence": [
+    "E066",
+    "E068"
+   ],
+   "quote": "investments in support of “Back to Starbucks”, which were largely in labor hours",
+   "bmc_blocks": [
+    "value_propositions",
+    "key_activities"
+   ],
+   "check": "pass",
+   "problems": []
+  },
+  {
+   "text": "The company is using artificial intelligence and supply chain strengthening to drive technological efficiencies, which supports the infrastructure side of the business model.",
+   "type": "fact",
+   "evidence": [
+    "E038"
+   ],
+   "quote": "enabling technological efficiencies — including the use of artificial intelligence",
+   "bmc_blocks": [
+    "key_activities",
+    "key_resources"
+   ],
+   "check": "pass",
+   "problems": []
+  }
+ ],
+ "not_enough_evidence": [
+  "We cannot conclude which side of the BMC receives a larger share of total investment, as the evidence does not provide a breakdown of capital allocation between customer-facing and infrastructure initiatives."
+ ],
+ "section": "bmc_focus",
+ "owner": "D",
+ "title": "BMC focus side",
+ "model": "gemini-3.1-flash-lite",
+ "playbook": "playbook-v1",
+ "status": "ai_draft",
+ "evidence_ids": [
+  "E020",
+  "E038",
+  "E066",
+  "E067",
+  "E068",
+  "E069",
+  "E070",
+  "E071",
+  "E072",
+  "E073",
+  "E074",
+  "E075"
+ ]
+}

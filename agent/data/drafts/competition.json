@@ -1,0 +1,86 @@
+{
+ "summary": "Starbucks competes in a highly saturated market by focusing on product quality, service, and convenience, while facing intense pressure from various retail and quick-service competitors.",
+ "points": [
+  {
+   "text": "Starbucks competes primarily on the basis of product quality, brand reputation, service, experience, convenience, and price.",
+   "type": "fact",
+   "evidence": [
+    "E083"
+   ],
+   "quote": "primarily on the basis of product quality, brand reputation, service, experience, and convenience, as well as price",
+   "bmc_blocks": [
+    "value_propositions"
+   ],
+   "pestel": "S",
+   "check": "pass",
+   "problems": []
+  },
+  {
+   "text": "The company faces intense competition from specialty coffee retailers, quick-service restaurants, and ready-to-drink coffee providers, though specific competitors are not named in our evidence.",
+   "type": "fact",
+   "evidence": [
+    "E083"
+   ],
+   "quote": "primary competitors for coffee beverage sales are specialty coffee retailers and shops",
+   "bmc_blocks": [
+    "key_partners"
+   ],
+   "pestel": "E",
+   "check": "pass",
+   "problems": []
+  },
+  {
+   "text": "Starbucks competes for limited resources, specifically prime retail locations and qualified personnel, against other restaurants and specialty retailers.",
+   "type": "fact",
+   "evidence": [
+    "E083",
+    "E085"
+   ],
+   "quote": "compete with restaurants and other specialty retailers for prime retail locations and qualified personnel",
+   "bmc_blocks": [
+    "key_resources"
+   ],
+   "pestel": "E",
+   "check": "pass",
+   "problems": []
+  },
+  {
+   "text": "Competitive activities that impact Starbucks include pricing actions like discounting, product introductions, category expansion, and marketing strategies from new entrants or consolidated competitors.",
+   "type": "fact",
+   "evidence": [
+    "E006",
+    "E087"
+   ],
+   "quote": "pricing actions (including price reductions, promotions, discounting, couponing, or free goods); marketing; category expansion; product introductions",
+   "bmc_blocks": [
+    "customer_relationships"
+   ],
+   "pestel": "E",
+   "check": "pass",
+   "problems": []
+  }
+ ],
+ "not_enough_evidence": [
+  "Specific names of competitors are not provided in the evidence; the documents only refer to categories of competitors such as quick-service restaurants and specialty coffee retailers.",
+  "Quantitative data comparing Starbucks' competitive performance against specific rivals is missing from the provided evidence."
+ ],
+ "section": "competition",
+ "owner": "C",
+ "title": "Competition",
+ "model": "gemini-3.1-flash-lite",
+ "playbook": "playbook-v1",
+ "status": "ai_draft",
+ "evidence_ids": [
+  "E006",
+  "E023",
+  "E040",
+  "E065",
+  "E083",
+  "E084",
+  "E085",
+  "E086",
+  "E087",
+  "E088",
+  "E089"
+ ]
+}

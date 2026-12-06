@@ -1,0 +1,103 @@
+{
+ "summary": "Environmental factors, particularly climate change and evolving regulations, pose significant risks to Starbucks' supply chain, operational costs, and overall profitability.",
+ "points": [
+  {
+   "text": "Climate change and extreme weather events threaten the supply and pricing of coffee and other key ingredients by impacting producing regions and water availability.",
+   "type": "fact",
+   "evidence": [
+    "E042",
+    "E044"
+   ],
+   "quote": "Climate change can affect the supply and pricing of coffee and other non-coffee inputs",
+   "bmc_blocks": [
+    "key_resources",
+    "cost_structure"
+   ],
+   "pestel": "E",
+   "check": "pass",
+   "problems": []
+  },
+  {
+   "text": "Extreme weather events, such as wildfires and droughts, can disrupt operations and force the closure of coffeehouses, leading to potential financial losses.",
+   "type": "fact",
+   "evidence": [
+    "E042"
+   ],
+   "quote": "extreme weather events—such as wildfires and droughts—which may disrupt operations, close coffeehouses",
+   "bmc_blocks": [
+    "key_activities",
+    "cost_structure"
+   ],
+   "pestel": "E",
+   "check": "pass",
+   "problems": []
+  },
+  {
+   "text": "Evolving environmental regulations regarding carbon emissions, plastic use, and water consumption may increase compliance costs and capital expenditures.",
+   "type": "fact",
+   "evidence": [
+    "E043",
+    "E045"
+   ],
+   "quote": "new or expanded rules targeting carbon emissions, plastic use, and commercial water consumption",
+   "bmc_blocks": [
+    "cost_structure"
+   ],
+   "pestel": "E",
+   "check": "pass",
+   "problems": []
+  },
+  {
+   "text": "Starbucks operates farmer support centers to promote sustainable practices and help coffee farming communities address climate change impacts.",
+   "type": "fact",
+   "evidence": [
+    "E046"
+   ],
+   "quote": "staffed with agronomists and sustainability experts who work with coffee farming communities",
+   "bmc_blocks": [
+    "key_partners",
+    "key_activities"
+   ],
+   "pestel": "E",
+   "check": "pass",
+   "problems": []
+  },
+  {
+   "text": "Environmentally focused taxes, such as plastic packaging levies, can adversely affect financial performance by raising product costs or reducing consumption.",
+   "type": "fact",
+   "evidence": [
+    "E043"
+   ],
+   "quote": "environmentally focused taxes or other measures, such as plastic packaging levies",
+   "bmc_blocks": [
+    "cost_structure",
+    "revenue_streams"
+   ],
+   "pestel": "E",
+   "check": "pass",
+   "problems": []
+  }
+ ],
+ "not_enough_evidence": [
+  "Specific quantitative data on the exact financial impact of climate-related disruptions on North American store profitability is not provided."
+ ],
+ "section": "pestel_environmental",
+ "owner": "E",
+ "title": "PESTEL — Environmental",
+ "model": "gemini-3.1-flash-lite",
+ "playbook": "playbook-v1",
+ "status": "ai_draft",
+ "evidence_ids": [
+  "E005",
+  "E006",
+  "E007",
+  "E008",
+  "E012",
+  "E042",
+  "E043",
+  "E044",
+  "E045",
+  "E046",
+  "E047"
+ ]
+}

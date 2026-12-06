@@ -1,0 +1,89 @@
+{
+ "summary": "Starbucks faces social challenges from shifting consumer health preferences, the need to maintain a consistent 'third place' customer experience, and managing labor relations with a unionized workforce.",
+ "points": [
+  {
+   "text": "Starbucks is prioritizing the 'third place' concept and customer service as core pillars of its 'Back to Starbucks' strategy to improve performance.",
+   "type": "fact",
+   "evidence": [
+    "E020"
+   ],
+   "quote": "relentlessly focused on reclaiming the third place and becoming the world's greatest customer service company",
+   "bmc_blocks": [
+    "value_propositions",
+    "customer_relationships"
+   ],
+   "pestel": "S",
+   "check": "pass",
+   "problems": []
+  },
+  {
+   "text": "Changing consumer health trends, including interest in wellness and weight-management products, pose a risk to demand if the company cannot adapt its offerings.",
+   "type": "fact",
+   "evidence": [
+    "E021",
+    "E023"
+   ],
+   "quote": "Shifts in consumer behavior, including increased focus on wellness, nutrition, functional ingredients, or weight-management products",
+   "bmc_blocks": [
+    "value_propositions",
+    "customer_segments"
+   ],
+   "pestel": "S",
+   "check": "pass",
+   "problems": []
+  },
+  {
+   "text": "Unionization efforts in approximately 6% of U.S. company-operated stores create potential risks for operational flexibility, culture, and cost structures.",
+   "type": "fact",
+   "evidence": [
+    "E025"
+   ],
+   "quote": "could incur additional costs, change our employee culture, decrease our flexibility, and increase our operational complexity",
+   "bmc_blocks": [
+    "key_activities",
+    "cost_structure"
+   ],
+   "pestel": "S",
+   "check": "pass",
+   "problems": []
+  },
+  {
+   "text": "The company faces difficulty in maintaining a consistent customer experience due to intense competition for labor and the challenges of training a dispersed workforce.",
+   "type": "fact",
+   "evidence": [
+    "E022"
+   ],
+   "quote": "more difficult to maintain an effective system of operational internal controls for a dispersed workforce, and to train partners",
+   "bmc_blocks": [
+    "key_resources",
+    "key_activities"
+   ],
+   "pestel": "S",
+   "check": "pass",
+   "problems": []
+  }
+ ],
+ "not_enough_evidence": [
+  "Specific data on how 'Back to Starbucks' has quantitatively impacted customer sentiment or social perception beyond management's stated goals."
+ ],
+ "section": "pestel_social",
+ "owner": "D",
+ "title": "PESTEL — Social",
+ "model": "gemini-3.1-flash-lite",
+ "playbook": "playbook-v1",
+ "status": "ai_draft",
+ "evidence_ids": [
+  "E010",
+  "E019",
+  "E020",
+  "E021",
+  "E022",
+  "E023",
+  "E024",
+  "E025",
+  "E026",
+  "E027",
+  "E028",
+  "E029"
+ ]
+}

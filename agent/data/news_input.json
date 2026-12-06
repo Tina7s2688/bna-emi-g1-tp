@@ -1,0 +1,49 @@
+[
+  {
+    "id": "N1",
+    "title": "Starbucks Is Up 16% Since September as Holiday Merch Becomes \"a Cultural Phenomenon\"",
+    "date": "2026-11-20",
+    "source": "Yahoo Finance / TIKR (excerpt provided by D)",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/starbucks-16-since-september-holiday-101059114.html",
+    "market": "US and global (mixed)",
+    "text_file": "news_text/N1.txt"
+  },
+  {
+    "id": "N2",
+    "title": "Starbucks Reports Q4 and Full Fiscal Year 2026 Results",
+    "date": "2026-10-29",
+    "source": "Starbucks press release, Form 8-K Exhibit 99.1, SEC EDGAR",
+    "url": "https://www.sec.gov/Archives/edgar/data/829224/000082922426000154/sbux-09272026xearningsrele.htm",
+    "market": "Global, with North America segment",
+    "text_file": "news_text/N2.txt"
+  },
+  {
+    "id": "N3",
+    "title": "Starbucks Reports Q4 and Full Fiscal Year 2025 Results",
+    "date": "2025-10-29",
+    "source": "Starbucks press release, Form 8-K Exhibit 99.1, SEC EDGAR",
+    "url": "https://www.sec.gov/Archives/edgar/data/829224/000082922425000074/sbux-09282025xexhibit991.htm",
+    "market": "Global, with North America segment",
+    "text_file": "news_text/N3.txt"
+  },
+  {
+    "id": "S8K-20260924",
+    "title": "Starbucks Form 8-K: Exit / restructuring costs 退出或重組成本; Regulation FD disclosure 公開揭露",
+    "date": "2026-09-24",
+    "source": "Starbucks Form 8-K (2.05, 7.01), SEC EDGAR — found automatically",
+    "url": "https://www.sec.gov/Archives/edgar/data/829224/000082922426000145/sbux-20260922.htm",
+    "market": "Company-wide (SEC filing)",
+    "text_file": "news_text/S8K-20260924.txt",
+    "origin": "auto_sec"
+  },
+  {
+    "id": "S8K-20260729",
+    "title": "Starbucks Reports Q3 Fiscal Year 2026 Results",
+    "date": "2026-07-29",
+    "source": "Starbucks Form 8-K (2.02), SEC EDGAR — found automatically",
+    "url": "https://www.sec.gov/Archives/edgar/data/829224/000082922426000129/sbux-06282026xearningsrele.htm",
+    "market": "Company-wide (SEC filing)",
+    "text_file": "news_text/S8K-20260729.txt",
+    "origin": "auto_sec"
+  }
+]

@@ -1,0 +1,75 @@
+{
+ "summary": "Starbucks faces significant political risks from global trade policies, geopolitical instability, and government regulations that could disrupt its supply chain and financial performance.",
+ "points": [
+  {
+   "text": "Starbucks is exposed to risks from changing trade policies, including tariffs, quotas, and sanctions, which may require costly adjustments to business operations [E003].",
+   "type": "fact",
+   "evidence": [
+    "E003"
+   ],
+   "quote": "risks from changes to the trade policies and tariff and import/export regulations",
+   "bmc_blocks": [
+    "key_activities",
+    "cost_structure"
+   ],
+   "pestel": "P",
+   "check": "pass",
+   "problems": []
+  },
+  {
+   "text": "Geopolitical instability and government-related disruptions, such as shutdowns or civil unrest, pose material risks to the company's global operations and supply chain [E002, E004].",
+   "type": "fact",
+   "evidence": [
+    "E002",
+    "E004"
+   ],
+   "quote": "geopolitical instability, terrorism, anti-American sentiment, or public health crises",
+   "bmc_blocks": [
+    "key_partners",
+    "key_activities"
+   ],
+   "pestel": "P",
+   "check": "pass",
+   "problems": []
+  },
+  {
+   "text": "The company's reliance on international suppliers makes it vulnerable to protectionist trade policies and foreign investment restrictions that can impact product sourcing [E011, E012].",
+   "type": "fact",
+   "evidence": [
+    "E011",
+    "E012"
+   ],
+   "quote": "protectionist trade or foreign investment policies, such as tariffs and import/export regulations",
+   "bmc_blocks": [
+    "key_partners",
+    "key_resources"
+   ],
+   "pestel": "P",
+   "check": "pass",
+   "problems": []
+  }
+ ],
+ "not_enough_evidence": [
+  "Specific political impacts unique to North America versus international markets are not clearly delineated in the provided evidence, as most risks are described in the context of global operations."
+ ],
+ "section": "pestel_political",
+ "owner": "C",
+ "title": "PESTEL — Political",
+ "model": "gemini-3.1-flash-lite",
+ "playbook": "playbook-v1",
+ "status": "ai_draft",
+ "evidence_ids": [
+  "E001",
+  "E002",
+  "E003",
+  "E004",
+  "E005",
+  "E006",
+  "E007",
+  "E008",
+  "E009",
+  "E010",
+  "E011",
+  "E012"
+ ]
+}

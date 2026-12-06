@@ -1,0 +1,175 @@
+{
+  "_note": "D 的北美自營門市 BMC（來自 W12_TEST/BMC.md，2026-11-24，九格完整）。A 已對照 FY2026 10-K 與財報新聞稿；財報電話會議逐字稿的句子 A 無法取得原文核對，網頁上標明。員工數改為 FY2026。D's 9-block BMC. A checked statements against the FY2026 10-K and releases; earnings-call statements could not be checked by A and are marked. Employee count corrected to FY2026.",
+  "owner": "D",
+  "checked_by": "A",
+  "status": "final",
+  "scope": {
+    "zh": "範圍：北美自營門市。部分 10-K 描述為全公司或全球範圍，已在格內標明。",
+    "en": "Scope: North America company-operated stores. Some 10-K descriptions are company-wide or global; this is noted in each block."
+  },
+  "blocks": {
+    "key_partners": {
+      "zh": "北美自營門市依賴咖啡生產者、貿易商與出口商供應生豆，並向乳製品與植物奶、食品、紙杯與餐具等供應商採購；公司另設有 10 個農民支援中心（全球）。",
+      "en": "North America company-operated stores rely on coffee producers, trading companies and exporters for green coffee, and on suppliers of dairy and plant-based milk, food, and paper and plastic products; the company also runs ten farmer support centers (global).",
+      "label": "source_fact",
+      "label_note": "來源事實 Source fact",
+      "source": "[S_] FY2025 10-K, Item 1, Product Supply, pp.9–10"
+    },
+    "key_activities": {
+      "zh": "公司自行控管咖啡的採購、烘焙與配送，並透過自營門市銷售咖啡、茶、飲品與餐點。Back to Starbucks 的做法包括 Green Apron 服務、改良 Smart Queue 排隊系統、完成超過 1,700 家北美門市改造（恢復舒適座位與「第三空間」），以及關閉未達標準的北美門市。",
+      "en": "The company controls substantially all coffee purchasing, roasting, and distribution, and sells coffee, tea, beverages, and food through company-operated stores. Back to Starbucks actions include Green Apron Service, refining the Smart Queue system, completing more than 1,700 store uplifts across North America (restoring comfortable seating and the third place), and closing North America coffeehouses that did not meet its criteria.",
+      "label": "source_fact",
+      "label_note": "來源事實 Source fact（公司說法 company statements）",
+      "source": "[S_] FY2025 10-K, Item 1, pp.3, 9; [S_] Q4 FY2026 earnings call, pp.4–5"
+    },
+    "key_resources": {
+      "zh": "北美自營門市在 FY2025 年底有 11,018 家，FY2026 年底有 10,902 家；FY2026 年底美國約有 214,000 名員工在自營門市工作；Starbucks 商標被公司列為具重大重要性。公司說，美國自營門市已有超過 3,000 名門市教練（皆為內部晉升），近 90% 的北美自營門市已有每日配送。",
+      "en": "North America company-operated stores numbered 11,018 at FY2025 year-end and 10,902 at FY2026 year-end; about 214,000 U.S. employees worked in company-operated stores at FY2026 year-end (Sept 27, 2026); the Starbucks trademarks are described as of material importance. The company says U.S. company-operated stores now have more than 3,000 coffeehouse coaches (all promoted from within) and that daily delivery reaches close to 90% of North America company-operated coffeehouses.",
+      "label": "source_fact",
+      "label_note": "來源事實 Source fact（公司說法 company statements）",
+      "source": "[S_] FY2025 10-K, Item 1, pp.5, 8, 11; [S_] FY2026 earnings release, store data table; [S_] Q4 FY2026 earnings call, p.4"
+    },
+    "value_propositions": {
+      "zh": "公司自述，「星巴克體驗」建立在 Green Apron 服務模式、便利性、順暢的數位體驗，以及反映社區特色的溫暖歡迎門市上。執行長在電話會議中把品牌承諾描述為出色的咖啡、人與人的連結，以及在真正的第三空間裡的顧客體驗。",
+      "en": "By the company's own description, the Starbucks Experience is built on the Green Apron Service Model, convenience, a seamless digital experience, and warm, welcoming stores that reflect their communities. On the call, the CEO described the brand promise as exceptional coffee, human connection, and a great customer experience in a true third place.",
+      "label": "source_fact",
+      "label_note": "來源事實 Source fact（公司自述 company's own description）",
+      "source": "[S_] FY2025 10-K, Item 1, p.7; [S_] Q4 FY2026 earnings call, p.4"
+    },
+    "customer_relationships": {
+      "zh": "在美國與加拿大，註冊 Starbucks Card 的顧客會自動加入 Starbucks Rewards 並累積星星。電話會議說，新的 Green、Gold、Reserve 等級讓會員因光顧頻率提高而升級，90 天內活躍會員創紀錄達 3,600 萬（原文未標明地區）。",
+      "en": "In the U.S. and Canada, customers who register a Starbucks Card are automatically enrolled in Starbucks Rewards and earn Stars. On the call, the company said the new Green, Gold, and Reserve tiers see members moving up as their visit frequency rises, and that 90-day active members reached a record 36 million (region not stated).",
+      "label": "source_fact",
+      "label_note": "來源事實 Source fact",
+      "source": "[S_] FY2025 10-K, Item 1, p.8; [S_] Q4 FY2026 earnings call, pp.4, 18"
+    },
+    "channels": {
+      "zh": "顧客在自營門市購買，部分門市也可透過 Starbucks App 的 Mobile Order and Pay 預先點餐。電話會議說約一半的顧客使用得來速（原文未標明地區）；美國外送營收五年內成長超過三倍，並預計從第二季起把外送整合進 Starbucks App。",
+      "en": "Customers buy in company-operated stores, and at certain locations can order ahead through Mobile Order and Pay in the Starbucks app. On the call, the company said roughly half of its customers use the drive-thru (region not stated), that U.S. delivery revenue more than tripled over five years, and that delivery will be integrated into the app starting in Q2.",
+      "label": "source_fact",
+      "label_note": "來源事實 Source fact",
+      "source": "[S_] FY2025 10-K, Item 1, p.8; [S_] Q4 FY2026 earnings call, pp.6–7"
+    },
+    "customer_segments": {
+      "zh": "10-K 沒有明確定義顧客區隔。電話會議說，第四季銷售成長橫跨不同收入族群、世代與時段，Rewards 會員是交易與銷售成長的主力，FY2027 的行銷要吸引新顧客與久未光顧的顧客。",
+      "en": "The 10-K does not clearly define customer segments. On the call, the company said Q4 sales growth was broad-based across income levels, generations, and day parts, that Rewards members led transaction and sales growth, and that FY2027 marketing aims to bring in new and lapsed customers.",
+      "label": "source_fact",
+      "label_note": "來源事實 Source fact（僅描述成長涵蓋範圍，不是正式的顧客分群 describes the breadth of growth, not a formal segmentation）",
+      "source": "[S_] FY2025 10-K, Item 1, p.3; [S_] Q4 FY2026 earnings call, pp.4–5, 8"
+    },
+    "revenue_streams": {
+      "zh": "北美收入以自營門市為主：FY2026 北美營收 $28,897.8 百萬美元（+5.6%），其中自營門市 $26,363.9 百萬美元，占 91.2%，授權門市營收連兩年下降（−6.3%、−1.8%）。第四季北美同店銷售 +7.9%（客單價 +5.0%、交易量 +2.7%）；財務長說關閉門市的銷售轉移約貢獻 200 個基點的同店銷售（第四季，應指美國）。",
+      "en": "North America revenue is mostly company-operated stores: FY2026 North America revenue was $28,897.8 million (+5.6%), of which company-operated stores were $26,363.9 million (91.2%), and licensed-store revenue fell two years in a row (−6.3%, −1.8%). In Q4, North America comparable sales rose 7.9% (ticket +5.0%, transactions +2.7%); the CFO said sales transfer from closed stores added about 200 basis points to comparable sales (Q4, apparently U.S.).",
+      "label": "calculation",
+      "label_note": "計算 Calculation（含來源事實 including source facts）",
+      "source": "[S_] FY2026 earnings release; [S_] FY2026 10-K, Note 17; [S_] Q4 FY2026 earnings call, p.13"
+    },
+    "cost_structure": {
+      "zh": "北美最大的成本是門市營運費用，占北美營收由 FY2024 的 46.2% 升到 FY2025 的 51.0%、FY2026 的 51.5%；北美營業利益率 19.8% → 11.5% → 12.0%。公司說明 FY2025 第四季利潤率下降與重組成本、人力時數投入、通膨有關，FY2026 第四季回升來自重組成本降低與銷售槓桿。",
+      "en": "The largest North America cost is coffeehouse operating expenses, whose share of North America revenue rose from 46.2% in FY2024 to 51.0% in FY2025 and 51.5% in FY2026; North America operating margin went 19.8% → 11.5% → 12.0%. The company attributes the Q4 FY2025 margin decline to restructuring costs, labor-hour investments, and inflation, and the Q4 FY2026 recovery to lower restructuring costs and sales leverage.",
+      "label": "calculation",
+      "label_note": "計算 Calculation（含來源事實 including source facts）",
+      "source": "[S_] FY2026 10-K, Note 17; [S_] FY2025 and FY2026 earnings releases"
+    }
+  },
+  "links": {
+    "status": "final",
+    "revenue_streams": {
+      "metric": "na_company_operated_share",
+      "label": {
+        "zh": "自營門市占北美營收",
+        "en": "Company-operated stores as a share of North America revenue"
+      },
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "channels": {
+      "metric": "na_company_operated_share",
+      "label": {
+        "zh": "自營門市占北美營收",
+        "en": "Company-operated stores as a share of North America revenue"
+      },
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "cost_structure": {
+      "metric": "na_coffeehouse_share",
+      "label": {
+        "zh": "門市營運費用占北美營收",
+        "en": "Coffeehouse operating expenses as a share of North America revenue"
+      },
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "key_activities": {
+      "metric": "na_restructuring_latest",
+      "label": {
+        "zh": "關店相關重組與減損費用",
+        "en": "Store-closure-related restructuring and impairments"
+      },
+      "source_ids": [
+        "S1",
+        "S11"
+      ]
+    },
+    "key_resources": {
+      "metric": null,
+      "label": {
+        "zh": "人力時數投入（新聞 N2／N3）",
+        "en": "Labor-hour investment (news N2/N3)"
+      },
+      "source_ids": [
+        "S7",
+        "S8"
+      ]
+    }
+  },
+  "pending": {},
+  "call_note": {
+    "zh": "標示「earnings call」的句子取自 Q4 FY2026 財報電話會議逐字稿，由 D 摘錄；A 尚未取得原文核對。電話會議數字多為非 GAAP，利潤率與營收一律採用新聞稿與 10-K。",
+    "en": "Statements citing the 'earnings call' come from the Q4 FY2026 call transcript, excerpted by D; A has not checked the transcript. Call figures are mostly non-GAAP, so margins and revenue use the releases and the 10-K."
+  },
+  "keys": {
+    "status": "final",
+    "_note": "每格一句重點，由 A 從 D 的內容整理，待 D 確認。One-line key point per block, condensed by A from D's text; pending D's confirmation.",
+    "key_partners": {
+      "zh": "咖啡生豆、乳品、食品與包材供應商",
+      "en": "Suppliers of green coffee, dairy, food and packaging"
+    },
+    "key_activities": {
+      "zh": "自行採購烘焙配送；改革：服務模式、門市改造、關店",
+      "en": "In-house sourcing, roasting, distribution; plan: service model, remodels, closures"
+    },
+    "key_resources": {
+      "zh": "自營門市 11,018 → 10,902 家、門市員工與品牌",
+      "en": "Company stores 11,018 → 10,902; store staff and the brand"
+    },
+    "value_propositions": {
+      "zh": "「星巴克體驗」：服務、便利、第三空間",
+      "en": "The Starbucks Experience: service, convenience, third place"
+    },
+    "customer_relationships": {
+      "zh": "Starbucks Rewards 會員制度",
+      "en": "Starbucks Rewards loyalty program"
+    },
+    "channels": {
+      "zh": "自營門市為主，加上 App 預先點餐、得來速、外送",
+      "en": "Mainly company stores, plus app ordering, drive-thru, delivery"
+    },
+    "customer_segments": {
+      "zh": "10-K 未明確定義；Rewards 會員是成長主力",
+      "en": "Not defined in the 10-K; Rewards members drive growth"
+    },
+    "revenue_streams": {
+      "zh": "自營門市銷售為主，北美營收回升",
+      "en": "Mostly company-store sales; NA revenue recovered"
+    },
+    "cost_structure": {
+      "zh": "門市營運費用占比持續上升，壓低利益率",
+      "en": "Store operating cost share keeps rising, holding down margin"
+    }
+  }
+}

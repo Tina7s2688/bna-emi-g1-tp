@@ -1,0 +1,7 @@
+metric,period,value,unit,scope,source_url,entered_by,checked_by
+revenue,FY2024,27009.5,USD millions,North America segment,https://www.sec.gov/Archives/edgar/data/829224/000082922426000162/sbux-20260927.htm,B,A (vs SEC 8-K Ex.99.1); C pending
+revenue,FY2025,27373.1,USD millions,North America segment,https://www.sec.gov/Archives/edgar/data/829224/000082922426000162/sbux-20260927.htm,B,A (vs SEC 8-K Ex.99.1); C pending
+revenue,FY2026,28897.8,USD millions,North America segment,https://www.sec.gov/Archives/edgar/data/829224/000082922426000162/sbux-20260927.htm,B,A (vs SEC 8-K Ex.99.1); C pending
+operating_income,FY2024,5355.3,USD millions,North America segment,https://www.sec.gov/Archives/edgar/data/829224/000082922426000162/sbux-20260927.htm,B,A (vs SEC 8-K Ex.99.1); C pending
+operating_income,FY2025,3156.7,USD millions,North America segment,https://www.sec.gov/Archives/edgar/data/829224/000082922426000162/sbux-20260927.htm,B,A (vs SEC 8-K Ex.99.1); C pending
+operating_income,FY2026,3454.2,USD millions,North America segment,https://www.sec.gov/Archives/edgar/data/829224/000082922426000162/sbux-20260927.htm,B,A (vs SEC 8-K Ex.99.1); C pending

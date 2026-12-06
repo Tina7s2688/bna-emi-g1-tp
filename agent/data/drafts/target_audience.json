@@ -1,0 +1,85 @@
+{
+ "summary": "Starbucks North America targets customers who value convenience, digital integration, and the \"third place\" experience, incentivizing repeat visits through a tiered loyalty program.",
+ "points": [
+  {
+   "text": "The company targets customers who value the \"third place\" experience, which is a core focus of the \"Back to Starbucks\" plan to improve customer service.",
+   "type": "fact",
+   "evidence": [
+    "E020"
+   ],
+   "quote": "relentlessly focused on reclaiming the third place",
+   "bmc_blocks": [
+    "customer_segments"
+   ],
+   "check": "pass",
+   "problems": []
+  },
+  {
+   "text": "Starbucks engages customers through a digital-first strategy, utilizing a mobile app for ordering, payment, and personalized experiences to drive visit frequency.",
+   "type": "fact",
+   "evidence": [
+    "E032"
+   ],
+   "quote": "provides customers with a seamless and personalized digital experience",
+   "bmc_blocks": [
+    "customer_segments",
+    "channels"
+   ],
+   "check": "pass",
+   "problems": []
+  },
+  {
+   "text": "The loyalty program is a key driver for the target audience, using a tiered membership structure to encourage engagement and repeat visits.",
+   "type": "fact",
+   "evidence": [
+    "E057"
+   ],
+   "quote": "designed to increase the frequency of coffeehouse visits",
+   "bmc_blocks": [
+    "customer_segments",
+    "customer_relationships"
+   ],
+   "check": "pass",
+   "problems": []
+  },
+  {
+   "text": "Persona: The \"Digital Loyalist\" is a customer who uses the Starbucks Mobile App for seamless ordering and payment [E032], is enrolled in the tiered Starbucks Rewards program to earn Stars [E057], and values the \"third place\" environment for human connection [E020].",
+   "type": "inference",
+   "evidence": [
+    "E020",
+    "E032",
+    "E057"
+   ],
+   "quote": "seamless and personalized digital experience",
+   "bmc_blocks": [
+    "customer_segments"
+   ],
+   "check": "pass",
+   "problems": []
+  }
+ ],
+ "not_enough_evidence": [
+  "Demographic data such as age, income, or specific geographic distribution of the customer base is not provided in the evidence.",
+  "Specific behavioral differences between casual customers and loyalty members beyond visit frequency are not detailed in the evidence."
+ ],
+ "section": "target_audience",
+ "owner": "D",
+ "title": "Target audience & persona",
+ "model": "gemini-3.1-flash-lite",
+ "playbook": "playbook-v1",
+ "status": "ai_draft",
+ "evidence_ids": [
+  "E020",
+  "E032",
+  "E035",
+  "E057",
+  "E058",
+  "E059",
+  "E060",
+  "E061",
+  "E062",
+  "E063",
+  "E064",
+  "E065"
+ ]
+}

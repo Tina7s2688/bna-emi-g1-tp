@@ -1,0 +1,533 @@
+[
+  {
+    "item": {
+      "id": "N1",
+      "title": "Starbucks Is Up 16% Since September as Holiday Merch Becomes \"a Cultural Phenomenon\"",
+      "date": "2026-11-20",
+      "source": "Yahoo Finance / TIKR (excerpt provided by D)",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/starbucks-16-since-september-holiday-101059114.html",
+      "market": "US and global (mixed)",
+      "text_file": "news_text/N1.txt",
+      "headline_only": false
+    },
+    "result": {
+      "summary": {
+        "zh": "星巴克股價自九月以來上漲 16%，受惠於節日商品熱銷及美國市場強勁的第四季表現。",
+        "en": "Starbucks stock is up 16% since September, driven by the popularity of holiday merchandise and strong Q4 performance in the U.S. market."
+      },
+      "steps": {
+        "fact": {
+          "zh": "星巴克報告 FY2026 第四季北美營收為 73 億美元，佔該季度總營收 91 億美元的大部分。",
+          "en": "Starbucks reported North America revenue of $7.3 billion for Q4 FY2026, representing the majority of the $9.1 billion total revenue for the quarter.",
+          "label": "source_fact"
+        },
+        "relevance": {
+          "zh": "北美市場是星巴克的主要營收來源，其成長表現對公司整體財務狀況至關重要。",
+          "en": "The North American market is the primary revenue driver for Starbucks, making its growth performance critical to the company's overall financial health.",
+          "label": "ai_interpretation"
+        },
+        "mechanism": {
+          "zh": "北美營收成長 6.2% 與該地區 7.7% 的同店銷售成長相呼應，顯示門市營運效率提升。",
+          "en": "The 6.2% growth in North America revenue aligns with the 7.7% comparable sales growth in the region, indicating improved store operational efficiency.",
+          "label": "ai_interpretation"
+        },
+        "affected": {
+          "zh": "北美市場的營業利益率從 4.5% 提升至 12.3%，顯示獲利能力顯著改善。",
+          "en": "The operating margin in the North American market improved from 4.5% to 12.3%, indicating a significant improvement in profitability.",
+          "label": "source_fact"
+        },
+        "directions": {
+          "zh": "未來應持續監控節日商品對平均客單價的貢獻，以及北美市場在 FY2027 的同店銷售成長目標。",
+          "en": "Future analysis should continue to monitor the contribution of holiday merchandise to the average ticket size and the North American market's comparable sales growth target for FY2027.",
+          "label": "ai_interpretation"
+        }
+      },
+      "bmc_blocks": [
+        {
+          "block": "revenue_streams",
+          "reason": {
+            "zh": "節日商品與飲料銷售成為推動營收成長的關鍵因素。",
+            "en": "Holiday merchandise and beverage sales have become key drivers for revenue growth."
+          }
+        },
+        {
+          "block": "value_propositions",
+          "reason": {
+            "zh": "節日商品被視為文化現象，增強了品牌吸引力與顧客參與度。",
+            "en": "Holiday merchandise is perceived as a cultural phenomenon, enhancing brand appeal and customer engagement."
+          }
+        }
+      ],
+      "related_kpis": [
+        {
+          "metric_en": "Total net revenues",
+          "fiscal_year": "FY2026",
+          "note": {
+            "zh": "FY2026 全年總營收為 37910.6 百萬美元。",
+            "en": "Total net revenues for full-year FY2026 were 37910.6 USD millions."
+          }
+        },
+        {
+          "metric_en": "Operating margin",
+          "fiscal_year": "FY2026",
+          "note": {
+            "zh": "FY2026 全年營業利益率為 9.74%。",
+            "en": "Operating margin for full-year FY2026 was 9.74%."
+          }
+        }
+      ],
+      "bmc_indicator": {
+        "color": "yellow",
+        "reason": {
+          "zh": "節日銷售表現強勁且北美市場獲利能力顯著提升，對業務模式產生具體影響。",
+          "en": "Strong holiday sales performance and significant improvement in North American market profitability have a specific impact on the business model."
+        }
+      },
+      "evidence_status": "sufficient"
+    },
+    "status": "needs_team_review",
+    "reasons": [
+      "數字未標明期間 Period not stated: ['The 6.2% growth in North America revenue aligns with the 7.7', 'The operating margin in the North American market improved f']"
+    ],
+    "model": "gemini-3.1-flash-lite",
+    "prompt_version": "news-v3",
+    "cache_key": "810c864bd2031928ff10be8688b79de4e4c6d0c25a674d5be68500d992a1e019",
+    "usage": {
+      "promptTokenCount": 3095,
+      "candidatesTokenCount": 1015,
+      "totalTokenCount": 4110,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 3095
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "analyzed_at": "2026-11-23T12:22:30+00:00"
+  },
+  {
+    "item": {
+      "id": "N2",
+      "title": "Starbucks Reports Q4 and Full Fiscal Year 2026 Results",
+      "date": "2026-10-29",
+      "source": "Starbucks press release, Form 8-K Exhibit 99.1, SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/829224/000082922426000154/sbux-09272026xearningsrele.htm",
+      "market": "Global, with North America segment",
+      "text_file": "news_text/N2.txt",
+      "headline_only": false
+    },
+    "result": {
+      "summary": {
+        "zh": "星巴克 FY2026 全年營收成長 2% 至 379 億美元，營業利益率提升至 9.7%。成長主要受惠於「回到星巴克」計畫及北美市場的強勁表現，儘管中國業務轉型為授權模式影響了國際營收。",
+        "en": "Starbucks reported a 2% increase in full-year FY2026 net revenues to $37.9 billion, with operating margin expanding to 9.7%. Growth was driven by the 'Back to Starbucks' plan and strong performance in North America, despite the impact of transitioning China operations to a licensed model on international revenues."
+      },
+      "steps": {
+        "fact": {
+          "zh": "FY2026 全年合併營收為 379.106 億美元，較 FY2025 的 371.844 億美元成長 2%。",
+          "en": "Total net revenues for full-year FY2026 were $37910.6 million, a 2% increase from $37184.4 million in FY2025.",
+          "label": "source_fact"
+        },
+        "relevance": {
+          "zh": "北美市場在 FY2026 第四季的營收為 73.284 億美元，較去年同期成長 6%。",
+          "en": "North America segment net revenues were $7328.4 million in Q4 FY2026, a 6% increase over Q4 FY2025.",
+          "label": "source_fact"
+        },
+        "mechanism": {
+          "zh": "北美市場營收成長主要歸因於自營門市營收增加，受惠於 7.9% 的同店銷售成長，包括 5.0% 的平均客單價提升及 2.7% 的交易量成長。",
+          "en": "North America revenue growth was primarily driven by an increase in company-operated coffeehouse revenue, resulting from a 7.9% increase in comparable coffeehouse sales, driven by a 5.0% increase in average ticket and a 2.7% increase in comparable transactions.",
+          "label": "source_fact"
+        },
+        "affected": {
+          "zh": "北美市場 FY2026 第四季營業利益大幅成長至 8.984 億美元，營業利益率由 4.5% 提升至 12.3%。",
+          "en": "North America segment operating income increased to $898.4 million in Q4 FY2026, with operating margin expanding from 4.5% to 12.3%.",
+          "label": "source_fact"
+        },
+        "directions": {
+          "zh": "建議持續監控「回到星巴克」計畫對北美門市營運效率的長期影響，以及授權模式轉型對國際市場獲利能力的貢獻。",
+          "en": "It is recommended to continue monitoring the long-term impact of the 'Back to Starbucks' plan on North American store operational efficiency and the contribution of the licensed model transition to international profitability.",
+          "label": "ai_interpretation"
+        }
+      },
+      "bmc_blocks": [
+        {
+          "block": "revenue_streams",
+          "reason": {
+            "zh": "中國業務轉型為授權模式導致國際營收結構改變，影響了自營與授權營收的比例。",
+            "en": "The transition of China operations to a licensed model has shifted the international revenue structure, affecting the mix between company-operated and licensed revenues."
+          }
+        },
+        {
+          "block": "cost_structure",
+          "reason": {
+            "zh": "「回到星巴克」計畫涉及門市重組與減損，影響了 FY2026 的營運費用結構。",
+            "en": "The 'Back to Starbucks' plan involves store restructuring and impairments, impacting the operating expense structure in FY2026."
+          }
+        }
+      ],
+      "related_kpis": [
+        {
+          "metric_en": "Total net revenues",
+          "fiscal_year": "FY2026",
+          "note": {
+            "zh": "全年營收達 37910.6 百萬美元。",
+            "en": "Full-year revenue reached $37910.6 million."
+          }
+        },
+        {
+          "metric_en": "Operating margin",
+          "fiscal_year": "FY2026",
+          "note": {
+            "zh": "全年營業利益率為 9.74%。",
+            "en": "Full-year operating margin was 9.74%."
+          }
+        }
+      ],
+      "bmc_indicator": {
+        "color": "yellow",
+        "reason": {
+          "zh": "中國業務轉型及「回到星巴克」計畫導致營收與成本結構發生顯著變動。",
+          "en": "The transition of China operations and the 'Back to Starbucks' plan have caused significant changes in revenue and cost structures."
+        }
+      },
+      "evidence_status": "sufficient"
+    },
+    "status": "needs_team_review",
+    "reasons": [
+      "中文換算金額與來源不符 Converted amounts don't match the source: ['73.284億']",
+      "數字未標明期間 Period not stated: ['North America revenue growth was primarily driven by an incr']"
+    ],
+    "model": "gemini-3.1-flash-lite",
+    "prompt_version": "news-v3",
+    "cache_key": "74ecbcdd83aa92244d7dd1f7e3662fdd99fbbd673a0ec6ea2fd578b151a719d6",
+    "usage": {
+      "promptTokenCount": 11516,
+      "candidatesTokenCount": 1223,
+      "totalTokenCount": 12739,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 11516
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "analyzed_at": "2026-11-22T10:44:04+00:00"
+  },
+  {
+    "item": {
+      "id": "N3",
+      "title": "Starbucks Reports Q4 and Full Fiscal Year 2025 Results",
+      "date": "2025-10-29",
+      "source": "Starbucks press release, Form 8-K Exhibit 99.1, SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/829224/000082922425000074/sbux-09282025xexhibit991.htm",
+      "market": "Global, with North America segment",
+      "text_file": "news_text/N3.txt",
+      "headline_only": false
+    },
+    "result": {
+      "summary": {
+        "zh": "星巴克發布 FY2025 全年財報，營收成長 3% 至 371.84 億美元，但受重組成本及「重返星巴克」策略投資影響，營業利益率顯著下滑。",
+        "en": "Starbucks reported full-year FY2025 results with net revenues increasing 3% to $37.1844 billion, though operating margins contracted significantly due to restructuring costs and investments in the 'Back to Starbucks' strategy."
+      },
+      "steps": {
+        "fact": {
+          "zh": "FY2025 全年合併營收為 371.84 億美元，較 FY2024 成長 3%。",
+          "en": "Consolidated net revenues for full-year FY2025 were $37.1844 billion, an increase of 3% over FY2024.",
+          "label": "source_fact"
+        },
+        "relevance": {
+          "zh": "營收成長反映了公司在「重返星巴克」策略下的初步營運表現。",
+          "en": "Revenue growth reflects the company's initial operational performance under the 'Back to Starbucks' strategy.",
+          "label": "ai_interpretation"
+        },
+        "mechanism": {
+          "zh": "FY2025 營業利益率下滑至 7.9%，主要歸因於門市關閉的重組成本、支援組織簡化及勞動力投資。",
+          "en": "The operating margin for FY2025 contracted to 7.9%, primarily attributed to restructuring costs from store closures, simplification of the support organization, and labor investments.",
+          "label": "source_fact"
+        },
+        "affected": {
+          "zh": "北美自營門市在 FY2025 第四季面臨重組壓力，導致該區營業利益率降至 4.5%。",
+          "en": "North America company-operated stores faced restructuring pressure in Q4 FY2025, causing the segment's operating margin to drop to 4.5%.",
+          "label": "source_fact"
+        },
+        "directions": {
+          "zh": "未來應持續監控「重返星巴克」策略對門市營運效率的改善程度，以及重組後對長期獲利能力的影響。",
+          "en": "Future monitoring should focus on the improvement of store operational efficiency under the 'Back to Starbucks' strategy and the impact of restructuring on long-term profitability.",
+          "label": "ai_interpretation"
+        }
+      },
+      "bmc_blocks": [
+        {
+          "block": "cost_structure",
+          "reason": {
+            "zh": "FY2025 包含 8.92 億美元的重組與減損費用，顯著影響成本結構。",
+            "en": "FY2025 included $892.0 million in restructuring and impairments, significantly impacting the cost structure."
+          }
+        },
+        {
+          "block": "value_propositions",
+          "reason": {
+            "zh": "「重返星巴克」策略旨在透過改善門市環境與服務，重建品牌價值。",
+            "en": "The 'Back to Starbucks' strategy aims to rebuild brand value by improving store environments and service."
+          }
+        }
+      ],
+      "related_kpis": [
+        {
+          "metric_en": "Total net revenues",
+          "fiscal_year": "FY2025",
+          "note": {
+            "zh": "FY2025 全年營收為 371.84 億美元。",
+            "en": "Full-year FY2025 revenue was $37.1844 billion."
+          }
+        },
+        {
+          "metric_en": "Operating margin",
+          "fiscal_year": "FY2025",
+          "note": {
+            "zh": "FY2025 全年營業利益率為 7.9%。",
+            "en": "Full-year FY2025 operating margin was 7.9%."
+          }
+        }
+      ],
+      "bmc_indicator": {
+        "color": "red",
+        "reason": {
+          "zh": "大規模門市重組與營業利益率顯著收縮，代表公司營運結構發生重大變動。",
+          "en": "Large-scale store restructuring and significant operating margin contraction represent a major shift in the company's operational structure."
+        }
+      },
+      "evidence_status": "sufficient"
+    },
+    "status": "needs_team_review",
+    "reasons": [
+      "紅燈須團隊確認 Red indicator needs team confirmation"
+    ],
+    "model": "gemini-3.1-flash-lite",
+    "prompt_version": "news-v3",
+    "cache_key": "92ae6d073c19ba2d47cc999492bd2ce00f31428bf8f56400c012c07012c89886",
+    "usage": {
+      "promptTokenCount": 12075,
+      "candidatesTokenCount": 1078,
+      "totalTokenCount": 13153,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 12075
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "analyzed_at": "2026-11-22T10:44:13+00:00"
+  },
+  {
+    "item": {
+      "id": "S8K-20260924",
+      "title": "Starbucks Form 8-K: Exit / restructuring costs 退出或重組成本; Regulation FD disclosure 公開揭露",
+      "date": "2026-09-24",
+      "source": "Starbucks Form 8-K (2.05, 7.01), SEC EDGAR — found automatically",
+      "url": "https://www.sec.gov/Archives/edgar/data/829224/000082922426000145/sbux-20260922.htm",
+      "market": "Company-wide (SEC filing)",
+      "text_file": "news_text/S8K-20260924.txt",
+      "origin": "auto_sec",
+      "headline_only": false
+    },
+    "result": {
+      "summary": {
+        "zh": "Starbucks 於 2026 年 9 月 24 日發布 Form 8-K，宣布作為「Back to Starbucks」策略的一部分，將關閉約 1% 的北美門市，預計產生 3 億美元的重組費用，並下調 FY2026 全年全球淨新增門市目標。",
+        "en": "Starbucks filed a Form 8-K on September 24, 2026, announcing the closure of approximately 1% of its North American stores as part of the 'Back to Starbucks' strategy, expecting $300 million in restructuring charges and lowering its FY2026 full-year net new global store opening target."
+      },
+      "steps": {
+        "fact": {
+          "zh": "Starbucks 計劃關閉約 1% 的北美門市（超過 18,000 家中的一部分），並預計產生 3 億美元的重組費用，其中 2 億美元為現金支出，1 億美元為非現金資產減損。",
+          "en": "Starbucks plans to close approximately 1% of its more than 18,000 North American coffeehouses and expects to incur $300 million in restructuring charges, consisting of $200 million in cash charges and $100 million in non-cash asset impairments.",
+          "label": "source_fact"
+        },
+        "relevance": {
+          "zh": "此舉旨在優化北美門市組合，剔除未能達到品牌體驗與財務績效預期的門市，屬於「Back to Starbucks」策略的一環。",
+          "en": "This action aims to optimize the North American store portfolio by removing locations that do not meet brand experience and financial performance expectations, as part of the 'Back to Starbucks' strategy.",
+          "label": "source_fact"
+        },
+        "mechanism": {
+          "zh": "關閉門市導致 FY2026 全年全球淨新增門市目標下調至約 440 家，低於先前預測的 600 至 650 家。",
+          "en": "The store closures have led to a reduction in the FY2026 full-year net new global store opening target to approximately 440, down from the previous guidance of 600 to 650.",
+          "label": "source_fact"
+        },
+        "affected": {
+          "zh": "此重組計畫直接影響公司的成本結構與門市擴張速度，預計大部分費用將於 FY2026 全年認列。",
+          "en": "This restructuring plan directly impacts the company's cost structure and store expansion pace, with the majority of charges expected to be recognized in full-year FY2026.",
+          "label": "ai_interpretation"
+        },
+        "directions": {
+          "zh": "建議持續監控 FY2026 全年財報中重組費用對營業利益率的實際影響，並評估國際市場門市擴張是否能有效抵銷北美市場的縮減。",
+          "en": "It is recommended to monitor the actual impact of restructuring charges on the operating margin in the full-year FY2026 financial results and evaluate whether international market expansion can effectively offset the reduction in the North American market.",
+          "label": "ai_interpretation"
+        }
+      },
+      "bmc_blocks": [
+        {
+          "block": "cost_structure",
+          "reason": {
+            "zh": "預計產生 3 億美元的重組費用，包含租約退出成本與員工離職福利。",
+            "en": "Expected to incur $300 million in restructuring charges, including lease exit costs and employee separation benefits."
+          }
+        },
+        {
+          "block": "key_activities",
+          "reason": {
+            "zh": "執行「Back to Starbucks」策略，進行門市組合優化與關閉表現不佳的門市。",
+            "en": "Executing the 'Back to Starbucks' strategy by optimizing the store portfolio and closing underperforming locations."
+          }
+        }
+      ],
+      "related_kpis": [
+        {
+          "metric_en": "Restructuring and impairments",
+          "fiscal_year": "FY2026",
+          "note": {
+            "zh": "FY2026 全年重組與減損金額為 688.6 百萬美元。",
+            "en": "Restructuring and impairments for full-year FY2026 was $688.6 million."
+          }
+        },
+        {
+          "metric_en": "Operating margin",
+          "fiscal_year": "FY2026",
+          "note": {
+            "zh": "FY2026 全年營業利益率為 9.74%。",
+            "en": "Operating margin for full-year FY2026 was 9.74%."
+          }
+        }
+      ],
+      "bmc_indicator": {
+        "color": "yellow",
+        "reason": {
+          "zh": "公司宣布關閉約 1% 的北美門市並產生 3 億美元重組費用，屬於影響成本結構的特定變動。",
+          "en": "The company announced the closure of approximately 1% of North American stores and $300 million in restructuring charges, representing a specific change affecting the cost structure."
+        }
+      },
+      "evidence_status": "sufficient"
+    },
+    "status": "needs_team_review",
+    "reasons": [
+      "數字未標明期間 Period not stated: ['Starbucks plans to close approximately 1% of its more than 1']"
+    ],
+    "model": "gemini-3.1-flash-lite",
+    "prompt_version": "news-v3",
+    "cache_key": "977d30025442c2f27164ad73cac5bbbe89562b6524ee6af8a7ab9e5ed7d3881f",
+    "usage": {
+      "promptTokenCount": 3390,
+      "candidatesTokenCount": 1268,
+      "totalTokenCount": 4658,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 3390
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "analyzed_at": "2026-11-23T12:55:08+00:00"
+  },
+  {
+    "item": {
+      "id": "S8K-20260729",
+      "title": "Starbucks Reports Q3 Fiscal Year 2026 Results",
+      "date": "2026-07-29",
+      "source": "Starbucks Form 8-K (2.02), SEC EDGAR — found automatically",
+      "url": "https://www.sec.gov/Archives/edgar/data/829224/000082922426000129/sbux-06282026xearningsrele.htm",
+      "market": "Company-wide (SEC filing)",
+      "text_file": "news_text/S8K-20260729.txt",
+      "origin": "auto_sec",
+      "headline_only": false
+    },
+    "result": {
+      "summary": {
+        "zh": "Starbucks 在 FY2026 第三季的合併營收下降 1% 至 93 億美元，主要受中國業務轉型為授權合資模式的影響。儘管如此，全球同店銷售額增長 7.9%，且營業利益率因銷售槓桿和關稅退款而擴大。",
+        "en": "Starbucks reported a 1% decrease in consolidated net revenues to $9.3 billion in Q3 FY2026, primarily reflecting the transition of China operations to a licensed joint venture model. Despite this, global comparable store sales increased 7.9%, and operating margins expanded due to sales leverage and tariff refunds."
+      },
+      "steps": {
+        "fact": {
+          "zh": "FY2026 第三季合併營收為 93 億美元，較去年同期下降 1%。",
+          "en": "Consolidated net revenues for Q3 FY2026 were $9.3 billion, a 1% decrease year-over-year.",
+          "label": "source_fact"
+        },
+        "relevance": {
+          "zh": "營收下降主要歸因於將中國零售業務轉型為授權合資模式。",
+          "en": "The revenue decrease is primarily attributed to the conversion of Starbucks retail operations in China to a licensed joint venture model.",
+          "label": "source_fact"
+        },
+        "mechanism": {
+          "zh": "中國業務模式的改變導致自營門市營收減少，但同時增加了對授權商的產品銷售與權利金收入。",
+          "en": "The change in China's business model led to lower company-operated store revenues while contributing to higher product sales to and royalty revenue from licensees.",
+          "label": "ai_interpretation"
+        },
+        "affected": {
+          "zh": "國際部門在 FY2026 第三季的營收下降了 34%。",
+          "en": "The International segment experienced a 34% decrease in net revenues in Q3 FY2026.",
+          "label": "source_fact"
+        },
+        "directions": {
+          "zh": "評估授權合資模式對長期營業利益率與資本配置效率的影響。",
+          "en": "Evaluate the impact of the licensed joint venture model on long-term operating margins and capital allocation efficiency.",
+          "label": "ai_interpretation"
+        }
+      },
+      "bmc_blocks": [
+        {
+          "block": "revenue_streams",
+          "reason": {
+            "zh": "中國業務從自營轉向授權合資模式，改變了該市場的營收結構。",
+            "en": "The transition of China operations from company-operated to a licensed joint venture model has altered the revenue structure in that market."
+          }
+        }
+      ],
+      "related_kpis": [
+        {
+          "metric_en": "Total net revenues",
+          "fiscal_year": "Q3 FY2026",
+          "note": {
+            "zh": "FY2026 第三季合併營收為 93 億美元。",
+            "en": "Consolidated net revenues for Q3 FY2026 were $9.3 billion."
+          }
+        },
+        {
+          "metric_en": "International segment net revenues",
+          "fiscal_year": "Q3 FY2026",
+          "note": {
+            "zh": "FY2026 第三季國際部門營收下降 34% 至 13 億美元。",
+            "en": "International segment net revenues decreased 34% to $1.3 billion in Q3 FY2026."
+          }
+        }
+      ],
+      "bmc_indicator": {
+        "color": "yellow",
+        "reason": {
+          "zh": "中國業務轉型為授權合資模式屬於重大的營運結構調整。",
+          "en": "The transition of China operations to a licensed joint venture model represents a significant structural change in operations."
+        }
+      },
+      "evidence_status": "sufficient"
+    },
+    "status": "needs_team_review",
+    "reasons": [
+      "數字未標明期間 Period not stated: ['Despite this, global comparable store sales increased 7.9%, ']"
+    ],
+    "model": "gemini-3.1-flash-lite",
+    "prompt_version": "news-v3",
+    "cache_key": "d12994ac160b5b172056b93a17fc3d1dcef3ae61b26b5aa49150a85a80370faf",
+    "usage": {
+      "promptTokenCount": 11598,
+      "candidatesTokenCount": 957,
+      "totalTokenCount": 12555,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 11598
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "analyzed_at": "2026-11-23T12:55:37+00:00"
+  }
+]

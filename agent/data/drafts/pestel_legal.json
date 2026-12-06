@@ -1,0 +1,91 @@
+{
+ "summary": "Starbucks faces a complex and evolving legal landscape characterized by increasing regulatory scrutiny, litigation risks, and compliance costs across data privacy, labor, and food safety domains.",
+ "points": [
+  {
+   "text": "Starbucks operates under a complex and fluid regulatory environment where varying interpretations of laws, including those regarding labor, taxes, and artificial intelligence, can increase compliance costs and operational risks.",
+   "type": "fact",
+   "evidence": [
+    "E001",
+    "E049",
+    "E056"
+   ],
+   "quote": "legal frameworks are complex and often subject to varying interpretations",
+   "bmc_blocks": [
+    "cost_structure",
+    "key_activities"
+   ],
+   "pestel": "L",
+   "check": "pass",
+   "problems": []
+  },
+  {
+   "text": "The company faces significant litigation risks from various stakeholders, including employees and regulators, which can lead to substantial legal costs, management distraction, and potential financial penalties even when claims are unfounded.",
+   "type": "fact",
+   "evidence": [
+    "E050"
+   ],
+   "quote": "Even unfounded claims can result in substantial legal costs, management distraction, and potential settlements or penalties.",
+   "bmc_blocks": [
+    "cost_structure"
+   ],
+   "pestel": "L",
+   "check": "pass",
+   "problems": []
+  },
+  {
+   "text": "Data privacy and protection laws, such as the CCPA, impose ongoing compliance obligations and investment requirements, with potential for significant financial and reputational harm if the company fails to safeguard personal data.",
+   "type": "fact",
+   "evidence": [
+    "E048",
+    "E053",
+    "E055"
+   ],
+   "quote": "state laws require ongoing investment in compliance infrastructure.",
+   "bmc_blocks": [
+    "cost_structure",
+    "key_resources"
+   ],
+   "pestel": "L",
+   "check": "pass",
+   "problems": []
+  },
+  {
+   "text": "Regulatory scrutiny regarding food ingredients and health concerns, including potential taxes or regulations on additives, could negatively impact consumer demand and financial results.",
+   "type": "fact",
+   "evidence": [
+    "E021"
+   ],
+   "quote": "increased litigation, regulation and regulatory scrutiny, or taxes on certain food components, ingredients, or additives, could reduce demand",
+   "bmc_blocks": [
+    "value_propositions",
+    "customer_segments"
+   ],
+   "pestel": "L",
+   "check": "pass",
+   "problems": []
+  }
+ ],
+ "not_enough_evidence": [
+  "Specific details on the financial impact of recent legal settlements or the exact cost of compliance infrastructure investments."
+ ],
+ "section": "pestel_legal",
+ "owner": "C",
+ "title": "PESTEL — Legal",
+ "model": "gemini-3.1-flash-lite",
+ "playbook": "playbook-v1",
+ "status": "ai_draft",
+ "evidence_ids": [
+  "E001",
+  "E002",
+  "E021",
+  "E048",
+  "E049",
+  "E050",
+  "E051",
+  "E052",
+  "E053",
+  "E054",
+  "E055",
+  "E056"
+ ]
+}

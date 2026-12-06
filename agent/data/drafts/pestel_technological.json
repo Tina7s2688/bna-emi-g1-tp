@@ -1,0 +1,104 @@
+{
+ "summary": "Starbucks relies heavily on digital platforms and emerging technologies like AI to drive growth and efficiency, but faces significant operational, security, and competitive risks associated with these systems.",
+ "points": [
+  {
+   "text": "Starbucks utilizes an industry-leading digital platform, including mobile ordering and loyalty programs, to enhance customer experience and drive growth as part of its \"Back to Starbucks\" strategy.",
+   "type": "fact",
+   "evidence": [
+    "E032",
+    "E037"
+   ],
+   "quote": "industry-leading digital platform",
+   "bmc_blocks": [
+    "value_propositions",
+    "channels"
+   ],
+   "pestel": "T",
+   "check": "pass",
+   "problems": []
+  },
+  {
+   "text": "The company is actively integrating artificial intelligence to improve operational efficiency and personalize its digital and drive-thru channels.",
+   "type": "fact",
+   "evidence": [
+    "E038"
+   ],
+   "quote": "use of artificial intelligence to enhance our digital and drive-thru channels",
+   "bmc_blocks": [
+    "key_activities",
+    "cost_structure"
+   ],
+   "pestel": "T",
+   "check": "pass",
+   "problems": []
+  },
+  {
+   "text": "Starbucks faces operational risks from its heavy reliance on interconnected IT systems and third-party providers, where any failure or outage could disrupt business and increase costs.",
+   "type": "fact",
+   "evidence": [
+    "E031"
+   ],
+   "quote": "Any failure, inadequacy, inefficiency, or interruption could disrupt operations and adversely affect financial results",
+   "bmc_blocks": [
+    "key_resources",
+    "cost_structure"
+   ],
+   "pestel": "T",
+   "check": "pass",
+   "problems": []
+  },
+  {
+   "text": "The company faces cybersecurity and data privacy threats, including sophisticated AI-enabled attacks, which could damage its reputation and lead to financial loss.",
+   "type": "fact",
+   "evidence": [
+    "E034",
+    "E035",
+    "E041"
+   ],
+   "quote": "increasingly sophisticated threats enabled or accelerated by artificial intelligence",
+   "bmc_blocks": [
+    "key_resources"
+   ],
+   "pestel": "T",
+   "check": "pass",
+   "problems": []
+  },
+  {
+   "text": "Starbucks faces intense competition for skilled technology developers needed to implement its digital growth initiatives.",
+   "type": "fact",
+   "evidence": [
+    "E033"
+   ],
+   "quote": "intense competition for qualified technology systems developers",
+   "bmc_blocks": [
+    "key_resources"
+   ],
+   "pestel": "T",
+   "check": "pass",
+   "problems": []
+  }
+ ],
+ "not_enough_evidence": [
+  "Specific performance metrics or financial outcomes directly attributed to the implementation of AI or new digital technologies."
+ ],
+ "section": "pestel_technological",
+ "owner": "E",
+ "title": "PESTEL — Technological",
+ "model": "gemini-3.1-flash-lite",
+ "playbook": "playbook-v1",
+ "status": "ai_draft",
+ "evidence_ids": [
+  "E030",
+  "E031",
+  "E032",
+  "E033",
+  "E034",
+  "E035",
+  "E036",
+  "E037",
+  "E038",
+  "E039",
+  "E040",
+  "E041"
+ ]
+}

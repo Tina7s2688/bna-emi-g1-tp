@@ -1,0 +1,151 @@
+{
+ "_note": "W13 reviewed content. AI draft (data/drafts) + team handoffs (W13_TEST/handoff_*.md) merged by A on 2026-11-30. t: fact | inference | calc. ev: evidence IDs in data/evidence.json; url: extra source links.",
+ "pestel": {
+  "intro": {"zh": "PESTEL 用來看外部環境對北美星巴克的壓力。每一點都對應 10-K 或財報新聞稿的原文。", "en": "PESTEL scans the external pressures on Starbucks North America. Every point is tied to the 10-K or an earnings release."},
+  "factors": [
+   {"key": "P", "zh": "政治", "en": "Political", "owner": "C", "summary": {"zh": "關稅與貿易政策是主要政治風險，直接影響採購與成本。", "en": "Tariffs and trade policy are the main political risk, hitting sourcing and cost."},
+    "points": [
+     {"t": "fact", "ev": ["E003"], "bmc": ["key_activities", "cost_structure"], "en": "Changing trade policies (tariffs, quotas, sanctions) have in the past required, and could in the future require, time-consuming and expensive changes to how Starbucks operates.", "zh": "貿易政策變動（關稅、配額、制裁）過去曾、未來也可能迫使星巴克做出耗時且昂貴的營運調整。"},
+     {"t": "fact", "ev": ["E002"], "bmc": ["cost_structure"], "en": "The 10-K cites recent tariffs imposed or threatened by the U.S., retaliation by other countries, and changes to trade agreements.", "zh": "10-K 特別提到美國近期實施或威脅實施的關稅、他國報復，以及貿易協定的變動。"},
+     {"t": "fact", "ev": ["E002", "E004"], "bmc": ["key_partners", "key_activities"], "en": "Geopolitical instability and government disruptions (shutdowns, civil unrest) are listed as risks to operations and the supply chain.", "zh": "地緣政治不穩與政府運作中斷（政府停擺、社會動盪）被列為營運與供應鏈風險。"},
+     {"t": "fact", "ev": ["E012", "E001"], "bmc": ["key_partners", "key_resources"], "en": "Protectionist trade and foreign-investment policies are listed among the inherent risks of a global business; sanctions could limit product sourcing.", "zh": "保護主義貿易與外資政策被列為全球經營的固有風險；制裁可能限制產品採購。"}
+    ]},
+   {"key": "E", "zh": "經濟", "en": "Economic", "owner": "B", "summary": {"zh": "星巴克依賴非必需消費，受通膨、利率與營運成本影響（證據為全公司範圍）。", "en": "Starbucks relies on discretionary spending and is exposed to inflation, interest rates and operating costs (evidence is company-wide)."},
+    "points": [
+     {"t": "fact", "ev": ["E010"], "bmc": ["revenue_streams"], "en": "Performance depends on discretionary consumer spending, which inflation, interest-rate changes and downturns can reduce.", "zh": "業績依賴非必需消費支出，通膨、利率變動與景氣衰退都可能使其減少。"},
+     {"t": "fact", "ev": ["E002", "E008", "E010"], "bmc": ["cost_structure"], "en": "Real estate, logistics and commodity costs (coffee, dairy, cocoa) are listed as potential risks to operating cost and profitability if not offset by revenue.", "zh": "不動產、物流與原物料（咖啡、乳品、可可）成本被列為潛在風險，若營收無法抵銷，將影響獲利。"},
+     {"t": "fact", "ev": ["E015", "E016"], "bmc": ["key_resources"], "en": "A formal market-price risk policy uses swaps and forward contracts to hedge commodity, interest-rate and currency risk.", "zh": "公司以正式的市場價格風險政策，用交換與遠期合約避險原物料、利率與匯率風險。"},
+     {"t": "fact", "ev": ["E010"], "bmc": ["customer_segments"], "en": "Economic uncertainty may reduce traffic or shift customers to lower-priced products.", "zh": "經濟不確定可能使來客數下降，或讓顧客轉向較低價產品。"}
+    ]},
+   {"key": "S", "zh": "社會", "en": "Social", "owner": "D", "summary": {"zh": "顧客健康偏好改變、第三空間體驗與工會化，是主要社會因素。", "en": "Changing health preferences, the third-place experience and unionization are the main social factors."},
+    "points": [
+     {"t": "fact", "ev": ["E020"], "bmc": ["value_propositions", "customer_relationships"], "en": "Per management, reclaiming the 'third place' and customer service are core pillars of the company-wide Back to Starbucks strategy.", "zh": "管理層表示，找回「第三空間」與顧客服務，是全公司 Back to Starbucks 策略的核心。"},
+     {"t": "fact", "ev": ["E021", "E023"], "bmc": ["value_propositions", "customer_segments"], "en": "Shifting health, wellness and weight-management preferences are a demand risk if offerings do not adapt.", "zh": "健康、養生與體重管理偏好改變，若產品未能調整，會形成需求風險。"},
+     {"t": "fact", "ev": ["E024", "E025"], "bmc": ["key_activities", "cost_structure"], "en": "About 6% of U.S. company-operated stores are unionized (as of Sep 27, 2026), with possible cost, culture and flexibility risks.", "zh": "截至 2026/9/27，約 6% 的美國自營門市已成立工會，可能帶來成本、文化與營運彈性風險。"},
+     {"t": "fact", "ev": ["E022"], "bmc": ["key_resources", "key_activities"], "en": "In some markets, competition for qualified staff and training a dispersed workforce make a consistent customer experience harder.", "zh": "在部分市場，人才競爭與分散員工的訓練難度，使維持一致的顧客體驗更困難。"}
+    ]},
+   {"key": "T", "zh": "科技", "en": "Technological", "owner": "E", "summary": {"zh": "數位平台與 AI 是成長工具，但也帶來系統、資安與人才風險。", "en": "Digital platforms and AI support growth but bring system, security and talent risks."},
+    "points": [
+     {"t": "fact", "ev": ["E032", "E037"], "bmc": ["value_propositions", "channels"], "en": "The digital platform (mobile ordering, loyalty) supports the customer experience within Back to Starbucks.", "zh": "數位平台（行動點餐、會員）在 Back to Starbucks 中支撐顧客體驗。"},
+     {"t": "fact", "ev": ["E038"], "bmc": ["key_activities", "cost_structure"], "en": "The company plans to use AI to enhance its digital and drive-thru channels and enable efficiencies.", "zh": "公司計畫運用 AI 強化數位與得來速通路，並提升效率。"},
+     {"t": "fact", "ev": ["E031"], "bmc": ["key_resources", "cost_structure"], "en": "Reliance on interconnected IT systems and third-party providers means outages could disrupt business and raise costs.", "zh": "依賴相互連結的 IT 系統與第三方服務，一旦中斷可能影響營運並增加成本。"},
+     {"t": "fact", "ev": ["E034", "E035", "E041"], "bmc": ["key_resources"], "en": "Cybersecurity and data-privacy threats, including AI-enabled attacks, could harm reputation and finances.", "zh": "資安與資料隱私威脅（包括 AI 驅動的攻擊）可能損害商譽與財務。"},
+     {"t": "fact", "ev": ["E033"], "bmc": ["key_resources"], "en": "Competition for skilled technology developers affects digital initiatives.", "zh": "科技人才競爭影響數位計畫的推動。"}
+    ]},
+   {"key": "En", "zh": "環境", "en": "Environmental", "owner": "E", "summary": {"zh": "氣候變遷影響咖啡供應與價格；環保法規與稅負增加成本。", "en": "Climate change affects coffee supply and price; environmental rules and taxes add cost."},
+    "points": [
+     {"t": "fact", "ev": ["E042", "E044"], "bmc": ["key_resources", "cost_structure"], "en": "Climate change and extreme weather threaten the supply, quality and price of coffee and key ingredients.", "zh": "氣候變遷與極端天氣威脅咖啡與主要原料的供應、品質與價格。"},
+     {"t": "fact", "ev": ["E042"], "bmc": ["key_activities", "cost_structure"], "en": "Wildfires and droughts can disrupt operations and close coffeehouses.", "zh": "野火與乾旱可能中斷營運並造成門市暫停營業。"},
+     {"t": "fact", "ev": ["E043", "E045"], "bmc": ["cost_structure"], "en": "Rules on carbon emissions, plastic use and water may raise compliance costs and capital spending.", "zh": "碳排、塑膠使用與用水相關法規可能增加合規成本與資本支出。"},
+     {"t": "fact", "ev": ["E046"], "bmc": ["key_partners", "key_activities"], "en": "Starbucks operates farmer support centers to promote sustainable farming practices.", "zh": "星巴克設有咖啡農支援中心，推廣永續耕作。"},
+     {"t": "fact", "ev": ["E043"], "bmc": ["cost_structure", "revenue_streams"], "en": "Environmental taxes such as plastic-packaging levies can raise costs or reduce consumption.", "zh": "塑膠包材稅等環保稅可能提高成本或降低消費。"}
+    ]},
+   {"key": "L", "zh": "法律", "en": "Legal", "owner": "C", "summary": {"zh": "法規複雜、訴訟、隱私法與勞動法，構成持續的合規成本。", "en": "Complex laws, litigation, privacy and labor rules create ongoing compliance cost."},
+    "points": [
+     {"t": "fact", "ev": ["E049", "E056"], "bmc": ["cost_structure", "key_activities"], "en": "Laws on trade, labor, tax, food, privacy and AI are complex and variously interpreted; this may lead to inadvertent non-compliance, higher compliance cost, or civil/criminal liability.", "zh": "貿易、勞動、稅務、食品、隱私與 AI 相關法律複雜且解讀不一，可能導致無意違規、合規成本上升，甚至民刑事責任。"},
+     {"t": "fact", "ev": ["E050"], "bmc": ["cost_structure"], "en": "Starbucks faces litigation from employees, customers, regulators, suppliers and shareholders; even unfounded claims bring legal cost and distraction.", "zh": "星巴克面臨來自員工、顧客、主管機關、供應商與股東的訴訟；即使無理的訴訟也會帶來法律成本與管理分心。"},
+     {"t": "fact", "ev": ["E055", "E051", "E048", "E053"], "bmc": ["cost_structure", "key_resources"], "en": "State privacy laws such as the CCPA require ongoing compliance investment; the FTC and state attorneys general apply consumer-protection law to online data practices.", "zh": "CCPA 等州隱私法要求持續投入合規；FTC 與各州檢察長也以消費者保護法規範線上資料行為。"},
+     {"t": "fact", "ev": ["E021"], "bmc": ["value_propositions", "customer_segments"], "en": "Scrutiny, litigation or taxes on food ingredients and additives could reduce demand.", "zh": "對食品成分與添加物的監管、訴訟或課稅，可能降低需求。"},
+     {"t": "fact", "ev": ["E087"], "url": [{"label": "FY2026 10-K", "url": "https://www.sec.gov/Archives/edgar/data/829224/000082922426000162/sbux-20260927.htm"}], "bmc": ["cost_structure"], "en": "About 6% of U.S. company-operated coffeehouses are unionized; union organizing is listed among labor cost risks.", "zh": "約 6% 的美國自營門市有工會；工會組織被列為勞動成本風險之一。"}
+    ]}
+  ]
+ },
+ "audience": {
+  "summary": {"zh": "10-K 沒有正式定義人口統計上的顧客區隔；能確認的是：公司重視第三空間體驗，並用 App 與分級會員提高來店頻率。", "en": "The 10-K does not formally define demographic segments. What we can confirm: the company emphasizes the third-place experience, and uses the app and tiered rewards to raise visit frequency."},
+  "points": [
+   {"t": "fact", "ev": ["E020"], "bmc": ["customer_segments"], "en": "Company statements focus on reclaiming the 'third place' experience and better customer service; filings do not define demographic segments.", "zh": "公司聲明著重找回「第三空間」體驗與改善服務；財報未定義人口統計區隔。"},
+   {"t": "fact", "ev": ["E032"], "bmc": ["customer_segments", "channels"], "en": "Customers are engaged through the Starbucks app (Mobile Order & Pay, personalization); stored value and loyalty are designed to raise visit frequency.", "zh": "透過星巴克 App（行動點餐支付、個人化）與顧客互動；儲值與會員制度用來提高來店頻率。"},
+   {"t": "fact", "ev": ["E057"], "bmc": ["customer_segments", "customer_relationships"], "en": "Starbucks Rewards became tiered (Green, Gold, Reserve) in Q2 FY2026, including in the U.S. and Canada, to drive visit frequency.", "zh": "Starbucks Rewards 於 FY2026 第二季改為分級制（Green、Gold、Reserve），包括美國與加拿大，以提高來店頻率。"}
+  ],
+  "persona": {"t": "inference", "ev": ["E032", "E057", "E020"], "name": {"zh": "數位常客（Digital Loyalist）", "en": "The Digital Loyalist"},
+   "traits": [
+    {"zh": "用 App 點餐、付款", "en": "Orders and pays in the app", "ev": ["E032"]},
+    {"zh": "參加分級 Rewards，累積星星", "en": "Collects Stars in tiered Rewards", "ev": ["E057"]},
+    {"zh": "重視第三空間的顧客體驗", "en": "Values the third-place experience", "ev": ["E020"]}
+   ],
+   "note": {"zh": "示意人物：由財報揭露歸納，不是公司官方區隔；年齡、收入、地區等人口資料，財報沒有提供。", "en": "Illustrative persona synthesized from filings, not an official company segment. Age, income and location are not in the filings."}}
+ },
+ "focus": {
+  "verdict": {"zh": "兩側都有：10-K 列出的目標同時包含振興門市、提升顧客體驗與提高效率；公開訊息強調顧客體驗，但證據無法顯示哪一側投資較多。", "en": "Both sides: the 10-K lists revitalizing coffeehouses, enhancing the customer experience and improving efficiency; public messaging stresses the customer side, but the evidence does not show which side got more investment."},
+  "verdict_src": [{"label": "about.starbucks.com (2026)", "url": "https://about.starbucks.com/stories/2026/back-to-starbucks-two-years-of-progress-coffee-connection-and-community/"}],
+  "verdict_ev": ["E071"],
+  "right": [
+   {"t": "fact", "ev": ["E020", "E075"], "bmc": ["customer_segments", "value_propositions", "customer_relationships"], "en": "Customer experience, human connection and the third place are stated priorities.", "zh": "顧客體驗、人與人的連結、第三空間是公司明說的重點。"},
+   {"t": "inference", "ev": ["E066", "E068"], "bmc": ["value_propositions", "key_activities"], "en": "Labor-hour investment and the Green Apron Service model reflect a focus on in-store service.", "zh": "增加工時與 Green Apron 服務模式，反映對門市服務的重視。"}
+  ],
+  "left": [
+   {"t": "fact", "ev": ["E071", "E038"], "bmc": ["key_activities", "key_resources", "cost_structure"], "en": "The support organization was restructured company-wide, and underperforming North America coffeehouses were closed.", "zh": "全公司重整支援組織，並關閉北美表現不佳的門市。"},
+   {"t": "fact", "ev": ["E038"], "bmc": ["key_activities", "key_resources"], "en": "The company plans to strengthen the supply chain and use AI in digital and drive-thru channels.", "zh": "公司計畫強化供應鏈，並在數位與得來速通路運用 AI。"}
+  ]
+ },
+ "value_chain": {
+  "summary": {"zh": "北美最大的成本是門市營運（51.5%），其次是產品與配送（28.7%）。", "en": "In North America, running the stores is the biggest cost (51.5%), then product and distribution (28.7%)."},
+  "points": [
+   {"t": "fact", "ev": ["E076"], "bmc": ["key_activities", "key_resources"], "en": "Supply-chain activities: sourcing, procuring, manufacturing, warehousing and transporting products for company-operated and licensed stores and Channel Development.", "zh": "供應鏈活動：採購、製造、倉儲與運輸，供應自營、授權門市與通路發展事業。"},
+   {"t": "fact", "ev": ["E008"], "bmc": ["key_activities"], "en": "Forward-looking risks include whether the supply chain can scale and improve forecasting, planning, production and logistics.", "zh": "前瞻風險包括供應鏈能否擴充，並改善預測、規劃、生產與物流。"},
+   {"t": "fact", "ev": ["E076", "E077"], "bmc": ["cost_structure"], "en": "North America product and distribution costs were 28.7% of revenue in FY2026, up from 27.9%.", "zh": "北美產品與配送成本占營收 28.7%（FY2026），高於前一年的 27.9%。"},
+   {"t": "fact", "ev": ["E077"], "bmc": ["cost_structure"], "en": "North America coffeehouse operating expenses were the largest cost at 51.5% of revenue in FY2026 (51.0% in FY2025).", "zh": "北美門市營運費用是最大成本，占營收 51.5%（FY2026；FY2025 為 51.0%）。"}
+  ],
+  "chain": [
+   {"zh": "採購咖啡生豆", "en": "Source green coffee"}, {"zh": "烘焙與製造", "en": "Roast & manufacture"}, {"zh": "倉儲與配送", "en": "Warehouse & distribute"}, {"zh": "門市營運（最大成本）", "en": "Run the stores (largest cost)"}, {"zh": "App、得來速、外送", "en": "App, drive-thru, delivery"}
+  ]
+ },
+ "competition": {
+  "summary": {"zh": "10-K 沒有點名競爭者；下列對手資料來自各自的財報或官方新聞。對手為日曆季度，星巴克為 9 月結束的會計年度，不做直接比較。", "en": "The 10-K names no competitors; rival facts come from their own filings or official releases. Rivals report calendar quarters while Starbucks' fiscal year ends in September, so we do not compare them directly."},
+  "points": [
+   {"t": "fact", "ev": ["E083"], "bmc": ["value_propositions"], "en": "Customers choose on product quality, brand, service, experience, convenience and price.", "zh": "顧客依產品品質、品牌、服務、體驗、便利與價格選擇。"},
+   {"t": "fact", "ev": ["E083", "E065"], "bmc": ["value_propositions", "customer_segments"], "en": "Main rivals are specialty coffee retailers, large quick-service restaurants and ready-to-drink coffee; U.S. QSR rivals pricing at or below Starbucks could force more promotion or price cuts.", "zh": "主要對手是精品咖啡、大型速食與即飲咖啡；美國速食業者若以同價或更低價競爭，星巴克可能需增加促銷或降價。"},
+   {"t": "fact", "ev": ["E083", "E085"], "bmc": ["key_resources"], "en": "Starbucks competes for prime retail locations and qualified staff.", "zh": "星巴克也在爭奪黃金店面與人才。"},
+   {"t": "fact", "ev": ["E006", "E087"], "bmc": ["customer_relationships"], "en": "Rival discounting, new products, category expansion and marketing can affect results.", "zh": "對手的折扣、新品、品類擴張與行銷都可能影響業績。"}
+  ],
+  "rivals": [
+   {"name": "Dutch Bros", "zh": "2026 Q3 營收 +29.8% 至 5.498 億美元；同店銷售 +5.4%；新開 48 家。門市飲料食品包材成本 25.6%、人力 26.7%（定義與星巴克不同）。", "en": "Q3 2026 revenue +29.8% to $549.8M; same-shop sales +5.4%; 48 new shops. Shop beverage/food/packaging 25.6%, labor 26.7% of shop revenue (definitions differ from Starbucks).", "url": [{"label": "Dutch Bros Q3 2026 (SEC)", "url": "https://www.sec.gov/Archives/edgar/data/0001866581/000186658126000178/a2026-q3_ex991.htm"}, {"label": "10-Q (SEC)", "url": "https://www.sec.gov/Archives/edgar/data/0001866581/000186658126000180/bros-20260930.htm"}]},
+   {"name": "Tim Hortons", "zh": "RBI 加拿大＋美國部門：2026 Q3 同店銷售 +1.5%、系統銷售 +2.0%、4,579 家。", "en": "RBI Canada & U.S. segment: Q3 2026 comparable sales +1.5%, system-wide sales +2.0%, 4,579 restaurants.", "url": [{"label": "RBI Q3 2026 release (re-post on Finviz)", "url": "https://finviz.com/news/411166/restaurant-brands-international-inc-reports-third-quarter-2026-results"}]},
+   {"name": "Dunkin'", "zh": "Inspire Brands 旗下（未上市）：14,200+ 家；計畫 2026 年底起重返加拿大。", "en": "Inspire Brands (private): 14,200+ restaurants; returning to Canada from late 2026.", "url": [{"label": "Inspire Brands", "url": "https://stories.inspirebrands.com/dunkin-to-open-in-canada/"}]},
+   {"name": "McDonald's McCafé", "zh": "2026/5/1 全球更新 McCafé 品牌；美國 5/6 起推出新飲品（先在 500 家測試）。", "en": "McCafé brand refreshed globally on May 1, 2026; new U.S. drinks from May 6 after a 500-restaurant test.", "url": [{"label": "McDonald's", "url": "https://corporate.mcdonalds.com/corpmcd/our-stories/article/mcdonalds-refreshes-mccafe-brand-visual-identity.html"}, {"label": "Restaurant Dive via Yahoo Finance", "url": "https://finance.yahoo.com/sectors/technology/articles/mcdonald-updates-mccaf-branding-ahead-103600523.html"}]}
+  ]
+ },
+ "kpis": [
+  {"id": 1, "color": "red", "zh": "北美營業利益率", "en": "NA operating margin", "value": "19.8% → 11.5% → 12.0%", "period": "FY2024–FY2026", "note": {"zh": "大幅下滑後小幅回升；對應 Back to Starbucks 重組", "en": "Big drop, small recovery; linked to Back to Starbucks restructuring"}},
+  {"id": 2, "color": "yellow", "zh": "門市營運費用占營收", "en": "Coffeehouse opex / NA revenue", "value": "46.2% → 51.0% → 51.5%", "period": "FY2024–FY2026", "note": {"zh": "成本結構的特定變化", "en": "Specific change in cost structure"}},
+  {"id": 3, "color": "green", "zh": "北美營收", "en": "NA revenue", "value": "$28,897.8M (+5.6%)", "period": "FY2026", "note": {"zh": "成長率為計算值（10-K 寫「約 6%」）；自營門市占 91.2%", "en": "Growth calculated (10-K says ~6%); company stores 91.2%"}},
+  {"id": 4, "color": "yellow", "zh": "北美自營門市數", "en": "NA company-operated stores", "value": "11,018 → 10,902", "period": "FY2026", "note": {"zh": "關店帶來的特定營運變化", "en": "Specific operational change from closures"}},
+  {"id": 5, "color": "yellow", "zh": "利益率拆解", "en": "Margin bridge", "value": "+0.4 pp", "period": "FY2025→FY2026", "note": {"zh": "由比率推算，不是官方表格", "en": "Calculated from ratios, not an official table"}},
+  {"id": 6, "color": "yellow", "zh": "重組與減損占營收", "en": "Restructuring & impairments / NA revenue", "value": "2.4% → 1.7%", "period": "FY2025–FY2026", "note": {"zh": "特定成本變化", "en": "Specific cost change"}}
+ ],
+ "insight": {
+  "summary": {"zh": "Back to Starbucks 期間，北美來客與同店銷售回升，但利益率（12.0%）仍遠低於 FY2024（19.8%）；公司正以短期利益率換取服務。", "en": "Under Back to Starbucks, North America traffic and comp sales recovered, but margin (12.0%) is still far below FY2024 (19.8%); the company is trading short-term margin for service."},
+  "points": [
+   {"t": "fact", "ev": ["E062"], "bmc": ["value_propositions", "customer_segments"], "en": "North America comparable store sales grew 8.1% in Q3 FY2026 (transactions +4.5%, ticket +3.5%).", "zh": "FY2026 第三季北美同店銷售成長 8.1%（來客 +4.5%、客單價 +3.5%）。"},
+   {"t": "fact", "ev": ["E091"], "bmc": ["cost_structure"], "en": "FY2026 North America operating margin rose 50 bps to 12.0%: sales leverage (~290 bps) partly offset by Back to Starbucks labor investment (~180 bps).", "zh": "FY2026 北美營業利益率上升 50 個基點至 12.0%：營收槓桿（約 290 bps）被 Back to Starbucks 的人力投資（約 180 bps）部分抵銷。"},
+   {"t": "inference", "ev": ["E091", "E098"], "bmc": ["cost_structure", "revenue_streams"], "en": "Labor investment and the transaction recovery happened at the same time, but the evidence does not show one caused the other; a return to 19.8% margin is uncertain.", "zh": "人力投資與來客回升同時發生，但證據無法證明因果；能否回到 19.8% 的利益率仍不確定。"}
+  ],
+  "recs": [
+   {"zh": "追蹤每季北美利益率與人力成本，確認服務投資是否開始被營收抵銷。", "en": "Track quarterly NA margin and labor cost to see whether revenue starts to cover the service investment."},
+   {"zh": "持續監測 8-K 的關店與重組公告，評估門市數下降對營收的影響。", "en": "Keep monitoring 8-K closure and restructuring filings and their effect on revenue."},
+   {"zh": "Dutch Bros 成長快速，下一期加入同一期間的對手比較。", "en": "Dutch Bros is growing fast; add same-period rival comparisons next period."}
+  ]
+ },
+ "team": [
+  {"role": "A", "zh_name": "林庭伃", "nick": "Tina", "id": "113212016", "dept": "IB3", "work": {"zh": "Agent、整合、網站、部署", "en": "Agent, integration, website, deployment"}},
+  {"role": "B", "zh_name": "徐美珠", "nick": "Devina", "id": "115112404", "dept": "IBS3", "work": {"zh": "KPI 儀表板、PESTEL 經濟", "en": "KPI dashboard, PESTEL Economic"}},
+  {"role": "C", "zh_name": "林冠宇", "nick": "KuanYu", "id": "112251042", "dept": "IPCM4", "work": {"zh": "價值鏈與競爭、PESTEL 政治與法律", "en": "Value chain & competition, PESTEL Political & Legal"}},
+  {"role": "D", "zh_name": "謝豐安", "nick": "Ann", "id": "113251002", "dept": "IPCM3", "work": {"zh": "目標客群與人物誌、BMC、PESTEL 社會", "en": "Target audience & persona, BMC, PESTEL Social"}},
+  {"role": "E", "zh_name": "黃昱勛", "nick": "Tony", "id": "114251017", "dept": "IPCM2", "work": {"zh": "商業洞察、PESTEL 科技與環境、網站測試", "en": "Business insight, PESTEL Tech & Environmental, site testing"}}
+ ],
+ "collab": {"zh": "Agent 先抓資料、建證據庫並由 AI 起草；每位組員用自己的 AI 工具對照原文檢查負責段落，以統一格式的交接檔（handoff）在群組回報；A 合併後發布。4 份交接檔共修正 20 多處 AI 原稿，例如把推論改標為推論、補上北美範圍與來源連結。", "en": "The Agent collects data, builds the evidence store and drafts with AI. Each member checks their sections against the sources with their own AI tool and posts a handoff file in a fixed format to the group chat; A merges and publishes. The four handoffs corrected 20+ AI statements, e.g. relabeling inferences and adding North America scope and source links."},
+ "glossary": [
+  {"zh": "BMC 商業模式圖", "en": "Business Model Canvas", "d_zh": "用 9 格描述公司如何創造、傳遞與獲取價值。", "d_en": "Nine blocks describing how a company creates, delivers and captures value."},
+  {"zh": "PESTEL", "en": "PESTEL", "d_zh": "政治、經濟、社會、科技、環境、法律六種外部因素。", "d_en": "Political, Economic, Social, Technological, Environmental, Legal factors."},
+  {"zh": "價值鏈", "en": "Value chain", "d_zh": "從採購到交付顧客的一連串活動。", "d_en": "The activities from sourcing to serving the customer."},
+  {"zh": "同店銷售", "en": "Comparable store sales", "d_zh": "開業滿一定期間門市的銷售變化，排除新店影響。", "d_en": "Sales change at stores open long enough to compare, excluding new stores."},
+  {"zh": "營業利益率", "en": "Operating margin", "d_zh": "營業利益 ÷ 營收。", "d_en": "Operating income ÷ revenue."},
+  {"zh": "基點（bps）", "en": "Basis point (bps)", "d_zh": "0.01 個百分點；100 bps = 1%。", "d_en": "0.01 percentage point; 100 bps = 1%."},
+  {"zh": "10-K／8-K", "en": "10-K / 8-K", "d_zh": "美國上市公司向 SEC 申報的年報／重大事件報告。", "d_en": "U.S. annual report / current report of material events filed with the SEC."},
+  {"zh": "SEC EDGAR", "en": "SEC EDGAR", "d_zh": "美國證管會的公開申報資料庫。", "d_en": "The SEC's public filing database."},
+  {"zh": "GDELT", "en": "GDELT", "d_zh": "公開的全球新聞監測資料庫，用來計算新聞量。", "d_en": "Open global news-monitoring database used for news volume."},
+  {"zh": "第三空間", "en": "Third place", "d_zh": "家與工作之外的社交空間。", "d_en": "A social space besides home and work."},
+  {"zh": "RAG／證據庫", "en": "RAG / evidence store", "d_zh": "先檢索原文段落，再讓 AI 只根據這些段落寫作並引用。", "d_en": "Retrieve source passages first, then let AI write only from them, with citations."},
+  {"zh": "Back to Starbucks", "en": "Back to Starbucks", "d_zh": "執行長 Niccol 2024 年起推動的改革計畫。", "d_en": "The turnaround plan led by CEO Brian Niccol since 2024."}
+ ]
+}

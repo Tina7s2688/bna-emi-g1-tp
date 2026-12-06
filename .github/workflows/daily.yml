@@ -1,0 +1,38 @@
+# Daily brief for the G1 Daily Grind site.
+# Runs every day at 08:00 Taiwan time (00:00 UTC), or by hand: Actions tab -> "Daily brief" -> Run workflow.
+# The Gemini key comes from the repo secret GEMINI_API_KEY (Settings -> Secrets and variables -> Actions).
+# It is never printed or written to a file. Without the secret the brief is rule-based only.
+name: Daily brief
+on:
+  schedule:
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: daily-brief
+  cancel-in-progress: false
+jobs:
+  brief:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Fetch news and write the daily brief
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python agent/daily_update.py
+      - name: Rebuild index.html
+        env:
+          SITE_OUT: ${{ github.workspace }}/index.html
+        run: python agent/build_w13.py
+      - name: Commit if changed
+        run: |
+          git config user.name "daily-brief-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add index.html agent/data/daily_brief.json agent/data/daily_history.json
+          git diff --cached --quiet || git commit -m "Daily brief $(date -u +%F)"
+          git push

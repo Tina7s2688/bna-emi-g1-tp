@@ -1,0 +1,1508 @@
+{
+ "items": [
+  {
+   "id": "E001",
+   "hash": "3218eb4e451fecb0",
+   "doc": "10K-FY2026",
+   "title": "Starbucks FY2026 Form 10-K",
+   "date": "2026-11",
+   "url": "https://www.sec.gov/Archives/edgar/data/829224/000082922426000162/sbux-20260927.htm",
+   "pos": 94,
+   "text": "•Uncertainty in economic, legal, regulatory, social, and political conditions, including rising anti-American sentiment in certain markets; •Governmental trade and investment restrictions, such as tariffs, export duties, ownership limits, and favoritism toward local competitors; •Economic or trade sanctions limiting product sourcing or business operations; •Delays in coffeehouse openings due to external factors, competition, or limited access to affordable real estate, potentially impacting financial performance; •Operational and supply chain challenges abroad, including staffing, logistics, product consistency, and cultural or language barriers; •Slower-than-expected growth in disposable income in developing economies; •Complex and varying interpretations of laws and regulations, including those related to taxes, labor, privacy, artificial intelligence, and responsible business matters; •Local employment laws increasing the cost and complexity of hiring and termination; •Labor disruptions due to geopolitical instability or social unrest;",
+   "sections": [
+    "pestel_political",
+    "pestel_legal"
+   ],
+   "first_seen": "2026-11-29T01:05Z",
+   "last_checked": "2026-11-29T12:05Z"
+  },
+  {
+   "id": "E002",
+   "hash": "735aa001d4af6b53",
+   "doc": "10K-FY2026",
+   "title": "Starbucks FY2026 Form 10-K",
+   "date": "2026-11",
+   "url": "https://www.sec.gov/Archives/edgar/data/829224/000082922426000162/sbux-20260927.htm",
+   "pos": 110,
+   "text": "•Rising real estate costs in certain domestic and international markets; •Supply chain disruptions; •Extreme weather events and longer-term changes in weather patterns that impact consumers’ behaviors or the costs and availability of inputs in our products; •Material changes in U.S. or foreign tax laws and government regulations; •Adverse litigation outcomes; •Inflation and interest rate fluctuations; •Natural or man-made disasters disrupting major markets; •Government shutdowns and election-related impacts globally, including regime change and political and civil unrest; •Tariffs imposed on commodities or goods, including recent tariffs imposed or threatened to be imposed by the U.S. on other countries, retaliation measures taken by such countries, and changes to or terminations of existing trade agreements with the countries in which we operate; •Labor unrest, geopolitical instability, terrorism, anti-American sentiment, or public health crises—especially in key markets; and •Foreign currency exchange rate volatility.",
+   "sections": [
+    "pestel_political",
+    "pestel_economic",
+    "pestel_legal"
+   ],
+   "first_seen": "2026-11-29T01:05Z",
+   "last_checked": "2026-11-29T12:05Z"
+  },
+  {
+   "id": "E003",
+   "hash": "6a860e921b8a671f",
+   "doc": "10K-FY2026",
+   "title": "Starbucks FY2026 Form 10-K",
+   "date": "2026-11",
+   "url": "https://www.sec.gov/Archives/edgar/data/829224/000082922426000162/sbux-20260927.htm",
+   "pos": 104,
+   "text": "We are subject to risks from changes to the trade policies and tariff and import/export regulations by the U.S. and other foreign governments. Changes in the import and export policies, including trade restrictions such as new, increased, threatened, or retaliatory tariffs or quotas, embargoes, sanctions and countersanctions, safeguards, or customs restrictions by the U.S. and foreign governments, have in the past required, and could in the future require, us to change the way we conduct business and such changes have in the past adversely affected, and could in the future adversely affect, our financial condition, results of operations, reputation, and our relationships with customers, suppliers, and employees in the short- or long-term. It may be time-consuming and expensive for us to alter our business operations to adapt to or comply with any such changes. Likewise, changes in laws and policies governing foreign trade, manufacturing, development, and investment in the territories or countries where we currently sell our products or conduct our business could adversely affect our business.",
+   "sections": [
+    "pestel_political"
+   ],
+   "first_seen": "2026-11-29T01:05Z",
+   "last_checked": "2026-11-29T12:05Z"
+  },
+  {
+   "id": "E004",
+   "hash": "70fd4f4c37f2eba8",
+   "doc": "10K-FY2026",
+   "title": "Starbucks FY2026 Form 10-K",
+   "date": "2026-11",
+   "url": "https://www.sec.gov/Archives/edgar/data/829224/000082922426000162/sbux-20260927.htm",
+   "pos": 106,
+   "text": "Any material disruption to our supply chain—such as the loss of a roasting plant, logistics interruptions, trade restrictions, pandemics, labor shortages, natural disasters, or geopolitical conflicts—could materially impact our business and profitability. We rely on a broad network of domestic and international suppliers to provide high-quality products in compliance with applicable laws, and in certain cases, products are sourced by our licensees directly. As we update our fresh and prepared food offerings, sourcing from regions with limited infrastructure or political instability may present additional challenges. For certain products, we depend on a limited number of suppliers, and their failure to meet our standards, deliver on time, or comply with regulations—factors often beyond our control—could materially harm our operations and financial results.",
+   "sections": [
+    "pestel_political",
+    "value_chain"
+   ],
+   "first_seen": "2026-11-29T01:05Z",
+   "last_checked": "2026-11-29T12:05Z"
+  },
+  {
+   "id": "E005",
+   "hash": "ccdc5ec71f586616",
+   "doc": "N3",
+   "title": "Q4 & FY2025 results release (8-K Ex.99.1)",
+   "date": "2025-10-29",
+   "url": "https://www.sec.gov/Archives/edgar/data/829224/000082922425000074/sbux-09282025xexhibit991.htm",
+   "pos": 28,
+   "text": "•the ability of our supply chain to meet current or future business needs and our ability to scale and improve our forecasting, planning, production, and logistics management; •the potential impact on our supply chain and operations of adverse weather conditions, natural disasters, or significant increases in logistics costs; •a worsening in the terms and conditions upon which we engage with our manufacturers and source suppliers; •the impact of unfavorable macro-economic conditions and other factors, including economic slowdowns or recessions, rising real estate costs, supply chain disruptions, climate change and extreme weather events, inflection and interest rate fluctuations, government shutdowns, labor unrest, geopolitical instability, disruptions in credit markets and foreign current exchange rate volatility; •failure to meet market expectations for our financial performance or any announced guidance and the impact thereof; •failure to attract or retain key executive or partner talent;",
+   "sections": [
+    "pestel_political",
+    "pestel_economic",
+    "pestel_environmental",
+    "value_chain"
+   ],
+   "first_seen": "2026-11-29T01:05Z",
+   "last_checked": "2026-11-29T12:05Z"
+  },
+  {
+   "id": "E006",
+   "hash": "5086ba56dab9031e",
+   "doc": "N2",
+   "title": "Q4 & FY2026 results release (8-K Ex.99.1)",
+   "date": "2026-10-29",
+   "url": "https://www.sec.gov/Archives/edgar/data/829224/000082922426000154/sbux-09272026xearningsrele.htm",
+   "pos": 33,
+   "text": "•the impact of unfavorable macroeconomic conditions and other factors, including economic slowdowns or recessions, rising real estate costs, supply chain disruptions, climate change and extreme weather events, inflation and interest rate fluctuations, government shutdowns, labor unrest, geopolitical instability, disruptions in credit markets and foreign currency exchange rate volatility; •failure to meet market expectations for our financial performance or any announced guidance and the impact thereof; •failure to attract or retain key executive or partner talent; •changes in the availability and cost of labor, including any union organizing efforts and our responses to such efforts; •the impact of, and our ability to respond to, substantial competition from new entrants, consolidations by competitors, and other competitive activities, such as pricing actions (including price reductions, promotions, discounting, couponing, or free goods); marketing; category expansion; product introductions; or entry or expansion in our geographic markets;",
+   "sections": [
+    "pestel_political",
+    "pestel_economic",
+    "pestel_environmental",
+    "competition"
+   ],
+   "first_seen": "2026-11-29T01:05Z",
+   "last_checked": "2026-11-29T12:05Z"
+  },
+  {
+   "id": "E007",
+   "hash": "0ef9be7ac022d702",
+   "doc": "S8K-20260729",
+   "title": "Q3 FY2026 results release (8-K Ex.99.1)",
+   "date": "2026-07-29",
+   "url": "https://www.sec.gov/Archives/edgar/data/829224/000082922426000129/sbux-06282026xearningsrele.htm",
+   "pos": 32,
+   "text": "•higher costs, lower quality, or unavailability of coffee, dairy, cocoa, energy, water, raw materials, packaging, or product ingredients and related volatility; •the ability of our supply chain to meet current or future business needs and our ability to scale and improve our forecasting, planning, production, and logistics management; •the potential impact on our supply chain and operations of adverse weather conditions, natural disasters, or significant increases in logistics costs; •a worsening in the terms and conditions upon which we engage with our manufacturers and source suppliers; •the impact of unfavorable macroeconomic conditions and other factors, including economic slowdowns or recessions, rising real estate costs, supply chain disruptions, climate change and extreme weather events, inflation and interest rate fluctuations, government shutdowns, labor unrest, geopolitical instability, disruptions in credit markets and foreign currency exchange rate volatility; •failure to meet market expectations for our financial performance or any announced guidance and the impact thereof;",
+   "sections": [
+    "pestel_political",
+    "pestel_economic",
+    "pestel_environmental",
+    "value_chain"
+   ],
+   "first_seen": "2026-11-29T01:05Z",
+   "last_checked": "2026-11-29T12:05Z"
+  },
+  {
+   "id": "E008",
+   "hash": "03c47b48e7e00345",
+   "doc": "10K-FY2026",
+   "title": "Starbucks FY2026 Form 10-K",
+   "date": "2026-11",
+   "url": "https://www.sec.gov/Archives/edgar/data/829224/000082922426000162/sbux-20260927.htm",
+   "pos": 17,
+   "text": "• higher costs, lower quality, or unavailability of coffee, dairy, cocoa, energy, water, raw materials, packaging, or product ingredients and related volatility; • the ability of our supply chain to meet current or future business needs and our ability to scale and improve our forecasting, planning, production, and logistics management; • the potential impact on our supply chain and operations of adverse weather conditions, natural disasters, or significant increases in logistics costs; • a worsening in the terms and conditions upon which we engage with our manufacturers and source suppliers; • the impact of unfavorable macroeconomic conditions and other factors, including economic slowdowns or recessions, rising real estate costs, supply chain disruptions, climate change and extreme weather events, inflation and interest rate fluctuations, government shutdowns, labor unrest, geopolitical instability, disruptions in credit markets and foreign currency exchange rate volatility; • failure to meet market expectations for our financial performance or any announced guidance and the impact thereof;",
+   "sections": [
+    "pestel_political",
+    "pestel_economic",
+    "pestel_environmental",
+    "value_chain"
+   ],
+   "first_seen": "2026-11-29T01:05Z",
+   "last_checked": "2026-11-29T12:05Z"
+  },
+  {
+   "id": "E009",
+   "hash": "ffbfc2f4959fc45a",
+   "doc": "10K-FY2026",
+   "title": "Starbucks FY2026 Form 10-K",
+   "date": "2026-11",
+   "url": "https://www.sec.gov/Archives/edgar/data/829224/000082922426000162/sbux-20260927.htm",
+   "pos": 93,
+   "text": "Table of Contents We face risks as a global business that could adversely affect our financial performance. Operating in 91 global markets, we face diverse cultural, regulatory, geopolitical, and economic environments. Our success depends on navigating these differences effectively and leveraging operational strengths across markets. However, planned initiatives may not uniformly resonate with customers and could lead to unexpected shifts in perception or market share. Our international operations are also subject to additional inherent risks of conducting business abroad, such as:",
+   "sections": [
+    "pestel_political"
+   ],
+   "first_seen": "2026-11-29T01:05Z",
+   "last_checked": "2026-11-29T12:05Z"
+  },
+  {
+   "id": "E010",
+   "hash": "fa897d8763834305",
+   "doc": "10K-FY2026",
+   "title": "Starbucks FY2026 Form 10-K",
+   "date": "2026-11",
+   "url": "https://www.sec.gov/Archives/edgar/data/829224/000082922426000162/sbux-20260927.htm",
+   "pos": 108,
+   "text": "As a retailer reliant on discretionary spending, our financial results are sensitive to macroeconomic conditions. A prolonged downturn or slow recovery may reduce consumer spending, leading to lower demand or shifts to lower-priced products. Factors such as job loss, inflation, interest rate changes, taxation, credit access, public health crises, trade disputes, and geopolitical instability can all impact consumer behavior, including spending and routines, potentially affecting demand for our products. Reduced customer traffic or transaction value without corresponding cost reductions could pressure margins. If economic uncertainty persists, consumers may adopt lasting changes in spending habits, potentially affecting our sales, profitability, and growth plans.",
+   "sections": [
+    "pestel_political",
+    "pestel_economic",
+    "pestel_social"
+   ],
+   "first_seen": "2026-11-29T01:05Z",
+   "last_checked": "2026-11-29T12:05Z"
+  },
+  {
+   "id": "E011",
+   "hash": "9cee7b23f21550d3",
+   "doc": "N3",
+   "title": "Q4 & FY2025 results release (8-K Ex.99.1)",
+   "date": "2025-10-29",
+   "url": "https://www.sec.gov/Archives/edgar/data/829224/000082922425000074/sbux-09282025xexhibit991.htm",
+   "pos": 27,
+   "text": "•our ability to open new stores and efficiently maintain the attractiveness of our existing stores and manage related costs; •our heavy reliance on the financial performance of our North America operating segment and our dependence on the performance and growth of certain international markets; •our ability to operate and successfully expand our footprint in international markets, which is influenced by factors distinct from our North America operating segment; •inherent risks of operating a global business, including changing conditions in our markets, local factors affecting store openings, protectionist trade or foreign investment policies, such as tariffs and import/export regulations, economic or trade sanctions, compliance with local laws and other regulations, and local labor policies and conditions, including labor strikes and work stoppages; •higher costs, lower quality, or unavailability of coffee, dairy, cocoa, energy, water, raw materials, or product ingredients and related volatility;",
+   "sections": [
+    "pestel_political"
+   ],
+   "first_seen": "2026-11-29T01:05Z",
+   "last_checked": "2026-11-29T12:05Z"
+  },
+  {
+   "id": "E012",
+   "hash": "b5200e5f0e15e862",
+   "doc": "N2",
+   "title": "Q4 & FY2026 results release (8-K Ex.99.1)",
+   "date": "2026-10-29",
+   "url": "https://www.sec.gov/Archives/edgar/data/829224/000082922426000154/sbux-09272026xearningsrele.htm",
+   "pos": 32,
+   "text": "•inherent risks of operating a global business, including changing conditions in our markets, local factors affecting coffeehouse openings, protectionist trade or foreign investment policies, including trade restrictions, tariffs, quotas, import/export regulations, customs restrictions, sanctions, countersanctions, and retaliatory measures; compliance with local laws and other regulations, and local labor policies and conditions, including labor strikes and work stoppages; •higher costs, lower quality, or unavailability of coffee, dairy, cocoa, energy, water, raw materials, packaging, or product ingredients and related volatility; •the ability of our supply chain to meet current or future business needs and our ability to scale and improve our forecasting, planning, production, and logistics management; •the potential impact on our supply chain and operations of adverse weather conditions, natural disasters, or significant increases in logistics costs; •a worsening in the terms and conditions upon which we engage with our manufacturers and source suppliers;",
+   "sections": [
+    "pestel_political",
+    "pestel_environmental",
+    "value_chain"
+   ],
+   "first_seen": "2026-11-29T01:05Z",
+   "last_checked": "2026-11-29T12:05Z"
+  },
+  {
+   "id": "E013",
+   "hash": "a9451c626be4c732",
+   "doc": "10K-FY2026",
+   "title": "Starbucks FY2026 Form 10-K",
+   "date": "2026-11",
+   "url": "https://www.sec.gov/Archives/edgar/data/829224/000082922426000162/sbux-20260927.htm",
+   "pos": 295,
+   "text": "Table of Contents Fair Value Hedges For derivative instruments that are designated and qualify as a fair value hedge, the changes in fair value of the derivative instrument and the offsetting changes in fair value of the underlying hedged item due to changes in the hedged risk are recorded in interest income and other, net or interest expense on our consolidated statements of earnings. Derivatives Not Designated As Hedging Instruments We also enter into certain foreign currency forward contracts, commodity futures contracts, and swaps that are not designated as hedging instruments for accounting purposes. The changes in the fair values of these contracts are immediately recognized in interest income and other, net, except for non-designated interest rate contracts, for which changes in fair value are recognized in interest expense on our consolidated statements of earnings. Normal Purchase Normal Sale We enter into fixed-price and price-to-be-fixed green coffee purchase commitments, which we expect will result in physical delivery and utilization in the ordinary course of business in a reasonable period of time. Since these types of purchase commitments qualify for the normal purch",
+   "sections": [
+    "pestel_economic"
+   ],
+   "first_seen": "2026-11-29T01:05Z",
+   "last_checked": "2026-11-29T12:05Z"
+  },
+  {
+   "id": "E014",
+   "hash": "8e8063ae2dc8c016",
+   "doc": "10K-FY2026",
+   "title": "Starbucks FY2026 Form 10-K",
+   "date": "2026-11",
+   "url": "https://www.sec.gov/Archives/edgar/data/829224/000082922426000162/sbux-20260927.htm",
+   "pos": 355,
+   "text": "Notional amounts of outstanding derivative contracts (in millions): Sep 27, 2026Sep 28, 2025 Coffee$147 $387 Cross-currency swaps(1)1,697 4,197 Diesel fuel and other commodities— 2 Foreign currency - other1,025 930 Interest rate swaps350 350 (1) The reduction in hedged notional reflects the maturity and early termination of net investment hedges in the second quarter of fiscal 2026 related to the divestiture of Starbucks retail operations in China. The net investment hedge losses accumulated in AOCI were reclassified from AOCI to earnings in the third quarter of fiscal 2026 consistent with the timing of the transaction closing.",
+   "sections": [
+    "pestel_economic"
+   ],
+   "first_seen": "2026-11-29T01:05Z",
+   "last_checked": "2026-11-29T12:05Z"
+  },
+  {
+   "id": "E015",
+   "hash": "0edae275c112723e",
+   "doc": "10K-FY2026",
+   "title": "Starbucks FY2026 Form 10-K",
+   "date": "2026-11",
+   "url": "https://www.sec.gov/Archives/edgar/data/829224/000082922426000162/sbux-20260927.htm",
+   "pos": 291,
+   "text": "Table of Contents Derivative Instruments We manage our exposure to various risks within our consolidated financial statements according to a market price risk management policy. Under this policy, we may engage in transactions involving various derivative instruments to hedge interest rates, commodity prices, foreign currency-denominated revenue streams, inventory purchases, and assets, liabilities, and investments in certain foreign operations. In order to manage our exposure to these risks, we use various types of derivative instruments including forward contracts, commodity futures contracts, and swaps. Forward contracts and commodity futures contracts are agreements to buy or sell a quantity of a currency or commodity at a predetermined future date and at a predetermined rate or price. A swap agreement is a contract between two parties to exchange cash flows based on specified underlying notional amounts, assets, and/or indices. We do not enter into derivative instruments for speculative purposes.",
+   "sections": [
+    "pestel_economic"
+   ],
+   "first_seen": "2026-11-29T01:05Z",
+   "last_checked": "2026-11-29T12:05Z"
+  },
+  {
+   "id": "E016",
+   "hash": "47a3e94d913c7c3d",
+   "doc": "10K-FY2026",
+   "title": "Starbucks FY2026 Form 10-K",
+   "date": "2026-11",
+   "url": "https://www.sec.gov/Archives/edgar/data/829224/000082922426000162/sbux-20260927.htm",
+   "pos": 224,
+   "text": "FINANCIAL RISK MANAGEMENT Market risk is defined as the risk of losses due to changes in commodity prices, foreign currency exchange rates, equity security prices, and interest rates. We manage our exposure to various market-based risks according to a market price risk management policy. Under this policy, market-based risks are quantified and evaluated for potential mitigation strategies, such as entering into hedging transactions. The market price risk management policy governs how hedging instruments may be used to mitigate risk. Risk limits are set annually, and speculative trading activities are prohibited. We also monitor and limit the amount of associated counterparty credit risk, which we consider to be low. We use interest rate swap agreements and treasury locks to primarily hedge against changes in benchmark interest rates related to anticipated debt issuances. We also use cross-currency swaps to hedge against changes in the fair value of our net investments in foreign operations. Excluding interest rate hedging instruments and cross currency swaps, hedging instruments generally do not have maturities in excess of three years. Refer to Note 1, Summary of Significant Accou",
+   "sections": [
+    "pestel_economic"
+   ],
+   "first_seen": "2026-11-29T01:05Z",
+   "last_checked": "2026-11-29T12:05Z"
+  },
+  {
+   "id": "E017",
+   "hash": "feda1aea4aa37100",
+   "doc": "10K-FY2026",
+   "title": "Starbucks FY2026 Form 10-K",
+   "date": "2026-11",
+   "url": "https://www.sec.gov/Archives/edgar/data/829224/000082922426000162/sbux-20260927.htm",
+   "pos": 292,
+   "text": "We record all derivatives on our consolidated balance sheets at fair value and typically do not offset derivative assets and liabilities. Cash flows from derivative financial instruments and the related gains and losses are classified as cash flows from operating activities on the consolidated statements of cash flows. Excluding interest rate hedging instruments and cross-currency swaps, we generally do not enter into derivative instruments with maturities longer than three years. We are allowed to net settle transactions with respective counterparties for certain derivative contracts, inclusive of interest rate swaps and foreign currency forwards, with a single, net amount payable by one party to the other. As of September 27, 2026, and September 28, 2025, cash collateral pledged as part of our commodity derivative margin requirements was $22.0 million and $37.9 million, respectively, and is included in prepaid expenses and other current assets on our consolidated balance sheets. The potential effects of netting arrangements with our derivative contracts, excluding the effects of collateral, would not have had a material impact on our consolidated balance sheets. We also hold cash",
+   "sections": [
+    "pestel_economic"
+   ],
+   "first_seen": "2026-11-29T01:05Z",
+   "last_checked": "2026-11-29T12:05Z"
+  },
+  {
+   "id": "E018",
+   "hash": "d85cd163823d12d7",
+   "doc": "10K-FY2026",
+   "title": "Starbucks FY2026 Form 10-K",
+   "date": "2026-11",
+   "url": "https://www.sec.gov/Archives/edgar/data/829224/000082922426000162/sbux-20260927.htm",
+   "pos": 343,
+   "text": "Foreign currency forward and swap contracts not designated as hedging instruments are used to mitigate the foreign exchange risk of certain other balance sheet items. Gains and losses from these derivatives are largely offset by the financial impact of translating foreign currency-denominated payables and receivables, and these gains and losses are recorded in interest income and other, net. Commodities Depending on market conditions, we may enter into coffee forward contracts and futures contracts to hedge anticipated cash flows under our price-to-be-fixed green coffee contracts, which are described further in Note 5, Inventories, or our longer-dated forecasted coffee demand where underlying fixed price and price-to-be-fixed contracts are not yet available. The resulting gains and losses are recorded in AOCI and are subsequently reclassified to product and distribution costs when the hedged exposure affects net earnings. Depending on market conditions, we may also enter into dairy forward contracts and futures contracts to hedge a portion of anticipated cash flows under our dairy purchase contracts and our forecasted dairy demand. The resulting gains or losses are recorded in AOCI",
+   "sections": [
+    "pestel_economic"
+   ],
+   "first_seen": "2026-11-29T01:05Z",
+   "last_checked": "2026-11-29T12:05Z"
+  },
+  {
+   "id": "E019",
+   "hash": "96a11b9f0e5ee198",
+   "doc": "10K-FY2026",
+   "title": "Starbucks FY2026 Form 10-K",
+   "date": "2026-11",
+   "url": "https://www.sec.gov/Archives/edgar/data/829224/000082922426000162/sbux-20260927.htm",
+   "pos": 76,
+   "text": "Evolving consumer preferences and tastes, as well as adverse public or medical opinions about the health effects of consuming our products, may adversely affect our business.",
+   "sections": [
+    "pestel_social"
+   ],
+   "first_seen": "2026-11-29T01:05Z",
+   "last_checked": "2026-11-29T12:05Z"
+  },
+  {
+   "id": "E020",
+   "hash": "10c1508500bca6ba",
+   "doc": "S8K-20260729",
+   "title": "Q3 FY2026 results release (8-K Ex.99.1)",
+   "date": "2026-07-29",
+   "url": "https://www.sec.gov/Archives/edgar/data/829224/000082922426000129/sbux-06282026xearningsrele.htm",
+   "pos": 4,
+   "text": "“Our Back to Starbucks plan was built on the belief that an extraordinary cup of coffee, human connection and customer experience win the day, every day. Our third quarter results are proof they do,” commented Brian Niccol, chairman and chief executive officer. “We have more work to do, but we're relentlessly focused on reclaiming the third place and becoming the world's greatest customer service company.”",
+   "sections": [
+    "pestel_social",
+    "target_audience",
+    "bmc_focus"
+   ],
+   "first_seen": "2026-11-29T01:05Z",
+   "last_checked": "2026-11-29T12:05Z"
+  },
+  {
+   "id": "E021",
+   "hash": "de1cd0cbc531ac6d",
+   "doc": "10K-FY2026",
+   "title": "Starbucks FY2026 Form 10-K",
+   "date": "2026-11",
+   "url": "https://www.sec.gov/Archives/edgar/data/829224/000082922426000162/sbux-20260927.htm",
+   "pos": 78,
+   "text": "Additionally, health concerns related to ingredients such as caffeine, dairy, sugar, allergens, or additives—whether accurate or not—along with increased litigation, regulation and regulatory scrutiny, or taxes on certain food components, ingredients, or additives, could reduce demand and harm our results. Shifts in consumer behavior, including increased focus on wellness, nutrition, functional ingredients, or weight-management products and services (such as widespread use of targeted weight-loss medications) may also impact sales.",
+   "sections": [
+    "pestel_social",
+    "pestel_legal"
+   ],
+   "first_seen": "2026-11-29T01:05Z",
+   "last_checked": "2026-11-29T12:05Z"
+  },
+  {
+   "id": "E022",
+   "hash": "5e6fa800577fda3c",
+   "doc": "10K-FY2026",
+   "title": "Starbucks FY2026 Form 10-K",
+   "date": "2026-11",
+   "url": "https://www.sec.gov/Archives/edgar/data/829224/000082922426000162/sbux-20260927.htm",
+   "pos": 117,
+   "text": "Table of Contents retain corporate, retail, and other personnel is also acutely impacted in certain international and domestic markets where the competition for a relatively small number of qualified employees is intense or in markets where large high-tech companies are able to offer more competitive salaries and benefits. These factors and others have also made, and may continue to make, it more difficult to maintain an effective system of operational internal controls for a dispersed workforce, and to train partners to deliver a consistently high-quality product and customer experience.",
+   "sections": [
+    "pestel_social"
+   ],
+   "first_seen": "2026-11-29T01:05Z",
+   "last_checked": "2026-11-29T12:05Z"
+  },
+  {
+   "id": "E023",
+   "hash": "67ced6e2d19cd536",
+   "doc": "10K-FY2026",
+   "title": "Starbucks FY2026 Form 10-K",
+   "date": "2026-11",
+   "url": "https://www.sec.gov/Archives/edgar/data/829224/000082922426000162/sbux-20260927.htm",
+   "pos": 126,
+   "text": "Our ability to compete depends on product improvement and innovation, pricing, customer experience, and strategic investments in coffeehouse development, technology, and digital engagement. If we are unable to respond to consumer demand for healthy beverages and foods, or our competitors respond more effectively, this could have a negative effect on our business. However, our competitive strategies may not always succeed and could have unintended consequences. Declines in consumer demand—due to shifting preferences, economic pressures, or changes in routines—could also negatively affect our business.",
+   "sections": [
+    "pestel_social",
+    "competition"
+   ],
+   "first_seen": "2026-11-29T01:05Z",
+   "last_checked": "2026-11-29T12:05Z"
+  },
+  {
+   "id": "E024",
+   "hash": "05c3a4bb8d3e1915",
+   "doc": "10K-FY2026",
+   "title": "Starbucks FY2026 Form 10-K",
+   "date": "2026-11",
+   "url": "https://www.sec.gov/Archives/edgar/data/829224/000082922426000162/sbux-20260927.htm",
+   "pos": 31,
+   "text": "Table of Contents As of September 27, 2026, Starbucks employed approximately 306,000 people worldwide. In the U.S., Starbucks employed approximately 221,000 people, with approximately 214,000 in company-operated coffeehouses and the remainder in corporate support, coffeehouse development, roasting, manufacturing, warehousing, and distribution operations. Approximately 85,000 employees were employed outside of the U.S., with approximately 84,000 in company-operated coffeehouses and the remainder in regional support operations. Partners in approximately 6% of Starbucks U.S. company-operated coffeehouses are represented by unions. We believe our efforts in managing our workforce have been effective, evidenced by low turnover, a strong culture, and active employee participation.",
+   "sections": [
+    "pestel_social"
+   ],
+   "first_seen": "2026-11-29T01:05Z",
+   "last_checked": "2026-11-29T12:05Z"
+  },
+  {
+   "id": "E025",
+   "hash": "e88a7042b0db8f5e",
+   "doc": "10K-FY2026",
+   "title": "Starbucks FY2026 Form 10-K",
+   "date": "2026-11",
+   "url": "https://www.sec.gov/Archives/edgar/data/829224/000082922426000162/sbux-20260927.htm",
+   "pos": 120,
+   "text": "Starting in September 2021, Starbucks partners at a number of company-operated coffeehouses sought union representation through elections conducted by the National Labor Relations Board. Unions have secured representation rights at around 6% of our U.S. company-operated coffeehouses, with potentially more to follow, and Starbucks has been engaged in collective bargaining for initial collective bargaining agreements for these coffeehouses. If we encounter difficulties negotiating collective bargaining agreements, are unsuccessful in those efforts, or obtain contracts with unfavorable terms, then we could incur additional costs, change our employee culture, decrease our flexibility, and increase our operational complexity. These risks could also present the potential to disrupt our current operational model by affecting our ability to fully implement operational changes to enhance our efficiency and adapt to changing business needs.",
+   "sections": [
+    "pestel_social"
+   ],
+   "first_seen": "2026-11-29T01:05Z",
+   "last_checked": "2026-11-29T12:05Z"
+  },
+  {
+   "id": "E026",
+   "hash": "9ac9772e19592e65",
+   "doc": "10K-FY2026",
+   "title": "Starbucks FY2026 Form 10-K",
+   "date": "2026-11",
+   "url": "https://www.sec.gov/Archives/edgar/data/829224/000082922426000162/sbux-20260927.htm",
+   "pos": 80,
+   "text": "Our global business strategy, including our plans for new coffeehouses, branded products, and other initiatives, relies significantly on a variety of business partners, including licensees, joint venture partners, third-party manufacturers, distributors, and retailers, particularly for our entire global Channel Development business. These partners are often authorized to use our logos and deliver branded products directly to customers. To maintain consistent customer experience, we provide training and oversight to certain partners; however, factors beyond our control—such as financial instability, labor shortages, or noncompliance with sanitation protocols—may affect the quality of their service and products. We also rely on third-party service providers to perform certain business processes, and failures in the performance, oversight, or integration of these outsourced activities could adversely affect our operations, financial reporting, or internal controls. We do not have direct control over these partners and providers and may lack visibility into their operations.",
+   "sections": [
+    "pestel_social"
+   ],
+   "first_seen": "2026-11-29T01:05Z",
+   "last_checked": "2026-11-29T12:05Z"
+  },
+  {
+   "id": "E027",
+   "hash": "74b5c77f210aa0ec",
+   "doc": "S8K-20260729",
+   "title": "Q3 FY2026 results release (8-K Ex.99.1)",
+   "date": "2026-07-29",
+   "url": "https://www.sec.gov/Archives/edgar/data/829224/000082922426000129/sbux-06282026xearningsrele.htm",
+   "pos": 30,
+   "text": "•our ability to preserve, grow, and leverage our brands; •the impact of our brand, marketing, promotional, advertising, and pricing strategies, platforms, reformulations, innovations, or customer experience initiatives or investments; •the costs and risks associated with, and the successful and timely execution and effects of, our existing and any future business opportunities, expansions, initiatives, strategies, investments, transformation efforts, and plans, including our “Back to Starbucks” strategy and our restructuring plans; •the costs and risks associated with, and the successful execution and effects of, strategic changes to our ownership and operating structure, including as a result of acquisitions, divestitures, other strategic transactions or entry into joint ventures, including our joint venture with respect to Starbucks retail operations in China; •our ability to align our investment efforts with our strategic goals; •evolving consumer preferences, demand, consumption, or spending behavior, reduction in discretionary spending and price increases, and our ability to anticipate or react to these changes;",
+   "sections": [
+    "pestel_social"
+   ],
+   "first_seen": "2026-11-29T01:05Z",
+   "last_checked": "2026-11-29T12:05Z"
+  },
+  {
+   "id": "E028",
+   "hash": "b8830d178318f8c7",
+   "doc": "10K-FY2026",
+   "title": "Starbucks FY2026 Form 10-K",
+   "date": "2026-11",
+   "url": "https://www.sec.gov/Archives/edgar/data/829224/000082922426000162/sbux-20260927.htm",
+   "pos": 15,
+   "text": "• our ability to preserve, grow, and leverage our brands; • the impact of our brand, marketing, promotional, advertising and pricing strategies, platforms, reformulations, innovations, or customer experience initiatives or investments; • the costs and risks associated with, and the successful and timely execution and effects of, our existing and any future business opportunities, expansions, initiatives, strategies, investments, transformation efforts, and plans, including our “Back to Starbucks” strategy and our restructuring plans; • the costs and risks associated with, and the successful execution and effects of, strategic changes to our ownership and operating structure, including as a result of acquisitions, divestitures, other strategic transactions or entry into joint ventures, including our joint venture with respect to Starbucks retail operations in China; • our ability to align our investment efforts with our strategic goals; • evolving consumer preferences, demand, consumption, or spending behavior, reduction in discretionary spending and price increases, and our ability to anticipate or react to these changes;",
+   "sections": [
+    "pestel_social"
+   ],
+   "first_seen": "2026-11-29T01:05Z",
+   "last_checked": "2026-11-29T12:05Z"
+  },
+  {
+   "id": "E029",
+   "hash": "de3e2b20ec14c193",
+   "doc": "10K-FY2026",
+   "title": "Starbucks FY2026 Form 10-K",
+   "date": "2026-11",
+   "url": "https://www.sec.gov/Archives/edgar/data/829224/000082922426000162/sbux-20260927.htm",
+   "pos": 35,
+   "text": "Mike Grams joined Starbucks in February 2025 as executive vice president, North America chief coffeehouse officer, and has served as executive vice president, chief operating officer since June 2025. Prior to joining Starbucks, Mr. Grams spent nearly thirty years at Taco Bell Corp. where he held various leadership positions, including President and Chief Operating Officer from 2020 to December 2024, Global Chief Operating Officer, General Manager, North America, Chief Operating Officer and Chief Development Officer. Brady Brewer joined Starbucks in 2001 and has served as chief executive officer, Starbucks International since April 2024, where he is responsible for the teams across Asia Pacific, Europe, Middle East, Africa, Japan, Latin America, and the Caribbean, as well as Global Coffee Operations and the Company’s international licensed partners. From February 2020 through March 2024, he served as Starbucks executive vice president and chief marketing officer. His prior roles at Starbucks include senior vice president of Digital Customer Experience, chief operating officer for Starbucks Japan, and senior vice president, Marketing and Product for the Company’s China and Asia Pacif",
+   "sections": [
+    "pestel_social"
+   ],
+   "first_seen": "2026-11-29T01:05Z",
+   "last_checked": "2026-11-29T12:05Z"
+  },
+  {
+   "id": "E030",
+   "hash": "2c57cb57d30834d9",
+   "doc": "10K-FY2026",
+   "title": "Starbucks FY2026 Form 10-K",
+   "date": "2026-11",
+   "url": "https://www.sec.gov/Archives/edgar/data/829224/000082922426000162/sbux-20260927.htm",
+   "pos": 150,
+   "text": "Table of Contents Emerging technologies, including technologies employing artificial intelligence and machine learning, and changes to our mobile order, loyalty, delivery integration, or payment systems, may not deliver expected efficiencies and could introduce new risks, such as those related to cybersecurity, data privacy, inaccuracies, hallucinations, bias or discrimination, prolonged outages and intellectual property infringement, which may become more pronounced as the Company’s reliance on such technologies increases.",
+   "sections": [
+    "pestel_technological"
+   ],
+   "first_seen": "2026-11-29T01:05Z",
+   "last_checked": "2026-11-29T12:05Z"
+  },
+  {
+   "id": "E031",
+   "hash": "e8b940e7d1619a60",
+   "doc": "10K-FY2026",
+   "title": "Starbucks FY2026 Form 10-K",
+   "date": "2026-11",
+   "url": "https://www.sec.gov/Archives/edgar/data/829224/000082922426000162/sbux-20260927.htm",
+   "pos": 149,
+   "text": "We rely extensively on interconnected information technology systems to support our operations, including point-of-sale, mobile ordering, payments, supply chain management, loyalty programs, and administrative functions. We also depend on third-party providers for key systems and services, which may lack full redundancy within or across markets. Our growth initiatives—particularly those involving digital engagement and convenience-led formats—depend heavily on the reliability and performance of these systems. Our contractual and operational safeguards may not be effective in preventing the failure of these systems or services to operate effectively and be available. Any failure, inadequacy, inefficiency, or interruption could disrupt operations and adversely affect financial results—whether due to outages, cyber-attacks, software flaws, misconfigurations, or other disruptions—could materially impact product availability, operational efficiency, and financial performance. If our incident response and recovery plans are ineffective or delayed, remediation efforts may incur significant, unplanned costs.",
+   "sections": [
+    "pestel_technological"
+   ],
+   "first_seen": "2026-11-29T01:05Z",
+   "last_checked": "2026-11-29T12:05Z"
+  },
+  {
+   "id": "E032",
+   "hash": "ba0ca52fc49b719f",
+   "doc": "10K-FY2026",
+   "title": "Starbucks FY2026 Form 10-K",
+   "date": "2026-11",
+   "url": "https://www.sec.gov/Archives/edgar/data/829224/000082922426000162/sbux-20260927.htm",
+   "pos": 46,
+   "text": "Table of Contents Stored Value Cards Our branded stored value card program (the “Starbucks Card”) is designed to provide customers with a convenient payment method, support gifting, and increase the frequency of coffeehouse visits by cardholders, in part through the related Starbucks® Rewards loyalty program where available. Starbucks Cards are issued to customers when they initially load them with an account balance. They can be obtained in our company-operated and most licensed coffeehouses in North America, China, Japan, and many of our other markets in our International segment. Starbucks Cards can also be obtained online, via the Starbucks Mobile App, and through other U.S. and international retailers. Customers may access their card balances by utilizing their Starbucks Card or the Starbucks Mobile App in participating coffeehouses. Starbucks Mobile App and Loyalty Program The Starbucks Mobile App provides customers with a seamless and personalized digital experience. Using the Mobile Order and Pay functionality, customers can place orders in advance for pick-up at certain participating locations in several markets. Customers can also access detailed ingredient and nutritiona",
+   "sections": [
+    "pestel_technological",
+    "target_audience"
+   ],
+   "first_seen": "2026-11-29T01:05Z",
+   "last_checked": "2026-11-29T12:05Z"
+  },
+  {
+   "id": "E033",
+   "hash": "763948296bc7636b",
+   "doc": "10K-FY2026",
+   "title": "Starbucks FY2026 Form 10-K",
+   "date": "2026-11",
+   "url": "https://www.sec.gov/Archives/edgar/data/829224/000082922426000162/sbux-20260927.htm",
+   "pos": 118,
+   "text": "Additionally, there is intense competition for qualified technology systems developers, who are necessary to develop and implement new technologies for our growth initiatives, including increasing our digital relationships with customers and adopting artificial intelligence. If we are unable to recruit, retain, and motivate employees sufficiently to maintain our current business and support our projected growth, our business and financial performance may be adversely affected.",
+   "sections": [
+    "pestel_technological"
+   ],
+   "first_seen": "2026-11-29T01:05Z",
+   "last_checked": "2026-11-29T12:05Z"
+  },
+  {
+   "id": "E034",
+   "hash": "277d721f74f7b070",
+   "doc": "N2",
+   "title": "Q4 & FY2026 results release (8-K Ex.99.1)",
+   "date": "2026-10-29",
+   "url": "https://www.sec.gov/Archives/edgar/data/829224/000082922426000154/sbux-09272026xearningsrele.htm",
+   "pos": 35,
+   "text": "•the unauthorized access, use, theft, or destruction of our data, or of our proprietary or confidential information, including as a result of increasingly sophisticated threats enabled or accelerated by artificial intelligence, and the impact thereof; •potential negative effects of, and our ability to respond to, a material failure, inadequacy, or interruption of our information technology systems or digital platforms, or those of our third-party business partners or service providers, or failure to comply with data protection laws; and •our ability to adequately protect our intellectual property or adequately ensure that we are not infringing the intellectual property of others.",
+   "sections": [
+    "pestel_technological"
+   ],
+   "first_seen": "2026-11-29T01:05Z",
+   "last_checked": "2026-11-29T12:05Z"
+  },
+  {
+   "id": "E035",
+   "hash": "4ba5eaf7440829fc",
+   "doc": "10K-FY2026",
+   "title": "Starbucks FY2026 Form 10-K",
+   "date": "2026-11",
+   "url": "https://www.sec.gov/Archives/edgar/data/829224/000082922426000162/sbux-20260927.htm",
+   "pos": 140,
+   "text": "Our information technology systems and those of our third-party service providers, business partners, and licensees—including those supporting point-of-sale, mobile platforms, payment systems, delivery, rewards, and administrative functions—store personal, financial, and confidential data from customers, employees, business partners, and licensees, as well as proprietary business information. Although we have put in place policies, procedures, and technological safeguards designed to protect the security of this information, we cannot guarantee that this information will not be improperly disclosed or accessed. Like other prominent retail companies, we have experienced cyber-attacks (e.g., phishing) and other attempts to breach or gain",
+   "sections": [
+    "pestel_technological",
+    "target_audience"
+   ],
+   "first_seen": "2026-11-29T01:05Z",
+   "last_checked": "2026-11-29T12:05Z"
+  },
+  {
+   "id": "E036",
+   "hash": "a0becddfc361934f",
+   "doc": "10K-FY2026",
+   "title": "Starbucks FY2026 Form 10-K",
+   "date": "2026-11",
+   "url": "https://www.sec.gov/Archives/edgar/data/829224/000082922426000162/sbux-20260927.htm",
+   "pos": 19,
+   "text": "Table of Contents • failure to comply with applicable laws and complex and changing legal and regulatory requirements, including those governing privacy, data protection, artificial intelligence, and other emerging technologies; • the impact or likelihood of significant legal disputes and proceedings or government investigations; • the unauthorized access, use, theft, or destruction of our data, or of our proprietary or confidential information, including as a result of increasingly sophisticated threats enabled or accelerated by artificial intelligence, and the impact thereof; • potential negative effects of, and our ability to respond to, a material failure, inadequacy, or interruption of our information technology systems or digital platforms, or those of our third-party business partners or service providers, or failure to comply with data protection laws; and • our ability to adequately protect our intellectual property or adequately ensure that we are not infringing the intellectual property of others.",
+   "sections": [
+    "pestel_technological"
+   ],
+   "first_seen": "2026-11-29T01:05Z",
+   "last_checked": "2026-11-29T12:05Z"
+  },
+  {
+   "id": "E037",
+   "hash": "a31b34093cccca80",
+   "doc": "10K-FY2026",
+   "title": "Starbucks FY2026 Form 10-K",
+   "date": "2026-11",
+   "url": "https://www.sec.gov/Archives/edgar/data/829224/000082922426000162/sbux-20260927.htm",
+   "pos": 22,
+   "text": "Our primary objective is to maintain Starbucks standing as one of the most recognized and respected brands in the world. We believe the continuous investments in our brand and operations will deliver long-term targeted revenue and income growth. This includes expansion of our global coffeehouse base, adding coffeehouses in both existing, developed markets such as the U.S. and in higher growth markets, as well as optimizing the mix of company-operated and licensed coffeehouses around the world. In addition, by leveraging experiences gained through our coffeehouses and elsewhere, we continue to drive beverage, equipment, process, and technology innovation, including in our industry-leading digital platform. We strive to regularly offer consumers new, innovative coffee and other products in a variety of forms, across new categories and diverse channels. In the fourth quarter of fiscal 2024, we announced our “Back to Starbucks” strategy, which was implemented with the goal to bring customers back to our coffeehouses and return to growth by revitalizing those coffeehouses, enhancing the customer experience, and improving efficiency. As part of this strategy, in fiscal 2025, we approved ",
+   "sections": [
+    "pestel_technological"
+   ],
+   "first_seen": "2026-11-29T01:05Z",
+   "last_checked": "2026-11-29T12:05Z"
+  },
+  {
+   "id": "E038",
+   "hash": "47f57ae07a279ef6",
+   "doc": "10K-FY2026",
+   "title": "Starbucks FY2026 Form 10-K",
+   "date": "2026-11",
+   "url": "https://www.sec.gov/Archives/edgar/data/829224/000082922426000162/sbux-20260927.htm",
+   "pos": 183,
+   "text": "In the fourth quarter of fiscal 2026, we announced and executed an additional fiscal 2026 restructuring plan involving the further closure of coffeehouses. As part of this plan, we conducted an additional assessment of our existing North America coffeehouse portfolio and closed, or plan to close, coffeehouses that did not deliver the coffeehouse experience and financial performance expected of the brand. These actions are intended to support a healthier coffeehouse portfolio in North America. Strategic Initiatives We will continue to refine and execute our initiatives in support of our “Back to Starbucks” strategy to drive topline momentum and build sales leverage while investing in our coffeehouses and customer experience. Our focus will be on executing the fundamentals by working to deliver exceptional service with speed, driving greater operating precision, providing seamless and more personalized digital experiences, reimagining the drive-thru to make it faster, more convenient and more personal, strengthening our supply chain, enabling technological efficiencies — including the use of artificial intelligence to enhance our digital and drive-thru channels — and improvements rel",
+   "sections": [
+    "pestel_technological",
+    "bmc_focus"
+   ],
+   "first_seen": "2026-11-29T01:05Z",
+   "last_checked": "2026-11-29T12:05Z"
+  },
+  {
+   "id": "E039",
+   "hash": "351c4ff645cf9f31",
+   "doc": "10K-FY2026",
+   "title": "Starbucks FY2026 Form 10-K",
+   "date": "2026-11",
+   "url": "https://www.sec.gov/Archives/edgar/data/829224/000082922426000162/sbux-20260927.htm",
+   "pos": 146,
+   "text": "The increasing adoption of artificial intelligence technologies has led data protection authorities around the world to consider and adopt new and evolving interpretations of privacy and data protection laws, including obligations related to personal data processing, automated decision-making, notices, consents, opt-outs, and governance controls.",
+   "sections": [
+    "pestel_technological"
+   ],
+   "first_seen": "2026-11-29T01:05Z",
+   "last_checked": "2026-11-29T12:05Z"
+  },
+  {
+   "id": "E040",
+   "hash": "42069433fe53bae8",
+   "doc": "10K-FY2026",
+   "title": "Starbucks FY2026 Form 10-K",
+   "date": "2026-11",
+   "url": "https://www.sec.gov/Archives/edgar/data/829224/000082922426000162/sbux-20260927.htm",
+   "pos": 124,
+   "text": "Risks Related to Competition We face intense competition in each of our channels and markets, which could lead to reduced profitability. The specialty coffee market is highly competitive across product quality, innovation, service, convenience (including delivery, mobile ordering, speed of service, personalization and digital engagement), value perception, and price. We face increasing",
+   "sections": [
+    "pestel_technological",
+    "competition"
+   ],
+   "first_seen": "2026-11-29T01:05Z",
+   "last_checked": "2026-11-29T12:05Z"
+  },
+  {
+   "id": "E041",
+   "hash": "9bd8697a9cbb7e8b",
+   "doc": "10K-FY2026",
+   "title": "Starbucks FY2026 Form 10-K",
+   "date": "2026-11",
+   "url": "https://www.sec.gov/Archives/edgar/data/829224/000082922426000162/sbux-20260927.htm",
+   "pos": 139,
+   "text": "Risks Related to Cybersecurity, Data Privacy, and Information Technology The unauthorized access, use, theft, or destruction of customer or employee data (personal, financial, or other), or of Starbucks proprietary or confidential information, that is stored in our information systems or by third parties could impact our reputation and brand and expose us to potential liability and loss of revenues.",
+   "sections": [
+    "pestel_technological"
+   ],
+   "first_seen": "2026-11-29T01:05Z",
+   "last_checked": "2026-11-29T12:05Z"
+  },
+  {
+   "id": "E042",
+   "hash": "26727cc832b92f92",
+   "doc": "10K-FY2026",
+   "title": "Starbucks FY2026 Form 10-K",
+   "date": "2026-11",
+   "url": "https://www.sec.gov/Archives/edgar/data/829224/000082922426000162/sbux-20260927.htm",
+   "pos": 127,
+   "text": "Risks Related to Responsible Business Matters Climate change may have an adverse impact on our business. We recognize that climate-related risks are inherent to global business operations. Climate change can affect the supply and pricing of coffee and other non-coffee inputs due to weather volatility, water scarcity, and other environmental factors in producing regions. It may also impact the availability of water and other key commodities across our supply chain and markets. Operating in 91 global markets, our properties and operations are increasingly vulnerable to extreme weather events—such as wildfires and droughts—which may disrupt operations, close coffeehouses, affect customers and suppliers, and increase costs, potentially resulting in financial losses.",
+   "sections": [
+    "pestel_environmental"
+   ],
+   "first_seen": "2026-11-29T01:05Z",
+   "last_checked": "2026-11-29T12:05Z"
+  },
+  {
+   "id": "E043",
+   "hash": "49c01ce678a3b5d4",
+   "doc": "10K-FY2026",
+   "title": "Starbucks FY2026 Form 10-K",
+   "date": "2026-11",
+   "url": "https://www.sec.gov/Archives/edgar/data/829224/000082922426000162/sbux-20260927.htm",
+   "pos": 134,
+   "text": "Environmental regulations are evolving, with new or expanded rules targeting carbon emissions, plastic use, and commercial water consumption. These changes may lead to higher compliance costs, capital expenditures, and other financial obligations for us and our partners, potentially affecting profitability. Additional emerging regulations, such as import tariffs tied to alleged human rights violations, may also impact operations. Certain jurisdictions have enacted or proposed taxes or other restrictions or requirements on the manufacture, distribution, or sale of certain of our products, particularly beverages containing caloric sweeteners. These taxes and other measures vary in structure and may apply broadly or selectively. Additionally, environmentally focused taxes or other measures, such as plastic packaging levies or extended producer responsibility laws, are gaining traction. These measures can adversely affect our financial performance by raising product costs, reducing consumption, or generating negative publicity.",
+   "sections": [
+    "pestel_environmental"
+   ],
+   "first_seen": "2026-11-29T01:05Z",
+   "last_checked": "2026-11-29T12:05Z"
+  },
+  {
+   "id": "E044",
+   "hash": "38c095ab9ed481db",
+   "doc": "10K-FY2026",
+   "title": "Starbucks FY2026 Form 10-K",
+   "date": "2026-11",
+   "url": "https://www.sec.gov/Archives/edgar/data/829224/000082922426000162/sbux-20260927.htm",
+   "pos": 100,
+   "text": "Coffee supply and pricing are influenced by factors in producing countries, including weather and extreme weather events, water availability, natural disasters, crop disease, input costs, inventory levels, political and economic conditions, and actions",
+   "sections": [
+    "pestel_environmental"
+   ],
+   "first_seen": "2026-11-29T01:05Z",
+   "last_checked": "2026-11-29T12:05Z"
+  },
+  {
+   "id": "E045",
+   "hash": "d34130ddd709b5ba",
+   "doc": "10K-FY2026",
+   "title": "Starbucks FY2026 Form 10-K",
+   "date": "2026-11",
+   "url": "https://www.sec.gov/Archives/edgar/data/829224/000082922426000162/sbux-20260927.htm",
+   "pos": 129,
+   "text": "We are subject to evolving and increasingly complex laws and regulations from various authorities and regulatory bodies. These regulatory requirements and expectations—often inconsistent across jurisdictions—can increase compliance uncertainty and administrative costs, as well as operational and financial risks. For example, implementing responsible business initiatives and reporting progress can be costly, complex, and subject to evolving standards, assumptions, and governance and regulatory requirements and expectations. Compliance with evolving regulatory requirements, such as the EU’s Corporate Sustainability Reporting Directive, or the product packaging regulations adopted or contemplated by several states and numerous international jurisdictions has become increasingly complex. At the same time, certain regulators and lawmakers in the U.S. have scrutinized and may continue to scrutinize our responsible business initiatives and related disclosures. The evolving and diverging regulatory obligations and expectations have and may continue to increase compliance complexity, costs and the risk of actual or perceived noncompliance, especially where regulations vary by jurisdiction.",
+   "sections": [
+    "pestel_environmental"
+   ],
+   "first_seen": "2026-11-29T01:05Z",
+   "last_checked": "2026-11-29T12:05Z"
+  },
+  {
+   "id": "E046",
+   "hash": "060b857d20725e72",
+   "doc": "10K-FY2026",
+   "title": "Starbucks FY2026 Form 10-K",
+   "date": "2026-11",
+   "url": "https://www.sec.gov/Archives/edgar/data/829224/000082922426000162/sbux-20260927.htm",
+   "pos": 54,
+   "text": "Table of Contents We depend upon our relationships with coffee producers, outside trading companies, and exporters for our supply of green coffee. We believe, based on the established relationship and historical performance of our suppliers, that the risk of non-delivery on such purchase commitments is remote. To help ensure the future supply of high-quality green coffee and to reinforce our leadership role in the coffee industry, Starbucks operates ten farmer support centers, which are staffed with agronomists and sustainability experts who work with coffee farming communities to promote best practices in coffee production designed to improve both coffee quality and yields as well as agronomy support to address climate change and other impacts. In addition to coffee, we also purchase significant amounts of dairy, particularly fluid milk, and to a lesser degree, plant-based dairy-free alternative products, such as oat milk and almond milk, to support the needs of our company-operated coffeehouses. We believe, based on the established relationship and historical performance of our dairy and plant-based dairy-free suppliers, that the risk of non-delivery of sufficient fluid milk and ",
+   "sections": [
+    "pestel_environmental"
+   ],
+   "first_seen": "2026-11-29T01:05Z",
+   "last_checked": "2026-11-29T12:05Z"
+  },
+  {
+   "id": "E047",
+   "hash": "aa52e5bc8029c88d",
+   "doc": "10K-FY2026",
+   "title": "Starbucks FY2026 Form 10-K",
+   "date": "2026-11",
+   "url": "https://www.sec.gov/Archives/edgar/data/829224/000082922426000162/sbux-20260927.htm",
+   "pos": 71,
+   "text": "We undertake these initiatives in the context of ongoing efforts to adapt to shifting consumer behaviors amid economic volatility, optimize our mix of licensed and company-operated coffeehouses, expand relevant product offerings across dayparts, and drive growth in cold beverages and Channel Development partnerships, while also advancing appropriate sustainability efforts, managing climate-related risks, and reducing operating costs. Risks to successful and timely implementation of these initiatives include delays or cancellations of coffeehouse openings due to labor or material shortages, permit procurement issues, or lack of suitable real estate; supply chain scalability and sustainability challenges; underperformance or delays in product innovation; remodel disruptions or cost overruns; coordination and execution challenges; failure to realize cost savings; increased taxation; regulatory constraints, including public health mandates; credit rating deterioration; and geopolitical instability. If these initiatives fail to deliver expected results or we do not fully realize their intended benefits, our financial performance may suffer. Additionally, prioritizing these efforts over ",
+   "sections": [
+    "pestel_environmental"
+   ],
+   "first_seen": "2026-11-29T01:05Z",
+   "last_checked": "2026-11-29T12:05Z"
+  },
+  {
+   "id": "E048",
+   "hash": "3631a05a008effd4",
+   "doc": "10K-FY2026",
+   "title": "Starbucks FY2026 Form 10-K",
+   "date": "2026-11",
+   "url": "https://www.sec.gov/Archives/edgar/data/829224/000082922426000162/sbux-20260927.htm",
+   "pos": 147,
+   "text": "Claims we have allegedly failed to comply with applicable privacy and data protection laws or to adequately safeguard personal data, even if unfounded, may result in regulatory investigations, enforcement actions, litigation (including class actions), reputational harm, and financial penalties, any of which could materially affect our operations and financial performance.",
+   "sections": [
+    "pestel_legal"
+   ],
+   "first_seen": "2026-11-29T01:05Z",
+   "last_checked": "2026-11-29T12:05Z"
+  },
+  {
+   "id": "E049",
+   "hash": "e031273b2e9c596c",
+   "doc": "10K-FY2026",
+   "title": "Starbucks FY2026 Form 10-K",
+   "date": "2026-11",
+   "url": "https://www.sec.gov/Archives/edgar/data/829224/000082922426000162/sbux-20260927.htm",
+   "pos": 133,
+   "text": "Our policies and procedures are designed to ensure compliance with all applicable laws, regulations, and reporting requirements, including those imposed by the SEC, Nasdaq, and foreign jurisdictions. This includes trade, labor, tax, healthcare, food and beverage, data privacy, cybersecurity, artificial intelligence, sanitation, safety, environmental, labeling, anti-bribery and corruption, and merchandise laws. These legal frameworks are complex and often subject to varying interpretations, which may result in inadvertent non-compliance. Regulatory shifts—such as changes in enforcement priorities—can increase compliance costs and expand reporting obligations. Failure to comply with such laws and regulations could result in the imposition of civil or criminal liability.",
+   "sections": [
+    "pestel_legal"
+   ],
+   "first_seen": "2026-11-29T01:05Z",
+   "last_checked": "2026-11-29T12:05Z"
+  },
+  {
+   "id": "E050",
+   "hash": "4d86a79cf89a3095",
+   "doc": "10K-FY2026",
+   "title": "Starbucks FY2026 Form 10-K",
+   "date": "2026-11",
+   "url": "https://www.sec.gov/Archives/edgar/data/829224/000082922426000162/sbux-20260927.htm",
+   "pos": 138,
+   "text": "We are, and may continue to be, subject to litigation and legal proceedings that could adversely affect our business. These may involve claims from employees, customers, regulators, suppliers, shareholders, or others, including class or collective actions. Allegations have included claims related to employment practices, food safety and product defects, data privacy, discrimination, personal injury, advertising, intellectual property disputes, securities violations, and other matters. A judgment significantly in excess of any applicable insurance coverage or third-party indemnity could materially adversely affect our financial condition or results of operations. Even unfounded claims can result in substantial legal costs, management distraction, and potential settlements or penalties. Litigation may also generate negative publicity, harming our reputation, customer relationships, and financial performance. See Note 16, Commitments and Contingencies, to the consolidated financial statements included in Item 8 of Part II of this 10-K for information regarding certain legal proceedings in which we are involved.",
+   "sections": [
+    "pestel_legal"
+   ],
+   "first_seen": "2026-11-29T01:05Z",
+   "last_checked": "2026-11-29T12:05Z"
+  },
+  {
+   "id": "E051",
+   "hash": "c53e6e57568341ae",
+   "doc": "10K-FY2026",
+   "title": "Starbucks FY2026 Form 10-K",
+   "date": "2026-11",
+   "url": "https://www.sec.gov/Archives/edgar/data/829224/000082922426000162/sbux-20260927.htm",
+   "pos": 144,
+   "text": "We are subject to a complex and rapidly evolving landscape of local, national, and international laws and regulations governing the collection, use, retention, protection, disclosure, transfer, and other processing of personal data, including U.S. national security regulations on customer and partner data. These laws and regulations are frequently amended, reinterpreted, and increasingly enforced, often resulting in heightened compliance obligations, litigation risk, and operational costs. Regulatory scrutiny is intensifying, with agencies such as the Federal Trade Commission and state attorneys general applying consumer protection laws to online data practices. The legal landscape remains fluid, with privacy and data protection laws potentially limiting data use, requiring changes to processing practices, exposing us to fines, litigation, or other penalties, or impacting our ability to develop new services. Regulatory changes may include new legislation, invalidation of existing rules, or increased penalties, all of which can impact our ability to develop and offer new products and services. For example, the EU’s General Data Protection Regulation (GDPR) and the U.K. equivalent im",
+   "sections": [
+    "pestel_legal"
+   ],
+   "first_seen": "2026-11-29T01:05Z",
+   "last_checked": "2026-11-29T12:05Z"
+  },
+  {
+   "id": "E052",
+   "hash": "615518d5358e38c6",
+   "doc": "10K-FY2026",
+   "title": "Starbucks FY2026 Form 10-K",
+   "date": "2026-11",
+   "url": "https://www.sec.gov/Archives/edgar/data/829224/000082922426000162/sbux-20260927.htm",
+   "pos": 132,
+   "text": "Table of Contents Risks Related to Regulation and Litigation Failure to comply with applicable laws and changing legal and regulatory requirements could harm our business and financial results.",
+   "sections": [
+    "pestel_legal"
+   ],
+   "first_seen": "2026-11-29T01:05Z",
+   "last_checked": "2026-11-29T12:05Z"
+  },
+  {
+   "id": "E053",
+   "hash": "3d1522fde8172398",
+   "doc": "10K-FY2026",
+   "title": "Starbucks FY2026 Form 10-K",
+   "date": "2026-11",
+   "url": "https://www.sec.gov/Archives/edgar/data/829224/000082922426000162/sbux-20260927.htm",
+   "pos": 143,
+   "text": "Failure to maintain satisfactory compliance with certain privacy and data protection laws and regulations may result in substantial negative financial consequences, reputational harm, and civil or criminal penalties.",
+   "sections": [
+    "pestel_legal"
+   ],
+   "first_seen": "2026-11-29T01:05Z",
+   "last_checked": "2026-11-29T12:05Z"
+  },
+  {
+   "id": "E054",
+   "hash": "2c0518fddbb196b5",
+   "doc": "N2",
+   "title": "Q4 & FY2026 results release (8-K Ex.99.1)",
+   "date": "2026-10-29",
+   "url": "https://www.sec.gov/Archives/edgar/data/829224/000082922426000154/sbux-09272026xearningsrele.htm",
+   "pos": 34,
+   "text": "•evolving corporate governance and public disclosure regulations and expectations, including with respect to sustainability matters; •the potential impact of activist shareholder actions or tactics; •failure to comply with applicable laws and complex and changing legal and regulatory requirements, including those governing privacy, data protection, artificial intelligence, and other emerging technologies; •the impact or likelihood of significant legal disputes and proceedings or government investigations;",
+   "sections": [
+    "pestel_legal"
+   ],
+   "first_seen": "2026-11-29T01:05Z",
+   "last_checked": "2026-11-29T12:05Z"
+  },
+  {
+   "id": "E055",
+   "hash": "e6fc613015292377",
+   "doc": "10K-FY2026",
+   "title": "Starbucks FY2026 Form 10-K",
+   "date": "2026-11",
+   "url": "https://www.sec.gov/Archives/edgar/data/829224/000082922426000162/sbux-20260927.htm",
+   "pos": 145,
+   "text": "In the U.S., the California Consumer Privacy Act (CCPA) and numerous other state privacy laws impose disclosure obligations and grant consumers rights over their personal data. Some such laws include private rights of action. These state laws require ongoing investment in compliance infrastructure. Privacy and data protection laws, such as those referenced above, may also affect emerging business models that rely on Starbucks acting as a data controller in licensed markets. In such cases, Starbucks may bear primary responsibility for compliance with applicable privacy regulations.",
+   "sections": [
+    "pestel_legal"
+   ],
+   "first_seen": "2026-11-29T01:05Z",
+   "last_checked": "2026-11-29T12:05Z"
+  },
+  {
+   "id": "E056",
+   "hash": "bcc148890b6205de",
+   "doc": "10K-FY2026",
+   "title": "Starbucks FY2026 Form 10-K",
+   "date": "2026-11",
+   "url": "https://www.sec.gov/Archives/edgar/data/829224/000082922426000162/sbux-20260927.htm",
+   "pos": 136,
+   "text": "Overall, the regulatory environment is growing more complex due to evolving laws, market expansion, and jurisdictional conflicts. Due to evolving technologies, such as artificial intelligence technologies, the legal and regulatory landscape is uncertain and evolving, and may impose compliance obligations that could increase our costs or limit how we may use these technologies. Moreover, the costs of monitoring and responding to such regulations could have an adverse effect on our operations or financial condition. Non-compliance—whether by us or our partners—can result in litigation, liability, fines, reputational harm, and financial restatements, all of which may adversely affect our business and results of operations.",
+   "sections": [
+    "pestel_legal"
+   ],
+   "first_seen": "2026-11-29T01:05Z",
+   "last_checked": "2026-11-29T12:05Z"
+  },
+  {
+   "id": "E057",
+   "hash": "a7f46410a6f1e547",
+   "doc": "10K-FY2026",
+   "title": "Starbucks FY2026 Form 10-K",
+   "date": "2026-11",
+   "url": "https://www.sec.gov/Archives/edgar/data/829224/000082922426000162/sbux-20260927.htm",
+   "pos": 47,
+   "text": "The Starbucks Rewards loyalty program is designed to increase the frequency of coffeehouse visits by cardholders and is available in most of our markets. In nearly all markets, including the U.S. and Canada, customers who register their Starbucks Cards are automatically enrolled in the Starbucks Rewards program. Registered members can receive various benefits depending on factors such as the number of reward points (“Stars”) earned. In addition to using their Starbucks Cards, Starbucks Rewards members can earn Stars on qualifying purchases paid with cash, credit or debit cards, or selected mobile wallets at all company-operated coffeehouses and a majority of licensed coffeehouses in North America. During the second quarter of fiscal 2026, we reimagined the Starbucks Rewards program through the introduction of a tiered membership structure consisting of Green, Gold, and Reserve levels, designed to evolve with members as their engagement grows. Refer to Note 1, Summary of Significant Accounting Policies and Estimates, to the consolidated financial statements included in Item 8 of Part II of this 10-K, for further discussion of our Starbucks Cards and loyalty program.",
+   "sections": [
+    "target_audience"
+   ],
+   "first_seen": "2026-11-29T01:05Z",
+   "last_checked": "2026-11-29T12:05Z"
+  },
+  {
+   "id": "E058",
+   "hash": "4f2507eef1926f79",
+   "doc": "10K-FY2026",
+   "title": "Starbucks FY2026 Form 10-K",
+   "date": "2026-11",
+   "url": "https://www.sec.gov/Archives/edgar/data/829224/000082922426000162/sbux-20260927.htm",
+   "pos": 319,
+   "text": "Table of Contents America, Star expiration is based on Starbucks Rewards membership tier. Green level member Stars expire after six months with option to extend expiration by one month with qualifying monthly activity; Gold and Reserve level members are eligible for non-expiring Stars. In other markets, Stars generally expire between twelve and twenty-four months after being earned. When a customer redeems an earned reward, we recognize revenue for the redeemed product and reduce the related deferred revenue. Other Revenues Other revenues primarily include royalty revenues, sales of packaged coffee and tea, and a variety of ready-to-drink beverages and single-serve coffee and tea products to customers outside of our company-operated and licensed coffeehouses. Sales of these products are generally recognized upon shipment to customers, depending on contract terms. Other revenues also include product sales to, and licensing revenue from, Nestlé related to our Global Coffee Alliance. Product sales to Nestlé are generally recognized when the product is shipped, whereas royalty revenues are recognized based on a percentage of reported sales.",
+   "sections": [
+    "target_audience"
+   ],
+   "first_seen": "2026-11-29T01:05Z",
+   "last_checked": "2026-11-29T12:05Z"
+  },
+  {
+   "id": "E059",
+   "hash": "901d84900f0e64f5",
+   "doc": "10K-FY2026",
+   "title": "Starbucks FY2026 Form 10-K",
+   "date": "2026-11",
+   "url": "https://www.sec.gov/Archives/edgar/data/829224/000082922426000162/sbux-20260927.htm",
+   "pos": 317,
+   "text": "Breakage is recognized as company-operated coffeehouses and licensed coffeehouses revenue within the consolidated statements of earnings. For the fiscal years ended September 27, 2026, September 28, 2025, and September 29, 2024, we recognized breakage revenue of $198.2 million, $200.4 million, and $187.6 million in company-operated coffeehouse revenues, respectively, and $24.0 million, $22.0 million, and $20.0 million in licensed coffeehouse revenues, respectively. Loyalty Program Customers in the U.S., Canada, and certain other countries who register their stored value card are automatically enrolled in the Starbucks Rewards program, which is primarily a spend-based loyalty program. They earn loyalty points (“Stars”) in a variety of ways, including with each purchase at participating Starbucks coffeehouses. Starbucks Rewards members can earn Stars by paying with cash, credit or debit cards, or selected mobile wallets at company-operated and certain participating licensed coffeehouses in the U.S. and Canada. After accumulating a certain number of Stars, the customer earns a reward that can be redeemed for free product that, regardless of where the related Stars were earned within t",
+   "sections": [
+    "target_audience"
+   ],
+   "first_seen": "2026-11-29T01:05Z",
+   "last_checked": "2026-11-29T12:05Z"
+  },
+  {
+   "id": "E060",
+   "hash": "7a18d341c3a07c57",
+   "doc": "10K-FY2026",
+   "title": "Starbucks FY2026 Form 10-K",
+   "date": "2026-11",
+   "url": "https://www.sec.gov/Archives/edgar/data/829224/000082922426000162/sbux-20260927.htm",
+   "pos": 56,
+   "text": "Other Revenues Other revenues primarily are recorded in our Channel Development segment and include sales of packaged coffee and tea, and ready-to-drink beverages to customers outside of our company-operated and licensed coffeehouses, as well as royalties received from Nestlé under the Global Coffee Alliance and other collaborative partnerships.",
+   "sections": [
+    "target_audience"
+   ],
+   "first_seen": "2026-11-29T01:05Z",
+   "last_checked": "2026-11-29T12:05Z"
+  },
+  {
+   "id": "E061",
+   "hash": "f64a6fe81e25d034",
+   "doc": "10K-FY2026",
+   "title": "Starbucks FY2026 Form 10-K",
+   "date": "2026-11",
+   "url": "https://www.sec.gov/Archives/edgar/data/829224/000082922426000162/sbux-20260927.htm",
+   "pos": 318,
+   "text": "We defer revenue associated with the estimated selling price of Stars earned by Starbucks Rewards members towards free products as each Star is earned and a corresponding liability is established in deferred revenue. This deferral is based on the estimated value of the product for which the reward is expected to be redeemed, net of estimated unredeemed Stars. In North",
+   "sections": [
+    "target_audience"
+   ],
+   "first_seen": "2026-11-29T01:05Z",
+   "last_checked": "2026-11-29T12:05Z"
+  },
+  {
+   "id": "E062",
+   "hash": "4248e9760d6031f5",
+   "doc": "S8K-20260729",
+   "title": "Q3 FY2026 results release (8-K Ex.99.1)",
+   "date": "2026-07-29",
+   "url": "https://www.sec.gov/Archives/edgar/data/829224/000082922426000129/sbux-06282026xearningsrele.htm",
+   "pos": 8,
+   "text": "Net revenues for the North America segment increased 7% over Q3 FY25 to $7.4 billion in Q3 FY26, primarily driven by an increase in company-operated store revenue due to an 8.1% increase in comparable store sales, driven by a 4.5% increase in comparable transactions and a 3.5% increase in average ticket, primarily due to higher delivery sales and strength in customer food attach and beverage modifications.",
+   "sections": [
+    "target_audience",
+    "insight"
+   ],
+   "first_seen": "2026-11-29T01:05Z",
+   "last_checked": "2026-11-29T12:05Z"
+  },
+  {
+   "id": "E063",
+   "hash": "3084c76ab2d631bc",
+   "doc": "N2",
+   "title": "Q4 & FY2026 results release (8-K Ex.99.1)",
+   "date": "2026-10-29",
+   "url": "https://www.sec.gov/Archives/edgar/data/829224/000082922426000154/sbux-09272026xearningsrele.htm",
+   "pos": 11,
+   "text": "Net revenues for the North America segment increased 6% over Q4 FY25 to $7.3 billion in Q4 FY26, primarily driven by an increase in company-operated coffeehouse revenue due to a 7.9% increase in comparable coffeehouse sales, driven by a 5.0% increase in average ticket, primarily due to strength in product mix and customer food attach, pricing and higher delivery sales, and a 2.7% increase in comparable transactions.",
+   "sections": [
+    "target_audience"
+   ],
+   "first_seen": "2026-11-29T01:05Z",
+   "last_checked": "2026-11-29T12:05Z"
+  },
+  {
+   "id": "E064",
+   "hash": "f2164596f2d31486",
+   "doc": "10K-FY2026",
+   "title": "Starbucks FY2026 Form 10-K",
+   "date": "2026-11",
+   "url": "https://www.sec.gov/Archives/edgar/data/829224/000082922426000162/sbux-20260927.htm",
+   "pos": 320,
+   "text": "Deferred Revenues Our deferred revenue primarily consists of the up-front prepaid royalty from Nestlé, for which we have continuing performance obligations to support the Global Coffee Alliance, and our unredeemed stored value card liability and unredeemed Stars associated with our loyalty program. See Note 11, Deferred Revenue, for further information. Disaggregation of Revenues Revenues disaggregated by segment, product type, and geographic area are disclosed in Note 17, Segment Reporting.",
+   "sections": [
+    "target_audience"
+   ],
+   "first_seen": "2026-11-29T01:05Z",
+   "last_checked": "2026-11-29T12:05Z"
+  },
+  {
+   "id": "E065",
+   "hash": "031e139f1981af9c",
+   "doc": "10K-FY2026",
+   "title": "Starbucks FY2026 Form 10-K",
+   "date": "2026-11",
+   "url": "https://www.sec.gov/Archives/edgar/data/829224/000082922426000162/sbux-20260927.htm",
+   "pos": 125,
+   "text": "Table of Contents competition in all channels and markets and do not hold leadership positions in every segment. In the U.S., large quick-service competitors offering coffee, tea, and other competitive products may reduce customer traffic and transaction value. Globally, competition from established brands, new entrants, and smaller specialty operators may hinder growth and impact sales. Furthermore, our competitors may attempt to gain market share by offering products at prices at or below those typically offered by our company, which may require us to increase spending on advertising and promotions and/or reduce prices. In packaged coffee, tea, and ready-to-drink segments, competition from well-funded players may affect Channel Development profitability.",
+   "sections": [
+    "target_audience",
+    "competition"
+   ],
+   "first_seen": "2026-11-29T01:05Z",
+   "last_checked": "2026-11-29T12:05Z"
+  },
+  {
+   "id": "E066",
+   "hash": "b83f1472e2d97933",
+   "doc": "10K-FY2026",
+   "title": "Starbucks FY2026 Form 10-K",
+   "date": "2026-11",
+   "url": "https://www.sec.gov/Archives/edgar/data/829224/000082922426000162/sbux-20260927.htm",
+   "pos": 179,
+   "text": "Throughout this MD&A, we commonly discuss the following key operating metrics, which we believe are useful to investors because management uses these metrics to assess the growth of our business and the effectiveness of our marketing and operational strategies: •New coffeehouse openings and coffeehouse count •Comparable coffeehouse sales •Operating margin Starbucks results for fiscal 2026 reflected continued progress on key initiatives supporting our “Back to Starbucks” strategy, including investments in the coffeehouse experience and our partners, as we continue to build a stronger Starbucks and transition from a strategy focused on business transformation into our plan for long-term growth. These investments include the Green Apron Service model, and additional investments in staffing and hours at the right times to deliver enhanced customer service. Consolidated net revenues increased 2% to $37.9 billion in fiscal 2026 compared to $37.2 billion in fiscal 2025, primarily driven by higher comparable coffeehouse sales, higher revenues from our international licensed coffeehouse business, including the newly formed China joint venture, and an increase in revenue in the Global Coffee",
+   "sections": [
+    "bmc_focus"
+   ],
+   "first_seen": "2026-11-29T01:05Z",
+   "last_checked": "2026-11-29T12:05Z"
+  },
+  {
+   "id": "E067",
+   "hash": "41cfc6dec43fc6d0",
+   "doc": "10K-FY2026",
+   "title": "Starbucks FY2026 Form 10-K",
+   "date": "2026-11",
+   "url": "https://www.sec.gov/Archives/edgar/data/829224/000082922426000162/sbux-20260927.htm",
+   "pos": 70,
+   "text": "We may not be able to implement important strategic initiatives in accordance with our expectations or that generate expected returns, which may result in an adverse impact on our business and financial results. In conjunction with our broader Back to Starbucks strategy and any related restructuring or coffeehouse portfolio actions, these strategic initiatives are designed to create growth, improve our results of operations, and drive long-term shareholder value. Such initiatives include improving our service model, and further transforming our non-retail support organization; enhancing partner investment to improve the customer experience; closing, renovating, and redesigning coffeehouses; strengthening our leadership in coffee; expanding digital engagement through mobile, loyalty, delivery, and international platforms; simplifying coffeehouse operations; and responsibly growing our global footprint. We have in the past and may in the future undertake restructuring initiatives, which have resulted, and may continue to result, in the incurrence of significant additional costs, and our ability to achieve the anticipated cost savings and other benefits from these actions is subject t",
+   "sections": [
+    "bmc_focus"
+   ],
+   "first_seen": "2026-11-29T01:05Z",
+   "last_checked": "2026-11-29T12:05Z"
+  },
+  {
+   "id": "E068",
+   "hash": "f51509a4e92ab0c2",
+   "doc": "N3",
+   "title": "Q4 & FY2025 results release (8-K Ex.99.1)",
+   "date": "2025-10-29",
+   "url": "https://www.sec.gov/Archives/edgar/data/829224/000082922425000074/sbux-09282025xexhibit991.htm",
+   "pos": 11,
+   "text": "Operating income decreased to $308.5 million in Q4 FY25 compared to $1.3 billion in Q4 FY24. Operating margin of 4.5% contracted from 18.7% in the prior year, primarily due to restructuring costs associated with the closure of coffeehouses and simplification of our support organization, deleverage, investments in support of “Back to Starbucks”, which were largely in labor hours, and inflation.",
+   "sections": [
+    "bmc_focus",
+    "insight"
+   ],
+   "first_seen": "2026-11-29T01:05Z",
+   "last_checked": "2026-11-29T12:05Z"
+  },
+  {
+   "id": "E069",
+   "hash": "eddbebcd3003ea6b",
+   "doc": "N3",
+   "title": "Q4 & FY2025 results release (8-K Ex.99.1)",
+   "date": "2025-10-29",
+   "url": "https://www.sec.gov/Archives/edgar/data/829224/000082922425000074/sbux-09282025xexhibit991.htm",
+   "pos": 3,
+   "text": "•GAAP operating margin contracted 1,150 basis points year-over-year to 2.9%, primarily due to restructuring costs associated with the closure of coffeehouses (stores) and simplification of our support organization, inflation, investments in support of “Back to Starbucks”, which were largely in labor hours, and deleverage. ◦Non-GAAP operating margin contracted 500 basis points year-over-year, including on a constant currency basis, to 9.4% •Effective tax rate of 18.8% compared to 23.8% in the prior year. The decrease was primarily driven by lower pre-tax earnings and the proportionate impacts from certain permanent differences and discrete items. •GAAP earnings per share of $0.12 declined 85% over prior year ◦Non-GAAP earnings per share of $0.52 declined 35% over prior year, or 34% on a constant currency basis",
+   "sections": [
+    "bmc_focus"
+   ],
+   "first_seen": "2026-11-29T01:05Z",
+   "last_checked": "2026-11-29T12:05Z"
+  },
+  {
+   "id": "E070",
+   "hash": "8ff2d2c45be1467d",
+   "doc": "N3",
+   "title": "Q4 & FY2025 results release (8-K Ex.99.1)",
+   "date": "2025-10-29",
+   "url": "https://www.sec.gov/Archives/edgar/data/829224/000082922425000074/sbux-09282025xexhibit991.htm",
+   "pos": 4,
+   "text": "Full Fiscal Year 2025 Highlights •Global comparable store sales declined 1%, driven by a 2% decline in comparable transactions, partially offset by a 1% increase in average ticket ◦North America and U.S. comparable store sales declined 2%, driven by a 4% decline in comparable transactions, partially offset by a 2% increase in average ticket; ◦International comparable store sales were flat, driven by a 2% increase in comparable transactions, offset by a 2% decline in average ticket; China comparable store sales declined 1%, driven by a 5% decline in average ticket, partially offset by a 4% increase in comparable transactions •Consolidated net revenues increased 3%, including on a constant currency basis, to $37.2 billion •GAAP operating margin contracted 710 basis points year-over-year to 7.9%, primarily due to restructuring costs associated with the closure of coffeehouses and simplification of our support organization, deleverage, investments in support of “Back to Starbucks,” which were largely in labor hours, and inflation.",
+   "sections": [
+    "bmc_focus",
+    "insight"
+   ],
+   "first_seen": "2026-11-29T01:05Z",
+   "last_checked": "2026-11-29T12:05Z"
+  },
+  {
+   "id": "E071",
+   "hash": "e58e998aed040452",
+   "doc": "10K-FY2026",
+   "title": "Starbucks FY2026 Form 10-K",
+   "date": "2026-11",
+   "url": "https://www.sec.gov/Archives/edgar/data/829224/000082922426000162/sbux-20260927.htm",
+   "pos": 280,
+   "text": "Restructuring In the fourth quarter of fiscal 2024, we announced our “Back to Starbucks” strategy, which was implemented with the goal to bring customers back to our coffeehouses and return to growth by revitalizing coffeehouses, enhancing the customer experience, and improving efficiency. As part of the Company’s “Back to Starbucks” strategy, the following restructuring plans were approved and executed. Fiscal 2025 Restructuring Plans In the second quarter of fiscal 2025, we announced and executed a fiscal 2025 restructuring plan to restructure our support organization in an effort to operate more efficiently, increase accountability, reduce complexity, and drive better integration, which resulted in a reduction in our support partner workforce. In the fourth quarter of fiscal 2025, we announced and executed an additional fiscal 2025 restructuring plan involving the closure of coffeehouses and the further transformation of our support organization. We assessed our existing coffeehouse portfolio with respect to both whether coffeehouses had a viable path to offering the physical environment consistent with the brand and a clear path to financial performance, and we closed coffeehou",
+   "sections": [
+    "bmc_focus"
+   ],
+   "first_seen": "2026-11-29T01:05Z",
+   "last_checked": "2026-11-29T12:05Z"
+  },
+  {
+   "id": "E072",
+   "hash": "d813608473e30cbf",
+   "doc": "10K-FY2026",
+   "title": "Starbucks FY2026 Form 10-K",
+   "date": "2026-11",
+   "url": "https://www.sec.gov/Archives/edgar/data/829224/000082922426000162/sbux-20260927.htm",
+   "pos": 462,
+   "text": "Note 18: Restructuring and Impairments In the fourth quarter of fiscal 2024, we announced our “Back to Starbucks” strategy, which was implemented with the goal to bring customers back to our coffeehouses and return to growth by revitalizing the coffeehouses, enhancing the customer experience, and improving efficiency. As part of the Company’s “Back to Starbucks” strategy, the following restructuring plans were approved and executed. Fiscal 2025 Restructuring Plans In the second quarter of fiscal 2025, we announced and executed a fiscal 2025 restructuring plan to restructure our support organization in an effort to operate more efficiently, increase accountability, reduce complexity, and drive better integration, which resulted in a reduction in our support partner workforce. In the fourth quarter of fiscal 2025, we announced and executed an additional fiscal 2025 restructuring plan involving the closure of coffeehouses and the further transformation of our support organization. We assessed our existing coffeehouse portfolio with respect to both whether coffeehouses had a viable path to offering the physical environment consistent with the brand and a clear path to financial perform",
+   "sections": [
+    "bmc_focus"
+   ],
+   "first_seen": "2026-11-29T01:05Z",
+   "last_checked": "2026-11-29T12:05Z"
+  },
+  {
+   "id": "E073",
+   "hash": "172f80d8babb9017",
+   "doc": "N3",
+   "title": "Q4 & FY2025 results release (8-K Ex.99.1)",
+   "date": "2025-10-29",
+   "url": "https://www.sec.gov/Archives/edgar/data/829224/000082922425000074/sbux-09282025xexhibit991.htm",
+   "pos": 71,
+   "text": "Total Company(107)722 791 2,161 40,990 40,199 (1) Includes 627 stores closed in Q4 FY25 as part of our “Back to Starbucks” restructuring plan. Non-GAAP Disclosure",
+   "sections": [
+    "bmc_focus"
+   ],
+   "first_seen": "2026-11-29T01:05Z",
+   "last_checked": "2026-11-29T12:05Z"
+  },
+  {
+   "id": "E074",
+   "hash": "c44de062fef2c569",
+   "doc": "10K-FY2026",
+   "title": "Starbucks FY2026 Form 10-K",
+   "date": "2026-11",
+   "url": "https://www.sec.gov/Archives/edgar/data/829224/000082922426000162/sbux-20260927.htm",
+   "pos": 89,
+   "text": "We also invest in remodeling and maintaining existing coffeehouses. If costs exceed projections, closures last longer than planned, or remodeled coffeehouses underperform, we may not achieve expected returns, which could negatively impact our financial results.",
+   "sections": [
+    "bmc_focus"
+   ],
+   "first_seen": "2026-11-29T01:05Z",
+   "last_checked": "2026-11-29T12:05Z"
+  },
+  {
+   "id": "E075",
+   "hash": "d2d676896ece276b",
+   "doc": "N2",
+   "title": "Q4 & FY2026 results release (8-K Ex.99.1)",
+   "date": "2026-10-29",
+   "url": "https://www.sec.gov/Archives/edgar/data/829224/000082922426000154/sbux-09272026xearningsrele.htm",
+   "pos": 7,
+   "text": "“We had a terrific quarter and a great year driven by our focus on the fundamentals and what has always set Starbucks apart: exceptional coffee, a moment of connection and a world-class customer experience. This gives me confidence our performance is durable,” commented Brian Niccol, chairman and chief executive officer. “Back to Starbucks started as our turnaround plan. Now, it's our growth plan.”",
+   "sections": [
+    "bmc_focus"
+   ],
+   "first_seen": "2026-11-29T01:05Z",
+   "last_checked": "2026-11-29T12:05Z"
+  },
+  {
+   "id": "E076",
+   "hash": "464993068b273f82",
+   "doc": "10K-FY2026",
+   "title": "Starbucks FY2026 Form 10-K",
+   "date": "2026-11",
+   "url": "https://www.sec.gov/Archives/edgar/data/829224/000082922426000162/sbux-20260927.htm",
+   "pos": 321,
+   "text": "Product and Distribution Costs Product and distribution costs primarily include expenses related to raw materials, purchased goods, packaging, delivery, and tariff impacts, along with operational costs of our supply chain organization. This encompasses wages, benefits, occupancy costs, and depreciation associated with sourcing, procuring, manufacturing, warehousing, and transportation of products sold at our company-operated and licensed coffeehouses, as well as through Channel Development and our other businesses. Additionally, it includes costs related to inventory and supply chain asset impairments.",
+   "sections": [
+    "value_chain"
+   ],
+   "first_seen": "2026-11-29T01:05Z",
+   "last_checked": "2026-11-29T12:05Z"
+  },
+  {
+   "id": "E077",
+   "hash": "f033101751334bbc",
+   "doc": "N2",
+   "title": "Q4 & FY2026 results release (8-K Ex.99.1)",
+   "date": "2026-10-29",
+   "url": "https://www.sec.gov/Archives/edgar/data/829224/000082922426000154/sbux-09272026xearningsrele.htm",
+   "pos": 50,
+   "text": "Year Ended Net revenues: Company-operated coffeehouses$26,363.9 $24,793.0 6.3%91.2 %90.6 % Licensed coffeehouses2,529.1 2,575.6 (1.8)8.8 9.4 Other4.8 4.5 6.70.0 0.0 Total net revenues28,897.8 27,373.1 5.6100.0 100.0 Product and distribution costs8,279.3 7,628.7 8.528.7 27.9 Coffeehouse operating expenses14,878.9 13,973.3 6.551.5 51.0 Other operating expenses228.7 281.6 (18.8)0.8 1.0 Depreciation and amortization expenses1,192.6 1,196.3 (0.3)4.1 4.4 General and administrative expenses374.3 483.3 (22.6)1.3 1.8",
+   "sections": [
+    "value_chain"
+   ],
+   "first_seen": "2026-11-29T01:05Z",
+   "last_checked": "2026-11-29T12:05Z"
+  },
+  {
+   "id": "E078",
+   "hash": "3404d7563e11ad54",
+   "doc": "N2",
+   "title": "Q4 & FY2026 results release (8-K Ex.99.1)",
+   "date": "2026-10-29",
+   "url": "https://www.sec.gov/Archives/edgar/data/829224/000082922426000154/sbux-09272026xearningsrele.htm",
+   "pos": 54,
+   "text": "Year Ended Net revenues: Company-operated coffeehouses$4,576.3 $5,951.8 (23.1)%67.9 %76.1 % Licensed coffeehouses2,086.7 1,774.8 17.630.9 22.7 Other81.4 93.3 (12.8)1.2 1.2 Total net revenues6,744.4 7,819.9 (13.8)100.0 100.0 Product and distribution costs2,520.7 2,749.8 (8.3)37.4 35.2 Coffeehouse operating expenses2,310.9 3,085.6 (25.1)34.3 39.5 Other operating expenses244.3 242.0 1.03.6 3.1 Depreciation and amortization expenses169.5 363.9 (53.4)2.5 4.7 General and administrative expenses255.7 344.3 (25.7)3.8 4.4",
+   "sections": [
+    "value_chain"
+   ],
+   "first_seen": "2026-11-29T01:05Z",
+   "last_checked": "2026-11-29T12:05Z"
+  },
+  {
+   "id": "E079",
+   "hash": "1fefcffb9436d125",
+   "doc": "N2",
+   "title": "Q4 & FY2026 results release (8-K Ex.99.1)",
+   "date": "2026-10-29",
+   "url": "https://www.sec.gov/Archives/edgar/data/829224/000082922426000154/sbux-09272026xearningsrele.htm",
+   "pos": 48,
+   "text": "Quarter EndedAs a % of North America total net revenues Net revenues: Company-operated coffeehouses$6,688.9 $6,277.8 6.5%91.3 %91.0 % Licensed coffeehouses638.4 622.0 2.68.7 9.0 Other1.1 1.7 (35.3)0.0 0.0 Total net revenues7,328.4 6,901.5 6.2100.0 100.0 Product and distribution costs2,103.2 1,944.4 8.228.7 28.2 Coffeehouse operating expenses3,612.6 3,530.8 2.349.3 51.2 Other operating expenses56.2 65.0 (13.5)0.8 0.9 Depreciation and amortization expenses296.0 304.7 (2.9)4.0 4.4 General and administrative expenses91.8 119.4 (23.1)1.3 1.7",
+   "sections": [
+    "value_chain"
+   ],
+   "first_seen": "2026-11-29T01:05Z",
+   "last_checked": "2026-11-29T12:05Z"
+  },
+  {
+   "id": "E080",
+   "hash": "1574d3f6093624b5",
+   "doc": "N2",
+   "title": "Q4 & FY2026 results release (8-K Ex.99.1)",
+   "date": "2026-10-29",
+   "url": "https://www.sec.gov/Archives/edgar/data/829224/000082922426000154/sbux-09272026xearningsrele.htm",
+   "pos": 40,
+   "text": "ChangeSep 27, 2026Sep 28, As a % of total net revenues Net revenues: Company-operated coffeehouses$7,429.6 $7,862.0 (5.5)%81.3 %82.2 % Licensed coffeehouses1,196.1 1,093.0 9.413.1 11.4 Other515.5 614.0 (16.0)5.6 6.4 Total net revenues9,141.2 9,569.0 (4.5)100.0 100.0 Product and distribution costs2,924.5 3,071.4 (4.8)32.0 32.1 Coffeehouse operating expenses4,031.5 4,335.0 (7.0)44.1 45.3 Other operating expenses 150.8 141.8 6.31.6 1.5 Depreciation and amortization expenses357.4 430.8 (17.0)3.9 4.5 General and administrative expenses 517.3 642.0 (19.4)5.7 6.7",
+   "sections": [
+    "value_chain"
+   ],
+   "first_seen": "2026-11-29T01:05Z",
+   "last_checked": "2026-11-29T12:05Z"
+  },
+  {
+   "id": "E081",
+   "hash": "330841e6704d4f27",
+   "doc": "10K-FY2026",
+   "title": "Starbucks FY2026 Form 10-K",
+   "date": "2026-11",
+   "url": "https://www.sec.gov/Archives/edgar/data/829224/000082922426000162/sbux-20260927.htm",
+   "pos": 199,
+   "text": "Table of Contents International Fiscal Year EndedSep 27, 2026Sep 28, 2025Sep 27, 2026Sep 28, As a % of International Total Net Revenues Net revenues: Company-operated coffeehouses$4,576.3 $5,951.8 67.9 %76.1 % Licensed coffeehouses2,086.7 1,774.8 30.9 22.7 Other81.4 93.3 1.2 1.2 Total net revenues6,744.4 7,819.9 100.0 100.0 Product and distribution costs2,520.7 2,749.8 37.4 35.2 Coffeehouse operating expenses2,310.9 3,085.6 34.3 39.5 Other operating expenses244.3 242.0 3.6 3.1 Depreciation and amortization expenses169.5 363.9 2.5 4.7 General and administrative expenses255.7 344.3 3.8 4.4",
+   "sections": [
+    "value_chain"
+   ],
+   "first_seen": "2026-11-29T01:05Z",
+   "last_checked": "2026-11-29T12:05Z"
+  },
+  {
+   "id": "E082",
+   "hash": "4087d1e5a769780f",
+   "doc": "N2",
+   "title": "Q4 & FY2026 results release (8-K Ex.99.1)",
+   "date": "2026-10-29",
+   "url": "https://www.sec.gov/Archives/edgar/data/829224/000082922426000154/sbux-09272026xearningsrele.htm",
+   "pos": 52,
+   "text": "International Sep 27, 2026Sep 28, ChangeSep 27, 2026Sep 28, Quarter Ended As a % of International total net revenues Net revenues: Company-operated coffeehouses$740.7 $1,584.2 (53.2)%56.7 %76.5 % Licensed coffeehouses557.7 471.0 18.442.7 22.7 Other7.4 15.7 (52.9)0.6 0.8 Total net revenues1,305.8 2,070.9 (36.9)100.0 100.0 Product and distribution costs509.4 741.4 (31.3)39.0 35.8 Coffeehouse operating expenses418.9 804.2 (47.9)32.1 38.8 Other operating expenses74.2 60.2 23.35.7 2.9 Depreciation and amortization expenses33.7 94.4 (64.3)2.6 4.6 General and administrative expenses31.7 85.2 (62.8)2.4 4.1",
+   "sections": [
+    "value_chain"
+   ],
+   "first_seen": "2026-11-29T01:05Z",
+   "last_checked": "2026-11-29T12:05Z"
+  },
+  {
+   "id": "E083",
+   "hash": "23db119a627129e2",
+   "doc": "10K-FY2026",
+   "title": "Starbucks FY2026 Form 10-K",
+   "date": "2026-11",
+   "url": "https://www.sec.gov/Archives/edgar/data/829224/000082922426000162/sbux-20260927.htm",
+   "pos": 57,
+   "text": "Competition Our primary competitors for coffee beverage sales are specialty coffee retailers and shops. We believe that our customers choose among specialty coffee retailers and shops primarily on the basis of product quality, brand reputation, service, experience, and convenience, as well as price. We continue to experience direct competition from large competitors in the quick-service restaurant sector and the ready-to-drink coffee beverage market, in addition to both well-established and start-up companies in many international markets. We also compete with restaurants and other specialty retailers for prime retail locations and qualified personnel to operate both new and existing coffeehouses. Our coffee and tea products sold through our Channel Development segment compete directly against specialty coffees and teas sold through grocery stores, warehouse clubs, specialty retailers, convenience stores, and foodservice accounts and also compete indirectly against all other coffees and teas on the market.",
+   "sections": [
+    "competition"
+   ],
+   "first_seen": "2026-11-29T01:05Z",
+   "last_checked": "2026-11-29T12:05Z"
+  },
+  {
+   "id": "E084",
+   "hash": "669db782ab2fc2ae",
+   "doc": "10K-FY2026",
+   "title": "Starbucks FY2026 Form 10-K",
+   "date": "2026-11",
+   "url": "https://www.sec.gov/Archives/edgar/data/829224/000082922426000162/sbux-20260927.htm",
+   "pos": 68,
+   "text": "We may not be successful in our brand, marketing, promotional, advertising, and pricing strategies. Our continued success depends on our ability to adapt brand, marketing, promotional, advertising, loyalty, and pricing strategies to shifting economic conditions, competitive pressures, value perception, and evolving customer preferences. We operate in a complex and costly marketing environment. Decisions to collaborate or refrain from collaborating with certain parties may impact our brand image and, consequently, our financial performance. Our programs may not always reach consumers as intended, particularly given the wide range of generational, geographical, cultural, and socioeconomic characteristics and channels of communication used by our customers, and effective resource allocation across channels, including digital, is critical. Additionally, factors such as operating costs, competitor strategies, and inflation may affect our pricing decisions, which could impact demand. For example, there is no guarantee future cost increases will be absorbed by customers. If our marketing or pricing strategies underperform relative to competitors, our sales and market share could decline. ",
+   "sections": [
+    "competition"
+   ],
+   "first_seen": "2026-11-29T01:05Z",
+   "last_checked": "2026-11-29T12:05Z"
+  },
+  {
+   "id": "E085",
+   "hash": "79776555bd38c79a",
+   "doc": "10K-FY2026",
+   "title": "Starbucks FY2026 Form 10-K",
+   "date": "2026-11",
+   "url": "https://www.sec.gov/Archives/edgar/data/829224/000082922426000162/sbux-20260927.htm",
+   "pos": 88,
+   "text": "Coffeehouse development is subject to risks including site selection, lease negotiations, permitting and regulatory compliance, contractor availability, labor and material costs, and external disruptions such as weather events, natural disasters, or pandemics. We also face competition for prime locations, contractors, and qualified personnel. Additionally, new coffeehouses may cannibalize sales from nearby existing locations. Failure to manage these risks could result in increased costs and lower-than-expected sales and earnings, materially affecting our operating results.",
+   "sections": [
+    "competition"
+   ],
+   "first_seen": "2026-11-29T01:05Z",
+   "last_checked": "2026-11-29T12:05Z"
+  },
+  {
+   "id": "E086",
+   "hash": "26ac3c49094aead9",
+   "doc": "10K-FY2026",
+   "title": "Starbucks FY2026 Form 10-K",
+   "date": "2026-11",
+   "url": "https://www.sec.gov/Archives/edgar/data/829224/000082922426000162/sbux-20260927.htm",
+   "pos": 23,
+   "text": "Human Capital Management For more than 50 years, we’ve put our people first – offering competitive pay, industry-leading benefits, and opportunities for career and skills development for every partner through our practices, policies, and benefits. Our focus is on offering the best job in retail – a place where partners are proud to wear the green apron. The strength of our workforce is one of the significant contributors to our success as a global brand. Therefore, one of our core strategies is to invest in, and support, our partners to differentiate our brand, products, and services in the competitive specialty coffee market, including the following areas of focus:",
+   "sections": [
+    "competition"
+   ],
+   "first_seen": "2026-11-29T01:05Z",
+   "last_checked": "2026-11-29T12:05Z"
+  },
+  {
+   "id": "E087",
+   "hash": "9af183ba727ab0c0",
+   "doc": "10K-FY2026",
+   "title": "Starbucks FY2026 Form 10-K",
+   "date": "2026-11",
+   "url": "https://www.sec.gov/Archives/edgar/data/829224/000082922426000162/sbux-20260927.htm",
+   "pos": 18,
+   "text": "• failure to attract or retain key executive or partner talent; • changes in the availability and cost of labor, including any union organizing efforts and our responses to such efforts; • the impact of, and our ability to respond to, substantial competition from new entrants, consolidations by competitors, and other competitive activities, such as pricing actions (including price reductions, promotions, discounting, couponing, or free goods); marketing; category expansion; product introductions; or entry or expansion in our geographic markets; • evolving corporate governance and public disclosure regulations and expectations, including with respect to sustainability matters; • the potential impact of activist shareholder actions or tactics;",
+   "sections": [
+    "competition"
+   ],
+   "first_seen": "2026-11-29T01:05Z",
+   "last_checked": "2026-11-29T12:05Z"
+  },
+  {
+   "id": "E088",
+   "hash": "d37830a9e8318953",
+   "doc": "N3",
+   "title": "Q4 & FY2025 results release (8-K Ex.99.1)",
+   "date": "2025-10-29",
+   "url": "https://www.sec.gov/Archives/edgar/data/829224/000082922425000074/sbux-09282025xexhibit991.htm",
+   "pos": 29,
+   "text": "•changes in the availability and cost of labor, including any union organizing efforts and our responses to such efforts; •the impact of, and our ability to respond to, substantial competition from new entrants, consolidations by competitors, and other competitive activities, such as pricing actions (including price reductions, promotions, discounting, couponing, or free goods), marketing, category expansion, product introductions, or entry or expansion in our geographic markets; •potential impacts of climate change; •evolving corporate governance and public disclosure regulations and expectations; •the potential impact of activist shareholder actions or tactics; •failure to comply with applicable laws and complex and changing legal and regulatory requirements, including in privacy and data protection; •the impact or likelihood of significant legal disputes and proceedings or government investigations; •the unauthorized access, use, theft, or destruction of our data, or of our proprietary or confidential information and the impact thereof;",
+   "sections": [
+    "competition"
+   ],
+   "first_seen": "2026-11-29T01:05Z",
+   "last_checked": "2026-11-29T12:05Z"
+  },
+  {
+   "id": "E089",
+   "hash": "ffb3e477d6369316",
+   "doc": "S8K-20260729",
+   "title": "Q3 FY2026 results release (8-K Ex.99.1)",
+   "date": "2026-07-29",
+   "url": "https://www.sec.gov/Archives/edgar/data/829224/000082922426000129/sbux-06282026xearningsrele.htm",
+   "pos": 33,
+   "text": "•failure to attract or retain key executive or partner talent; •changes in the availability and cost of labor, including any union organizing efforts and our responses to such efforts; •the impact of, and our ability to respond to, substantial competition from new entrants, consolidations by competitors, and other competitive activities, such as pricing actions (including price reductions, promotions, discounting, couponing, or free goods); marketing, category expansion, product introductions; or entry or expansion in our geographic markets; •evolving corporate governance and public disclosure regulations and expectations, including with respect to sustainability matters; •the potential impact of activist shareholder actions or tactics; •failure to comply with applicable laws and complex and changing legal and regulatory requirements, including those governing privacy, data protection, artificial intelligence, and other emerging technologies; •the impact or likelihood of significant legal disputes and proceedings or government investigations;",
+   "sections": [
+    "competition"
+   ],
+   "first_seen": "2026-11-29T01:05Z",
+   "last_checked": "2026-11-29T12:05Z"
+  },
+  {
+   "id": "E090",
+   "hash": "728be4e5b8d44fce",
+   "doc": "S8K-20260729",
+   "title": "Q3 FY2026 results release (8-K Ex.99.1)",
+   "date": "2026-07-29",
+   "url": "https://www.sec.gov/Archives/edgar/data/829224/000082922426000129/sbux-06282026xearningsrele.htm",
+   "pos": 2,
+   "text": "Q3 Fiscal Year 2026 Highlights •Global comparable store sales increased 7.9%, primarily driven by a 4.2% increase in comparable transactions and a 3.5% increase in average ticket ◦North America comparable store sales increased 8.1%, primarily driven by a 4.5% increase in comparable transactions and a 3.5% increase in average ticket; U.S. comparable store sales increased 7.9%, primarily driven by a 4.2% increase in comparable transactions and a 3.6% increase in average ticket ◦International comparable store sales increased 5.7%, primarily driven by a 3.1% increase in average ticket and a 2.6% increase in comparable transactions •The company opened 175 net new stores in Q3, ending the period with 41,304 stores: 33% company-operated and 67% licensed ◦At the end of Q3, stores in the U.S. comprised 41% of the company’s global portfolio, ending the period with 16,933 stores •Consolidated net revenues decreased 1% to $9.3 billion, including on a constant currency basis •GAAP operating margin expanded 60 basis points year-over-year to 10.5%, primarily driven by sales leverage and lower inflation paired with tariff refunds, partially offset by higher restructuring costs and labor investment",
+   "sections": [
+    "insight"
+   ],
+   "first_seen": "2026-11-29T01:05Z",
+   "last_checked": "2026-11-29T12:05Z"
+  },
+  {
+   "id": "E091",
+   "hash": "2d981ffb7fc01609",
+   "doc": "10K-FY2026",
+   "title": "Starbucks FY2026 Form 10-K",
+   "date": "2026-11",
+   "url": "https://www.sec.gov/Archives/edgar/data/829224/000082922426000162/sbux-20260927.htm",
+   "pos": 198,
+   "text": "Operating income$3,454.2 $3,156.7 12.0 %11.5 % Coffeehouse operating expenses as a % of related revenues56.4 %56.4 % Revenues North America total net revenues for fiscal 2026 increased $1.5 billion, or 6%, primarily driven by an increase in company-operated coffeehouses revenue due to a 6.6% increase in comparable coffeehouse sales ($1.6 billion), driven by a 3.6% increase in comparable transactions and a 3.0% increase in average ticket, primarily due to higher delivery sales, pricing, product mix and customer food attach. Operating Margin North America operating income for fiscal 2026 increased 9% to $3.5 billion, compared to $3.2 billion in fiscal 2025. Operating margin expanded 50 basis points to 12.0%, primarily driven by sales leverage (approximately 290 basis points), partially offset by labor investments largely in support of our “Back to Starbucks” strategy (approximately 180 basis points).",
+   "sections": [
+    "insight"
+   ],
+   "first_seen": "2026-11-29T01:05Z",
+   "last_checked": "2026-11-29T12:05Z"
+  },
+  {
+   "id": "E092",
+   "hash": "1270a4696fc334b5",
+   "doc": "10K-FY2026",
+   "title": "Starbucks FY2026 Form 10-K",
+   "date": "2026-11",
+   "url": "https://www.sec.gov/Archives/edgar/data/829224/000082922426000162/sbux-20260927.htm",
+   "pos": 200,
+   "text": "Restructuring and impairments95.0 82.5 1.4 1.1 Total operating expenses5,596.1 6,868.1 83.0 87.8 Income/(loss) from equity investees42.8 (1.8)0.6 0.0 Operating income$1,191.1 $950.0 17.7 %12.1 % Coffeehouse operating expenses as a % of related revenues50.5 %51.8 % Revenues International total net revenues for fiscal 2026 decreased $1.1 billion, or 14%, primarily driven by lower company-operated coffeehouse revenues following the conversion of Starbucks retail operations in China to our licensed joint venture model in the third quarter of fiscal 2026 ($1.5 billion). This decline was partially offset by higher product sales to, and royalty revenues from licensees, including existing licensees ($217 million) and our newly formed China joint venture ($105 million) and an increase in company-operated coffeehouses revenue due to a 3.7% increase in comparable coffeehouse sales ($152 million), driven by a 2.0% increase in average ticket and a 1.6% increase in comparable transactions. Operating Margin",
+   "sections": [
+    "insight"
+   ],
+   "first_seen": "2026-11-29T01:05Z",
+   "last_checked": "2026-11-29T12:05Z"
+  },
+  {
+   "id": "E093",
+   "hash": "67ff6ad76dc95b01",
+   "doc": "N3",
+   "title": "Q4 & FY2025 results release (8-K Ex.99.1)",
+   "date": "2025-10-29",
+   "url": "https://www.sec.gov/Archives/edgar/data/829224/000082922425000074/sbux-09282025xexhibit991.htm",
+   "pos": 2,
+   "text": "Q4 Fiscal Year 2025 Highlights •Global comparable store sales increased 1%, primarily driven by a 1% increase in comparable transactions ◦North America and U.S. comparable store sales were flat, driven by a 1% increase in average ticket, offset by a 1% decline in comparable transactions; ◦International comparable store sales increased 3%, driven by a 6% increase in comparable transactions, partially offset by a 3% decline in average ticket; China comparable store sales increased 2%, driven by a 9% increase in comparable transactions, partially offset by a 7% decline in average ticket •The company had 107 net store closures in Q4, ending the period with 40,990 stores. This included 627 stores closed as part of our restructuring plan announced on September 25, 2025, of which over 90% were in North America. ◦At the end of Q4, stores in the U.S. and China comprised 61% of the company’s global portfolio, with 16,864 and 8,011 stores in the U.S. and China, respectively •Consolidated net revenues increased 5%, including on a constant currency basis, to $9.6 billion",
+   "sections": [
+    "insight"
+   ],
+   "first_seen": "2026-11-29T01:05Z",
+   "last_checked": "2026-11-29T12:05Z"
+  },
+  {
+   "id": "E094",
+   "hash": "a8a86c559e52fcc2",
+   "doc": "N2",
+   "title": "Q4 & FY2026 results release (8-K Ex.99.1)",
+   "date": "2026-10-29",
+   "url": "https://www.sec.gov/Archives/edgar/data/829224/000082922426000154/sbux-09272026xearningsrele.htm",
+   "pos": 100,
+   "text": "Operating margin, as reported (GAAP)9.7 %7.9 %180 bps Restructuring and impairment costs (2)1.8 2.4 Transaction and transition costs (3)0.2 — Transformation costs (4)0.1 —",
+   "sections": [
+    "insight"
+   ],
+   "first_seen": "2026-11-29T01:05Z",
+   "last_checked": "2026-11-29T12:05Z"
+  },
+  {
+   "id": "E095",
+   "hash": "83a32bf82d35cafa",
+   "doc": "N3",
+   "title": "Q4 & FY2025 results release (8-K Ex.99.1)",
+   "date": "2025-10-29",
+   "url": "https://www.sec.gov/Archives/edgar/data/829224/000082922425000074/sbux-09282025xexhibit991.htm",
+   "pos": 90,
+   "text": "Operating margin, as reported (GAAP)7.9 %15.0 %(710) bps Restructuring and impairment costs (2)2.4 %— % Litigation settlements (3)(0.4)%— % Transaction costs (4)— %— % Non-GAAP operating margin9.9 %15.0 %(510) bps10 bps(500) bps",
+   "sections": [
+    "insight"
+   ],
+   "first_seen": "2026-11-29T01:05Z",
+   "last_checked": "2026-11-29T12:05Z"
+  },
+  {
+   "id": "E096",
+   "hash": "0791e63062c2dc14",
+   "doc": "S8K-20260729",
+   "title": "Q3 FY2026 results release (8-K Ex.99.1)",
+   "date": "2026-07-29",
+   "url": "https://www.sec.gov/Archives/edgar/data/829224/000082922426000129/sbux-06282026xearningsrele.htm",
+   "pos": 6,
+   "text": "Q3 North America Segment Results Quarter EndedChange (%) ($ in millions)Jun 28, 2026Jun 29, 2025 Change in Comparable Store Sales (1)8.1%(1.9)% Change in Transactions4.5%(3.3)% Change in Ticket3.5%1.4% Store Count18,37118,734(2)% Net revenues$7,395.1$6,927.07% Operating Income$1,008.9$918.710% Operating Margin13.6%13.3%30 bps",
+   "sections": [
+    "insight"
+   ],
+   "first_seen": "2026-11-29T01:05Z",
+   "last_checked": "2026-11-29T12:05Z"
+  },
+  {
+   "id": "E097",
+   "hash": "77a2669a27d0ca52",
+   "doc": "S8K-20260729",
+   "title": "Q3 FY2026 results release (8-K Ex.99.1)",
+   "date": "2026-07-29",
+   "url": "https://www.sec.gov/Archives/edgar/data/829224/000082922426000129/sbux-06282026xearningsrele.htm",
+   "pos": 10,
+   "text": "Q3 International Segment Results Quarter EndedChange (%) ($ in millions)Jun 28, 2026Jun 29, 2025 Change in Comparable Store Sales (1)5.7%(0.4)% Change in Transactions2.6%1.0% Change in Ticket3.1%(1.4)% Store Count22,93322,3633% Net revenues$1,322.6$2,010.7(34)% Operating Income$252.8$272.7(7)% Operating Margin19.1%13.6%550 bps",
+   "sections": [
+    "insight"
+   ],
+   "first_seen": "2026-11-29T01:05Z",
+   "last_checked": "2026-11-29T12:05Z"
+  },
+  {
+   "id": "E098",
+   "hash": "fef99975a3780aef",
+   "doc": "S8K-20260729",
+   "title": "Q3 FY2026 results release (8-K Ex.99.1)",
+   "date": "2026-07-29",
+   "url": "https://www.sec.gov/Archives/edgar/data/829224/000082922426000129/sbux-06282026xearningsrele.htm",
+   "pos": 9,
+   "text": "Operating income increased to $1.0 billion in Q3 FY26 compared to $918.7 million in Q3 FY25. Operating margin of 13.6% expanded from 13.3% in the prior year, primarily driven by sales leverage, lapping of the Leadership Experience 2025, and lower inflation paired with tariff refunds. This was partially offset by higher restructuring costs, labor investments largely in support of “Back to Starbucks” and product mix shift.",
+   "sections": [
+    "insight"
+   ],
+   "first_seen": "2026-11-29T01:05Z",
+   "last_checked": "2026-11-29T12:05Z"
+  }
+ ],
+ "_note": "Append-only evidence store. See ANALYSIS_PLAYBOOK.md.",
+ "updated": "2026-11-29T12:05Z"
+}

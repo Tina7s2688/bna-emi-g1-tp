@@ -1,0 +1,47 @@
+{
+ "_note": "Analysis questions (AQ) for the home page. Every number here already appears in a checked section of the site (link) or in data/tp_bi.json. Draft by A; team to confirm wording.",
+ "core": {
+  "q_zh": "Back to Starbucks 兩年後，北美獲利回來了嗎？",
+  "q_en": "Two years into Back to Starbucks, is North America profit back?",
+  "a_zh": "顧客回來了，但獲利還沒有。",
+  "a_en": "Customers are back, but profit is not yet."
+ },
+ "items": [
+  {
+   "id": "AQ1", "link": "pestel", "ev": ["E062"],
+   "q_zh": "外部環境（經濟、社會、科技）如何改變北美顧客的需求？",
+   "q_en": "How do outside forces (economic, social, technological) change what North American customers need?",
+   "a_zh": "消費者更挑剔、更重視速度與門市體驗；星巴克以增加人力和 App 回應，來客開始回升。",
+   "a_en": "Customers are more selective and care about speed and the store experience; Starbucks answered with more labor and its app, and traffic is recovering.",
+   "big": "+4.5%", "big_zh": "北美來客（FY2026 第三季）", "big_en": "NA transactions (Q3 FY2026)",
+   "go_zh": "看 PESTEL", "go_en": "See PESTEL"
+  },
+  {
+   "id": "AQ2", "link": "bmc", "ev": [],
+   "q_zh": "北美商業模式靠哪幾格撐住？改革焦點在哪一側？",
+   "q_en": "Which BMC blocks hold the North America model up, and which side does the plan focus on?",
+   "a_zh": "兩側都有：右側找回第三空間與服務，左側關店重組、提高效率；成本最大的一格是門市營運。",
+   "a_en": "Both sides: the right side brings back the third place and service, the left side closes stores and restructures; the biggest cost block is running the stores.",
+   "big": "51.5%", "big_zh": "門市營運費用占北美營收（FY2026）", "big_en": "Store operating costs / NA revenue (FY2026)",
+   "go_zh": "看 BMC", "go_en": "See BMC"
+  },
+  {
+   "id": "AQ3", "link": "bi", "ev": [],
+   "q_zh": "近 5 年營收、毛利率與營業費用率透露什麼獲利邏輯？",
+   "q_en": "What do five years of revenue, gross margin and operating-expense ratio say about how Starbucks makes money?",
+   "a_zh": "營收 5 年成長 17.6%，毛利率穩定在約 68%，但營業費用率從 53.1% 升到 58.8%：獲利下滑來自門市與人力費用，不是產品成本。",
+   "a_en": "Revenue grew 17.6% in five years and gross margin held near 68%, but the operating-expense ratio rose from 53.1% to 58.8%: profit fell because of store and labor costs, not product costs.",
+   "big": "16.3% → 9.7%", "big_zh": "全公司營業利益率（FY2023 → FY2026）", "big_en": "Company operating margin (FY2023 → FY2026)",
+   "go_zh": "看 TP-BI 圖表", "go_en": "See TP-BI charts"
+  },
+  {
+   "id": "AQ4", "link": "trends", "ev": [],
+   "q_zh": "兩年新聞熱度和公司公告，指向星巴克往哪裡走？",
+   "q_en": "Where do two years of news attention and company filings point?",
+   "a_zh": "先換高層、再關店重組；熱度下降代表改革進入日常執行，員工與工會仍是持續的壓力。",
+   "a_en": "Leadership changed first, then stores closed and restructured; falling attention means the plan is now routine execution, while workers and unions remain a steady pressure.",
+   "big_zh_text": "先換人 → 後關店", "big_en_text": "People first → then stores", "big_zh": "SEC 8-K 公告順序", "big_en": "Order of SEC 8-K filings",
+   "go_zh": "看新聞趨勢", "go_en": "See news trends"
+  }
+ ]
+}

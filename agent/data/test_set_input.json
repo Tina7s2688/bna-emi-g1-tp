@@ -1,0 +1,19 @@
+[
+  {
+    "id": "TEST1",
+    "title": "Starbucks board approves closing about 1% of North America coffeehouses under Back to Starbucks (Form 8-K)",
+    "date": "2026-09-22",
+    "source": "Starbucks Form 8-K, SEC EDGAR",
+    "url": "https://www.sec.gov/Archives/edgar/data/829224/000082922426000145/sbux-20260922.htm",
+    "market": "North America",
+    "text_file": "news_text/TEST1.txt"
+  },
+  {
+    "id": "TEST2",
+    "title": "Starbucks reports Q4 and full fiscal year 2026 results",
+    "date": "2026-10-29",
+    "source": "Starbucks Form 8-K (headline only test)",
+    "url": "https://www.sec.gov/Archives/edgar/data/829224/000082922426000154/sbux-20261029.htm",
+    "market": "Company-wide"
+  }
+]

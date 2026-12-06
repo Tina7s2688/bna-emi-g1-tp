@@ -1,0 +1,82 @@
+{
+  "_note": "From W12_TEST/sources.md (E, organized with Codex). S1 link filled from the KPI table.",
+  "items": [
+    {
+      "id": "S1",
+      "doc": "Starbucks FY2026 Form 10-K",
+      "period": "FY2026",
+      "location": "Consolidated Statements of Earnings / Note 17 Segment Reporting",
+      "link": "https://www.sec.gov/Archives/edgar/data/829224/000082922426000162/sbux-20260927.htm"
+    },
+    {
+      "id": "S2",
+      "doc": "Starbucks FY2025 Form 10-K（背景用；三年 KPI 一律取自 S1（FY2026 10-K））",
+      "period": "FY2025",
+      "location": "Consolidated Statements of Earnings / Note 17 Segment Reporting",
+      "link": ""
+    },
+    {
+      "id": "S3",
+      "doc": "Starbucks FY2024 Form 10-K（背景用；三年 KPI 一律取自 S1（FY2026 10-K））",
+      "period": "FY2024",
+      "location": "Consolidated Statements of Earnings / Note 17 Segment Reporting",
+      "link": ""
+    },
+    {
+      "id": "S4",
+      "doc": "Starbucks FY2023 Form 10-K（背景用；三年 KPI 一律取自 S1（FY2026 10-K））",
+      "period": "FY2023",
+      "location": "Consolidated Statements of Earnings / Note 17 Segment Reporting",
+      "link": ""
+    },
+    {
+      "id": "S5",
+      "doc": "Starbucks FY2022 Form 10-K（背景用；三年 KPI 一律取自 S1（FY2026 10-K））",
+      "period": "FY2022",
+      "location": "Segment Reporting Note, Net Revenues & Operating Income",
+      "link": ""
+    },
+    {
+      "id": "S6",
+      "doc": "Spot Check Audit Record B",
+      "period": "2026-11-23",
+      "location": "check_table_B_spotcheck.csv & spot_check_B.md (Consolidated Audit)",
+      "link": ""
+    },
+    {
+      "id": "S7",
+      "doc": "Starbucks FY2026 earnings release（8-K Ex. 99.1）",
+      "period": "2026-10-29",
+      "location": "FY2026 results; revenue types, segment and North America data",
+      "link": "https://www.sec.gov/Archives/edgar/data/829224/000082922426000154/sbux-09272026xearningsrele.htm"
+    },
+    {
+      "id": "S8",
+      "doc": "Starbucks FY2025 earnings release（8-K Ex. 99.1）",
+      "period": "2025-10-29",
+      "location": "FY2025 results; FY2024 revenue data",
+      "link": "https://www.sec.gov/Archives/edgar/data/829224/000082922425000074/sbux-09282025xexhibit991.htm"
+    },
+    {
+      "id": "S9",
+      "doc": "Yahoo Finance／TIKR article: “Starbucks Is Up 16% Since September as Holiday Merch Becomes ‘a Cultural Phenomenon’”",
+      "period": "2026-11-20",
+      "location": "N1; use with market and period caveats",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/starbucks-16-since-september-holiday-101059114.html"
+    },
+    {
+      "id": "S10",
+      "doc": "Q4 FY2026 earnings call transcript",
+      "period": "Q4 FY2026",
+      "location": "BMC citations to call transcript; specific pages noted in BMC",
+      "link": ""
+    },
+    {
+      "id": "S11",
+      "doc": "Starbucks Form 8-K: Exit / restructuring costs（任務指定之 2026-09-22 關店相關 8-K）",
+      "period": "2026-09-22（news_input.json 記載申報日期 2026-09-24）",
+      "location": "Form 8-K, Items 2.05 and 7.01",
+      "link": "https://www.sec.gov/Archives/edgar/data/829224/000082922426000145/sbux-20260922.htm"
+    }
+  ]
+}

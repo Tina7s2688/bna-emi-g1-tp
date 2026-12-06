@@ -1,0 +1,88 @@
+{
+ "summary": "Starbucks North America faces significant economic sensitivity due to its reliance on discretionary consumer spending, which is vulnerable to macroeconomic volatility, inflation, and rising operational costs.",
+ "points": [
+  {
+   "text": "Starbucks' financial performance is highly sensitive to macroeconomic conditions because the company relies on discretionary consumer spending, which can be negatively impacted by inflation, interest rate changes, and economic downturns.",
+   "type": "fact",
+   "evidence": [
+    "E010"
+   ],
+   "quote": "As a retailer reliant on discretionary spending, our financial results are sensitive to macroeconomic conditions.",
+   "bmc_blocks": [
+    "revenue_streams"
+   ],
+   "pestel": "E",
+   "check": "pass",
+   "problems": []
+  },
+  {
+   "text": "The company faces ongoing pressure from rising costs, including real estate, logistics, and essential commodities like coffee, dairy, and cocoa, which can impact profitability if not offset by corresponding revenue growth.",
+   "type": "fact",
+   "evidence": [
+    "E002",
+    "E007",
+    "E010"
+   ],
+   "quote": "Reduced customer traffic or transaction value without corresponding cost reductions could pressure margins.",
+   "bmc_blocks": [
+    "cost_structure"
+   ],
+   "pestel": "E",
+   "check": "pass",
+   "problems": []
+  },
+  {
+   "text": "Starbucks actively manages market risks related to commodity prices, interest rates, and foreign currency exchange rates through a formal market price risk management policy that utilizes hedging instruments like swaps and forward contracts.",
+   "type": "fact",
+   "evidence": [
+    "E015",
+    "E016"
+   ],
+   "quote": "We manage our exposure to various risks within our consolidated financial statements according to a market price risk management policy.",
+   "bmc_blocks": [
+    "key_resources"
+   ],
+   "pestel": "E",
+   "check": "pass",
+   "problems": []
+  },
+  {
+   "text": "Economic uncertainty may lead to shifts in consumer behavior, such as reduced traffic or a transition to lower-priced products, which could have lasting effects on the company's sales and growth trajectory.",
+   "type": "fact",
+   "evidence": [
+    "E010"
+   ],
+   "quote": "If economic uncertainty persists, consumers may adopt lasting changes in spending habits, potentially affecting our sales, profitability, and growth plans.",
+   "bmc_blocks": [
+    "customer_segments"
+   ],
+   "pestel": "E",
+   "check": "pass",
+   "problems": []
+  }
+ ],
+ "not_enough_evidence": [
+  "Specific quantitative impact of recent inflation on North America same-store sales growth.",
+  "The exact percentage of revenue derived from discretionary versus non-discretionary customer visits."
+ ],
+ "section": "pestel_economic",
+ "owner": "B",
+ "title": "PESTEL — Economic",
+ "model": "gemini-3.1-flash-lite",
+ "playbook": "playbook-v1",
+ "status": "ai_draft",
+ "evidence_ids": [
+  "E002",
+  "E005",
+  "E006",
+  "E007",
+  "E008",
+  "E010",
+  "E013",
+  "E014",
+  "E015",
+  "E016",
+  "E017",
+  "E018"
+ ]
+}

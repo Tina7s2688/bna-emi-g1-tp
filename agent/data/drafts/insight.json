@@ -1,0 +1,80 @@
+{
+ "summary": "The 'Back to Starbucks' strategy has begun to yield positive comparable store sales growth in North America, though profitability remains below FY2024 levels due to ongoing labor investments.",
+ "points": [
+  {
+   "text": "North America comparable store sales grew 8.1% in Q3 FY2026, driven by a 4.5% increase in comparable transactions and a 3.5% increase in average ticket [E062].",
+   "type": "fact",
+   "evidence": [
+    "E062"
+   ],
+   "quote": "8.1% increase in comparable store sales",
+   "bmc_blocks": [
+    "value_propositions",
+    "customer_segments"
+   ],
+   "pestel": "S",
+   "check": "pass",
+   "problems": []
+  },
+  {
+   "text": "While North America operating margin expanded 50 basis points to 12.0% in FY2026, this recovery was partially offset by labor investments of approximately 180 basis points related to the 'Back to Starbucks' strategy [E091].",
+   "type": "fact",
+   "evidence": [
+    "E091"
+   ],
+   "quote": "labor investments largely in support of our “Back to Starbucks” strategy (approximately 180 basis points)",
+   "bmc_blocks": [
+    "cost_structure"
+   ],
+   "pestel": "E",
+   "check": "pass",
+   "problems": []
+  },
+  {
+   "text": "Labor investment and the recovery in transactions happened at the same time, but the evidence does not show that one caused the other; whether North America margin returns to the FY2024 level of 19.8% remains uncertain [E091, E098].",
+   "type": "inference",
+   "evidence": [
+    "E091",
+    "E098"
+   ],
+   "quote": "labor investments largely in support of “Back to Starbucks”",
+   "bmc_blocks": [
+    "cost_structure",
+    "revenue_streams"
+   ],
+   "pestel": "E",
+   "check": "pass",
+   "problems": []
+  }
+ ],
+ "not_enough_evidence": [
+  "The long-term sustainability of the 180 basis point labor investment is not yet clear, nor is the point at which sales leverage will fully offset these costs to return margins to pre-FY2025 levels (19.8% in FY2024).",
+  "The specific breakdown of how much of the labor investment is permanent versus temporary restructuring is not fully detailed in the evidence provided for FY2026 performance."
+ ],
+ "section": "insight",
+ "owner": "E",
+ "title": "Business insight",
+ "model": "gemini-3.1-flash-lite",
+ "playbook": "playbook-v1",
+ "status": "ai_draft",
+ "evidence_ids": [
+  "E062",
+  "E068",
+  "E070",
+  "E090",
+  "E091",
+  "E092",
+  "E093",
+  "E094",
+  "E095",
+  "E096",
+  "E097",
+  "E098",
+  "K01",
+  "K02",
+  "K03",
+  "K04",
+  "K05",
+  "K06"
+ ]
+}
