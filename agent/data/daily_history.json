@@ -6,5 +6,13 @@
   "summary_en": "Recent reports highlight Starbucks' ongoing financial struggles compared to peers and labor tensions, while the company continues to expand its physical footprint and product offerings globally.",
   "summary_zh": "近期報導凸顯星巴克相較於同業的財務困境與勞資緊張，同時該公司仍持續擴張全球實體據點與產品線。",
   "top": "earnings"
+ },
+ {
+  "date": "2026-12-06",
+  "n": 0,
+  "stance": "failed",
+  "summary_en": "News fetch failed today (GDELT rate limit); the previous brief is shown.",
+  "summary_zh": "今天抓取新聞失敗（GDELT 限流），網站顯示上一次的結果。",
+  "top": null
  }
 ]

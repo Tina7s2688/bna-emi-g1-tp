@@ -133,6 +133,17 @@ def check(ai: dict, n: int) -> tuple[dict, list[str]]:
     return ai, notes
 
 
+def record_failure(day: str) -> None:
+    """Keep an honest record: a failed day gets a grey box in the timeline (unless that day already succeeded)."""
+    hist_p = DATA / "daily_history.json"
+    hist = json.loads(hist_p.read_text(encoding="utf-8")) if hist_p.exists() else []
+    if any(h["date"] == day for h in hist):
+        return
+    hist.append({"date": day, "n": 0, "stance": "failed", "summary_en": "News fetch failed today (GDELT rate limit); the previous brief is shown.",
+                 "summary_zh": "今天抓取新聞失敗（GDELT 限流），網站顯示上一次的結果。", "top": None})
+    hist_p.write_text(json.dumps(hist[-30:], ensure_ascii=False, indent=1), encoding="utf-8")
+
+
 def main() -> int:
     if hasattr(sys.stdout, "reconfigure"):
         sys.stdout.reconfigure(encoding="utf-8")
@@ -145,6 +156,7 @@ def main() -> int:
         if prev:
             prev["stale"] = True
             (DATA / "daily_brief.json").write_text(json.dumps(prev, ensure_ascii=False, indent=1), encoding="utf-8")
+            record_failure(now.strftime("%Y-%m-%d"))
             print(f"{e}; kept the previous brief ({prev['run']}) and marked it stale")
             return 0
         print(f"{e}; no previous brief", file=sys.stderr)
