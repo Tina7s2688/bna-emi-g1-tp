@@ -1,7 +1,7 @@
 {
- "run": "2026-12-05 06:01 UTC",
- "date": "2026-12-05",
- "stale": true,
+ "run": "2026-12-07 05:41 UTC",
+ "date": "2026-12-07",
+ "stale": false,
  "headlines": [
   {
    "title": "Starbucks Stock Yields 2 . 3 %. Here How Much $10 , 000 Invested Pays in 2027 , Even Without Another Raise .",
@@ -36,40 +36,13 @@
    "tags": [
     "menu"
    ]
-  },
-  {
-   "title": "Coca - Cola vs . Starbucks : Two Iconic Brands , but One Generates Nearly 6 Times More Profit . Which Stock Wins in 2027 ?",
-   "url": "https://www.fool.com/coverage/better-buy/2026/11/29/coca-cola-vs-starbucks-two-iconic-brands-but-one-generates-nearly-6-times-more-profit-which-stock-wins-in-2027/",
-   "domain": "fool.com",
-   "date": "20261130",
-   "tags": [
-    "earnings"
-   ]
-  },
-  {
-   "title": "Starbucks ( SBUX ) Reported Earnings on Oct . 29 . Here What a $10 , 000 Investment Could Be Worth by the End of 2027 .",
-   "url": "https://www.fool.com/investing/2026/11/29/starbucks-sbux-reported-earnings-on-oct-29-heres-w/",
-   "domain": "fool.com",
-   "date": "20261129",
-   "tags": [
-    "earnings"
-   ]
-  },
-  {
-   "title": "Starbucks selling Japan stores : price , timeline and what comes next",
-   "url": "https://www.lehighvalleylive.com/business/2026/11/starbucks-may-be-walking-away-from-japan-and-it-could-be-worth-billions.html",
-   "domain": "lehighvalleylive.com",
-   "date": "20261129",
-   "tags": [
-    "intl"
-   ]
   }
  ],
  "tags": [
   {
    "tag": "earnings",
-   "count": 3,
-   "share": 0.429,
+   "count": 1,
+   "share": 0.25,
    "base": 0.06,
    "bmc": [
     "revenue_streams"
@@ -90,7 +63,7 @@
   {
    "tag": "labor",
    "count": 1,
-   "share": 0.143,
+   "share": 0.25,
    "base": 0.249,
    "bmc": [
     "key_resources",
@@ -101,7 +74,7 @@
   {
    "tag": "menu",
    "count": 1,
-   "share": 0.143,
+   "share": 0.25,
    "base": 0.288,
    "bmc": [
     "value_propositions"
@@ -121,8 +94,8 @@
   },
   {
    "tag": "intl",
-   "count": 1,
-   "share": 0.143,
+   "count": 0,
+   "share": 0.0,
    "base": 0.059,
    "bmc": [
     "key_partners"
@@ -141,44 +114,31 @@
   }
  ],
  "ai": {
-  "stance": "mixed",
-  "summary_en": "Recent reports highlight Starbucks' ongoing financial struggles compared to peers and labor tensions, while the company continues to expand its physical footprint and product offerings globally.",
-  "summary_zh": "近期報導凸顯星巴克相較於同業的財務困境與勞資緊張，同時該公司仍持續擴張全球實體據點與產品線。",
+  "stance": "unrelated",
+  "summary_en": "The provided headlines focus on dividend yields, labor union activities, local signage permits, and seasonal product launches in the UK. None of these reports address North American comparable sales growth or operating margins, making them irrelevant to the stated conclusion.",
+  "summary_zh": "提供的標題集中於股息殖利率、工會活動、當地招牌許可及英國季節性產品發布。這些報導均未提及北美同店銷售成長或營業利潤率，因此與既定結論無關。",
   "points": [
    {
-    "en": "Starbucks faces significant profitability challenges compared to other iconic brands like Coca-Cola.",
-    "zh": "相較於可口可樂等標誌性品牌，星巴克面臨顯著的獲利挑戰。",
+    "en": "Headlines regarding dividend yields and local operational updates do not provide financial data on North American profitability.",
+    "zh": "關於股息殖利率與當地營運更新的標題，並未提供北美獲利能力的財務數據。",
     "headlines": [
-     5
+     1,
+     3
     ],
     "bmc": [
-     "cost_structure",
      "revenue_streams"
     ]
    },
    {
-    "en": "Labor relations remain strained as Starbucks Workers United continues to challenge company operations.",
-    "zh": "隨著星巴克工會持續挑戰公司營運，勞資關係依然緊張。",
+    "en": "Labor union activities and new product launches in the UK are unrelated to the specific North American margin performance metrics.",
+    "zh": "工會活動與英國新產品發布與北美具體的利潤率績效指標無關。",
     "headlines": [
-     2
+     2,
+     4
     ],
     "bmc": [
      "key_activities",
-     "key_resources"
-    ]
-   },
-   {
-    "en": "The company continues to pursue growth through new store signage, product launches, and strategic asset divestitures in Japan.",
-    "zh": "公司持續透過新招牌、產品發布及日本資產處分等策略追求成長。",
-    "headlines": [
-     3,
-     4,
-     7
-    ],
-    "bmc": [
-     "channels",
-     "value_propositions",
-     "key_resources"
+     "customer_segments"
     ]
    }
   ]
