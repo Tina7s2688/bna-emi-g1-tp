@@ -220,7 +220,7 @@ def main() -> int:
 
     w("## 11. Method, agent and versions 方法與版本\n")
     w("- Pipeline: collect (SEC EDGAR, GDELT) → evidence store (E###) → AI draft (Gemini, playbook `agent/ANALYSIS_PLAYBOOK.md`) → code checks (IDs, links, numbers) → team review (handoff files) → publish.")
-    w("- Daily brief: GitHub Actions at 08:00 Taiwan time (`agent/daily_update.py`); live button on the site uses keyword rules only.")
+    w("- Daily brief: GitHub Actions every morning (07:17 Taiwan time, backup 13:17; `agent/daily_update.py`), North American sources only; live button on the site uses keyword rules only.")
     w("- Team: " + "; ".join(f"{t['role']} {t['nick']} ({t['dept']}): {t['work']['en'] if isinstance(t['work'], dict) else t['work']}" for t in sec["team"]))
     w("\n| Version | Date | Change |\n|---|---|---|")
     w("| v0.x | W10–W12 | Playbook and section prompts; PESTEL, BMC, KPI drafts (Gemini) |")

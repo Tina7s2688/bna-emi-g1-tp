@@ -1,6 +1,6 @@
 # KB.md — G1 Daily Grind · Starbucks North America
 
-> Knowledge base for BNA-EMI 1151 Group 1 (TP-BI, W14). Version v1.0, generated 2026-12-05 06:51 UTC by `agent/build_kb.py` from checked files only.
+> Knowledge base for BNA-EMI 1151 Group 1 (TP-BI, W14). Version v1.0, generated 2026-12-08 02:49 UTC by `agent/build_kb.py` from checked files only.
 > 本檔為 AI 專案（Gemini / Claude / ChatGPT）的知識庫輸入，也是影片腳本與網頁的共同依據。
 
 ## 0. How an AI must use this file 使用規則
@@ -27,7 +27,7 @@
 |---|---|---|---|---|
 | AQ1 | How do outside forces (economic, social, technological) change what North American customers need?<br>外部環境（經濟、社會、科技）如何改變北美顧客的需求？ | Customers are more selective and care about speed and the store experience; Starbucks answered with more labor and its app, and traffic is recovering. [E062]<br>消費者更挑剔、更重視速度與門市體驗；星巴克以增加人力和 App 回應，來客開始回升。 | **+4.5%** (NA transactions (Q3 FY2026)) | #pestel |
 | AQ2 | Which BMC blocks hold the North America model up, and which side does the plan focus on?<br>北美商業模式靠哪幾格撐住？改革焦點在哪一側？ | Both sides: the right side brings back the third place and service, the left side closes stores and restructures; the biggest cost block is running the stores. <br>兩側都有：右側找回第三空間與服務，左側關店重組、提高效率；成本最大的一格是門市營運。 | **51.5%** (Store operating costs / NA revenue (FY2026)) | #bmc |
-| AQ3 | What do five years of revenue, gross margin and operating-expense ratio say about how Starbucks makes money?<br>近 5 年營收、毛利率與營業費用率透露什麼獲利邏輯？ | Revenue grew 17.6% in five years and gross margin held near 68%, but the operating-expense ratio rose from 53.1% to 58.8%: profit fell because of store and labor costs, not product costs. <br>營收 5 年成長 17.6%，毛利率穩定在約 68%，但營業費用率從 53.1% 升到 58.8%：獲利下滑來自門市與人力費用，不是產品成本。 | **16.3% → 9.7%** (Company operating margin (FY2023 → FY2026)) | #bi |
+| AQ3 | What do five years of revenue, gross margin and operating-expense ratio say about how Starbucks makes money?<br>近 5 年營收、毛利率與營業費用率透露什麼獲利邏輯？ | Revenue grew 5.4% from FY2023 to FY2026 (17.6% over five years from FY2022) and gross margin held near 68%, but the operating-expense ratio rose from 53.1% to 58.8%: profit fell because of store and labor costs, not product costs. <br>營收 FY2023→FY2026 成長 5.4%（FY2022 起 5 年為 17.6%），毛利率穩定在約 68%，但營業費用率從 53.1% 升到 58.8%：獲利下滑來自門市與人力費用，不是產品成本。 | **16.3% → 9.7%** (Company operating margin (FY2023 → FY2026)) | #bi |
 | AQ4 | Where do two years of news attention and company filings point?<br>兩年新聞熱度和公司公告，指向星巴克往哪裡走？ | Leadership changed first, then stores closed and restructured; falling attention means the plan is now routine execution, while workers and unions remain a steady pressure. <br>先換高層、再關店重組；熱度下降代表改革進入日常執行，員工與工會仍是持續的壓力。 | **People first → then stores** (Order of SEC 8-K filings) | #trends |
 
 ## 3. Target audience & persona 目標客群
@@ -380,7 +380,7 @@ Takeaways (from the site, checked by A):
 - Products & menu is consistently the largest headline topic (Value Propositions).
 - Limits: news volume is media attention, not performance; topic tags are keyword rules.
 
-Latest daily brief (2026-12-05 06:01 UTC, AI-generated, not reviewed by a person): stance **mixed** — Recent reports highlight Starbucks' ongoing financial struggles compared to peers and labor tensions, while the company continues to expand its physical footprint and product offerings globally.
+Latest daily brief (2026-12-07 05:41 UTC, AI-generated, not reviewed by a person): stance **unrelated** — The provided headlines focus on dividend yields, labor union activities, local signage permits, and seasonal product launches in the UK. None of these reports address North American comparable sales growth or operating margins, making them irrelevant to the stated conclusion.
 
 ## 10. Evidence index 證據清單
 
@@ -440,7 +440,7 @@ Latest daily brief (2026-12-05 06:01 UTC, AI-generated, not reviewed by a person
 ## 11. Method, agent and versions 方法與版本
 
 - Pipeline: collect (SEC EDGAR, GDELT) → evidence store (E###) → AI draft (Gemini, playbook `agent/ANALYSIS_PLAYBOOK.md`) → code checks (IDs, links, numbers) → team review (handoff files) → publish.
-- Daily brief: GitHub Actions at 08:00 Taiwan time (`agent/daily_update.py`); live button on the site uses keyword rules only.
+- Daily brief: GitHub Actions every morning (07:17 Taiwan time, backup 13:17; `agent/daily_update.py`), North American sources only; live button on the site uses keyword rules only.
 - Team: A Tina (IB3): Agent, integration, website, deployment; B Devina (IBS3): KPI dashboard, PESTEL Economic; C KuanYu (IPCM4): Value chain & competition, PESTEL Political & Legal; D Ann (IPCM3): Target audience & persona, BMC, PESTEL Social; E Tony (IPCM2): Business insight, PESTEL Tech & Environmental, site testing
 
 | Version | Date | Change |

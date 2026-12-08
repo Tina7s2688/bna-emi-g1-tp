@@ -6,3 +6,4 @@ agent/data/raw/
 agent/data/news_text/
 _private_billing_evidence/
 N1.txt
+agent/deploy/

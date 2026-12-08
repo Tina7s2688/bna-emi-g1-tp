@@ -1,11 +1,14 @@
 # Daily brief for the G1 Daily Grind site.
-# Runs every day at 08:00 Taiwan time (00:00 UTC), or by hand: Actions tab -> "Daily brief" -> Run workflow.
+# Runs every morning: main run 07:17 Taiwan time (23:17 UTC) and a backup at 13:17 Taiwan (05:17 UTC).
+# Off the top of the hour because GitHub delays busy times (PRD §6). The backup skips itself if the
+# morning run already succeeded. Or run by hand: Actions tab -> "Daily brief" -> Run workflow.
 # The Gemini key comes from the repo secret GEMINI_API_KEY (Settings -> Secrets and variables -> Actions).
 # It is never printed or written to a file. Without the secret the brief is rule-based only.
 name: Daily brief
 on:
   schedule:
-    - cron: "0 0 * * *"
+    - cron: "17 23 * * *"
+    - cron: "17 5 * * *"
   workflow_dispatch:
 permissions:
   contents: write

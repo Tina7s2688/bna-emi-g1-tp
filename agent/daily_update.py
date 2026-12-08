@@ -16,13 +16,14 @@ from __future__ import annotations
 
 import json
 import os
+import re
 import sys
 import time
 import urllib.error
 import urllib.parse
 import urllib.request
 from collections import Counter
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 
 from fetch_sec import AGENT_DIR, load_dotenv
 from news_trends import API, TAGS, UA, tag_title
@@ -60,6 +61,24 @@ SYSTEM = ("You are a careful business analyst. Use ONLY the numbered headlines g
           "headline numbers. Write zh in Traditional Chinese (Taiwan). Keep summary under 60 English words.")
 
 
+NA_COUNTRIES = {"United States", "Canada"}  # keep North American sources only (GDELT "sourcecountry")
+
+
+def clean_title(t: str) -> str:
+    """GDELT spaces out punctuation ("Coca - Cola", "2 . 3 %"); put it back."""
+    t = re.sub(r"\s+([.,%!?;:')])", r"\1", t)
+    t = re.sub(r"(\d)\.\s+(\d)", r"\1.\2", t)
+    t = re.sub(r"(\d), (\d{3})\b", r"\1,\2", t)
+    t = re.sub(r"(\w) - (\w)", r"\1-\2", t)
+    t = re.sub(r"([($])\s+", r"\1", t)
+    return re.sub(r"\s{2,}", " ", t).strip()
+
+
+def tw_day(now: datetime) -> str:
+    """The day as seen in Taiwan (UTC+8): the morning run at 23:17 UTC belongs to the next Taiwan day."""
+    return (now + timedelta(hours=8)).strftime("%Y-%m-%d")
+
+
 def fetch() -> list[dict]:
     q = {"query": "starbucks sourcelang:english", "mode": "artlist", "maxrecords": "150",
          "timespan": "7d", "sort": "datedesc", "format": "json"}
@@ -71,9 +90,11 @@ def fetch() -> list[dict]:
                 body = r.read().decode("utf-8", "replace")
             if body.lstrip().startswith("{"):
                 arts = json.loads(body).get("articles", [])
+                if any(a.get("sourcecountry") for a in arts):  # field present: drop non-North-American sources
+                    arts = [a for a in arts if a.get("sourcecountry") in NA_COUNTRIES]
                 seen, out = set(), []
                 for a in arts:
-                    t = a.get("title", "").strip()
+                    t = clean_title(a.get("title", ""))
                     if not t or t.lower() in seen or "starbucks" not in t.lower():  # headline must be about Starbucks
                         continue
                     seen.add(t.lower())
@@ -149,6 +170,12 @@ def main() -> int:
         sys.stdout.reconfigure(encoding="utf-8")
     load_dotenv()
     now = datetime.now(timezone.utc)
+    day = tw_day(now)
+    hist_p = DATA / "daily_history.json"
+    done = json.loads(hist_p.read_text(encoding="utf-8")) if hist_p.exists() else []
+    if any(h["date"] == day and h.get("stance") != "failed" for h in done) and not os.environ.get("FORCE_BRIEF"):
+        print(f"Brief for {day} already done; backup run skipped (set FORCE_BRIEF=1 to redo)")
+        return 0
     prev = json.loads((DATA / "daily_brief.json").read_text(encoding="utf-8")) if (DATA / "daily_brief.json").exists() else None
     try:
         heads = fetch()
@@ -156,7 +183,7 @@ def main() -> int:
         if prev:
             prev["stale"] = True
             (DATA / "daily_brief.json").write_text(json.dumps(prev, ensure_ascii=False, indent=1), encoding="utf-8")
-            record_failure(now.strftime("%Y-%m-%d"))
+            record_failure(day)
             print(f"{e}; kept the previous brief ({prev['run']}) and marked it stale")
             return 0
         print(f"{e}; no previous brief", file=sys.stderr)
@@ -167,7 +194,7 @@ def main() -> int:
     counts = Counter(t for h in heads for t in h["tags"])
     tags = [{"tag": k, "count": counts[k], "share": round(counts[k] / n, 3), "base": base[k],
              "bmc": TAG_MAP[k][0], "pestel": TAG_MAP[k][1]} for k in TAGS]
-    brief = {"run": now.strftime("%Y-%m-%d %H:%M UTC"), "date": now.strftime("%Y-%m-%d"), "stale": False,
+    brief = {"run": now.strftime("%Y-%m-%d %H:%M UTC"), "date": day, "stale": False,
              "headlines": heads, "tags": tags, "ai": None, "check": [], "model": None}
     key = os.environ.get("GEMINI_API_KEY", "").strip()
     if key and heads:
