@@ -1,5 +1,5 @@
 {
-  "_note": "D 的北美自營門市 BMC（來自 W12_TEST/BMC.md，2026-11-24，九格完整）。A 已對照 FY2026 10-K 與財報新聞稿；財報電話會議逐字稿的句子 A 無法取得原文核對，網頁上標明。員工數改為 FY2026。D's 9-block BMC. A checked statements against the FY2026 10-K and releases; earnings-call statements could not be checked by A and are marked. Employee count corrected to FY2026.",
+  "_note": "D 的北美自營門市 BMC（來自 W12_TEST/BMC.md，2026-11-24，九格完整）。A 已對照 FY2026 10-K 與財報新聞稿；財報說明會逐字稿的句子 A 無法取得原文核對，網頁上標明。員工數改為 FY2026。D's 9-block BMC. A checked statements against the FY2026 10-K and releases; earnings-call statements could not be checked by A and are marked. Employee count corrected to FY2026.",
   "owner": "D",
   "checked_by": "A",
   "status": "final",
@@ -30,28 +30,28 @@
       "source": "[S_] FY2025 10-K, Item 1, pp.5, 8, 11; [S_] FY2026 earnings release, store data table; [S_] Q4 FY2026 earnings call, p.4"
     },
     "value_propositions": {
-      "zh": "公司自述，「星巴克體驗」建立在 Green Apron 服務模式、便利性、順暢的數位體驗，以及反映社區特色的溫暖歡迎門市上。執行長在電話會議中把品牌承諾描述為出色的咖啡、人與人的連結，以及在真正的第三空間裡的顧客體驗。",
+      "zh": "公司自述，「星巴克體驗」建立在 Green Apron 服務模式、便利性、順暢的數位體驗，以及反映社區特色的溫暖歡迎門市上。執行長在財報說明會中把品牌承諾描述為出色的咖啡、人與人的連結，以及在真正的第三空間裡的顧客體驗。",
       "en": "By the company's own description, the Starbucks Experience is built on the Green Apron Service Model, convenience, a seamless digital experience, and warm, welcoming stores that reflect their communities. On the call, the CEO described the brand promise as exceptional coffee, human connection, and a great customer experience in a true third place.",
       "label": "source_fact",
       "label_note": "來源事實 Source fact（公司自述 company's own description）",
       "source": "[S_] FY2025 10-K, Item 1, p.7; [S_] Q4 FY2026 earnings call, p.4"
     },
     "customer_relationships": {
-      "zh": "在美國與加拿大，註冊 Starbucks Card 的顧客會自動加入 Starbucks Rewards 並累積星星。電話會議說，新的 Green、Gold、Reserve 等級讓會員因光顧頻率提高而升級，90 天內活躍會員創紀錄達 3,600 萬（原文未標明地區）。",
+      "zh": "在美國與加拿大，註冊 Starbucks Card 的顧客會自動加入 Starbucks Rewards 並累積星星。財報說明會說，新的 Green、Gold、Reserve 等級讓會員因光顧頻率提高而升級，90 天內活躍會員創紀錄達 3,600 萬（原文未標明地區）。",
       "en": "In the U.S. and Canada, customers who register a Starbucks Card are automatically enrolled in Starbucks Rewards and earn Stars. On the call, the company said the new Green, Gold, and Reserve tiers see members moving up as their visit frequency rises, and that 90-day active members reached a record 36 million (region not stated).",
       "label": "source_fact",
       "label_note": "來源事實 Source fact",
       "source": "[S_] FY2025 10-K, Item 1, p.8; [S_] Q4 FY2026 earnings call, pp.4, 18"
     },
     "channels": {
-      "zh": "顧客在自營門市購買，部分門市也可透過 Starbucks App 的 Mobile Order and Pay 預先點餐。電話會議說約一半的顧客使用得來速（原文未標明地區）；美國外送營收五年內成長超過三倍，並預計從第二季起把外送整合進 Starbucks App。",
+      "zh": "顧客在自營門市購買，部分門市也可透過 Starbucks App 的 Mobile Order and Pay 預先點餐。財報說明會說約一半的顧客使用得來速（原文未標明地區）；美國外送營收五年內成長超過三倍，並預計從第二季起把外送整合進 Starbucks App。",
       "en": "Customers buy in company-operated stores, and at certain locations can order ahead through Mobile Order and Pay in the Starbucks app. On the call, the company said roughly half of its customers use the drive-thru (region not stated), that U.S. delivery revenue more than tripled over five years, and that delivery will be integrated into the app starting in Q2.",
       "label": "source_fact",
       "label_note": "來源事實 Source fact",
       "source": "[S_] FY2025 10-K, Item 1, p.8; [S_] Q4 FY2026 earnings call, pp.6–7"
     },
     "customer_segments": {
-      "zh": "10-K 沒有明確定義顧客區隔。電話會議說，第四季銷售成長橫跨不同收入族群、世代與時段，Rewards 會員是交易與銷售成長的主力，FY2027 的行銷要吸引新顧客與久未光顧的顧客。",
+      "zh": "10-K 沒有明確定義顧客區隔。財報說明會說，第四季銷售成長橫跨不同收入族群、世代與時段，Rewards 會員是交易與銷售成長的主力，FY2027 的行銷要吸引新顧客與久未光顧的顧客。",
       "en": "The 10-K does not clearly define customer segments. On the call, the company said Q4 sales growth was broad-based across income levels, generations, and day parts, that Rewards members led transaction and sales growth, and that FY2027 marketing aims to bring in new and lapsed customers.",
       "label": "source_fact",
       "label_note": "來源事實 Source fact（僅描述成長涵蓋範圍，不是正式的顧客分群 describes the breadth of growth, not a formal segmentation）",
@@ -129,7 +129,7 @@
   },
   "pending": {},
   "call_note": {
-    "zh": "標示「earnings call」的句子取自 Q4 FY2026 財報電話會議逐字稿，由 D 摘錄；A 尚未取得原文核對。電話會議數字多為非 GAAP，利潤率與營收一律採用新聞稿與 10-K。",
+    "zh": "標示「earnings call」的句子取自 Q4 FY2026 財報說明會逐字稿，由 D 摘錄；A 尚未取得原文核對。電話會議數字多為非 GAAP，利潤率與營收一律採用新聞稿與 10-K。",
     "en": "Statements citing the 'earnings call' come from the Q4 FY2026 call transcript, excerpted by D; A has not checked the transcript. Call figures are mostly non-GAAP, so margins and revenue use the releases and the 10-K."
   },
   "keys": {

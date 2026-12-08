@@ -119,7 +119,8 @@ def gemini(key: str, heads: list[dict]) -> dict:
     lines = "\n".join(f"[{i+1}] {h['date']} {h['domain']}: {h['title']}" for i, h in enumerate(heads))
     prompt = (f"Our conclusion: {CONCLUSION}\n\nHeadlines from the last 7 days:\n{lines}\n\n"
               "Say whether these headlines support, challenge, or are unrelated to our conclusion, "
-              "in a short summary and up to 3 points. Link each point to Business Model Canvas blocks.")
+              "in a short summary and up to 3 points. Link each point to Business Model Canvas blocks. "
+              "Be brief: one sentence per point. If the headlines are unrelated, write a one-sentence summary and at most 1 point.")
     url = f"https://generativelanguage.googleapis.com/v1beta/models/{MODEL}:generateContent"
     body = {"systemInstruction": {"parts": [{"text": SYSTEM}]},
             "contents": [{"role": "user", "parts": [{"text": prompt}]}],
