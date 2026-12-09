@@ -1,6 +1,6 @@
 {
- "run": "2026-12-09 01:56 UTC",
- "date": "2026-12-09",
+ "run": "2026-12-09 18:57 UTC",
+ "date": "2026-12-10",
  "stale": false,
  "headlines": [
   {
@@ -99,18 +99,18 @@
  ],
  "ai": {
   "stance": "unrelated",
-  "summary_en": "The provided headlines discuss dividend yields and labor union activities, which do not address the specific financial performance or operational margin trends mentioned in the conclusion.",
-  "summary_zh": "所提供的標題討論了股息殖利率與工會活動，並未提及結論中所述的財務績效或營運利潤率趨勢。",
+  "summary_en": "The provided headlines discuss dividend yields and labor union activities, which do not address the specific financial performance metrics or the 'Back to Starbucks' strategy outcomes mentioned in the conclusion.",
+  "summary_zh": "所提供的標題討論股息殖利率與工會活動，與結論中提到的財務績效指標或「重返星巴克」策略成果無關。",
   "points": [
    {
-    "en": "Headlines regarding stock dividends and labor relations do not provide data on North American sales growth or operating margins.",
-    "zh": "關於股票股利與勞資關係的標題，並未提供北美銷售成長或營運利潤率的相關數據。",
+    "en": "Labor union activities and dividend policies are distinct from the operational margin and comparable sales metrics analyzed in the conclusion.",
+    "zh": "工會活動與股利政策與結論中分析的營運利潤率及同店銷售額指標無關。",
     "headlines": [
      1,
      2
     ],
     "bmc": [
-     "key_resources"
+     "key_activities"
     ]
    }
   ]

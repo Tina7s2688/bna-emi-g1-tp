@@ -30,5 +30,13 @@
   "summary_en": "The provided headlines discuss dividend yields and labor union activities, which do not address the specific financial performance or operational margin trends mentioned in the conclusion.",
   "summary_zh": "所提供的標題討論了股息殖利率與工會活動，並未提及結論中所述的財務績效或營運利潤率趨勢。",
   "top": "earnings"
+ },
+ {
+  "date": "2026-12-10",
+  "n": 2,
+  "stance": "unrelated",
+  "summary_en": "The provided headlines discuss dividend yields and labor union activities, which do not address the specific financial performance metrics or the 'Back to Starbucks' strategy outcomes mentioned in the conclusion.",
+  "summary_zh": "所提供的標題討論股息殖利率與工會活動，與結論中提到的財務績效指標或「重返星巴克」策略成果無關。",
+  "top": "earnings"
  }
 ]
