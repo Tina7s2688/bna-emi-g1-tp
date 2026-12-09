@@ -25,10 +25,10 @@
  },
  {
   "date": "2026-12-09",
-  "n": 0,
-  "stance": "failed",
-  "summary_en": "News fetch failed today (GDELT rate limit); the previous brief is shown.",
-  "summary_zh": "今天抓取新聞失敗（GDELT 限流），網站顯示上一次的結果。",
-  "top": null
+  "n": 2,
+  "stance": "unrelated",
+  "summary_en": "The provided headlines discuss dividend yields and labor union activities, which do not address the specific financial performance or operational margin trends mentioned in the conclusion.",
+  "summary_zh": "所提供的標題討論了股息殖利率與工會活動，並未提及結論中所述的財務績效或營運利潤率趨勢。",
+  "top": "earnings"
  }
 ]
