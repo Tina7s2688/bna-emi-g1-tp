@@ -116,7 +116,7 @@
  "insight": {
   "summary": {"zh": "Back to Starbucks 期間，北美來客與同店銷售回升，但利益率（12.0%）仍遠低於 FY2024（19.8%）；公司正以短期利益率換取服務。", "en": "Under Back to Starbucks, North America traffic and comp sales recovered, but margin (12.0%) is still far below FY2024 (19.8%); the company is trading short-term margin for service."},
   "points": [
-   {"t": "fact", "ev": ["E062"], "bmc": ["value_propositions", "customer_segments"], "en": "North America comparable store sales grew 8.1% in Q3 FY2026 (transactions +4.5%, ticket +3.5%).", "zh": "FY2026 第三季北美同店銷售成長 8.1%（來客 +4.5%、客單價 +3.5%）。"},
+   {"t": "fact", "ev": ["E091"], "bmc": ["value_propositions", "customer_segments"], "en": "North America comparable store sales grew 6.6% in FY2026 (transactions +3.6%, ticket +3.0%), after a 2% decline in FY2025.", "zh": "FY2026 全年北美同店銷售成長 6.6%（來客 +3.6%、客單價 +3.0%），FY2025 為衰退 2%。"},
    {"t": "fact", "ev": ["E091"], "bmc": ["cost_structure"], "en": "FY2026 North America operating margin rose 50 bps to 12.0%: sales leverage (~290 bps) partly offset by Back to Starbucks labor investment (~180 bps).", "zh": "FY2026 北美營業利益率上升 50 個基點至 12.0%：營收槓桿（約 290 bps）被 Back to Starbucks 的人力投資（約 180 bps）部分抵銷。"},
    {"t": "inference", "ev": ["E091", "E098"], "bmc": ["cost_structure", "revenue_streams"], "en": "Labor investment and the transaction recovery happened at the same time, but the evidence does not show one caused the other; a return to 19.8% margin is uncertain.", "zh": "人力投資與來客回升同時發生，但證據無法證明因果；能否回到 19.8% 的利益率仍不確定。"}
   ],

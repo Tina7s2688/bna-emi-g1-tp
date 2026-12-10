@@ -9,11 +9,23 @@
   },
   "blocks": {
     "key_partners": {
-      "zh": "北美自營門市依賴咖啡生產者、貿易商與出口商供應生豆，並向乳製品與植物奶、食品、紙杯與餐具等供應商採購；公司另設有 10 個農民支援中心（全球）。",
-      "en": "North America company-operated stores rely on coffee producers, trading companies and exporters for green coffee, and on suppliers of dairy and plant-based milk, food, and paper and plastic products; the company also runs ten farmer support centers (global).",
+      "zh": "北美自營門市依賴咖啡生產者、貿易商與出口商供應生豆，並向乳製品與植物奶、食品、紙杯與餐具等供應商採購（年報未公開個別供應商名稱）。咖啡採購依 C.A.F.E. Practices 道德採購標準；公司在全球設有 10 個農民支援中心，農學專家免費協助農民，不論對方是否賣豆給星巴克；另有自己的研究農場 Hacienda Alsacia（哥斯大黎加）。",
+      "en": "North America company-operated stores rely on coffee producers, trading companies and exporters for green coffee, and on suppliers of dairy and plant-based milk, food, and paper and plastic products (the annual report does not name individual suppliers). Coffee is sourced under the C.A.F.E. Practices ethical sourcing standard; the company runs 10 Farmer Support Centers worldwide, where agronomists help farmers at no cost whether or not they sell to Starbucks, plus its own research farm, Hacienda Alsacia in Costa Rica.",
       "label": "source_fact",
       "label_note": "來源事實 Source fact",
-      "source": "[S_] FY2025 10-K, Item 1, Product Supply, pp.9–10"
+      "source": "[S_] FY2025 10-K, Item 1, Product Supply, pp.9–10; Starbucks Stories 2025 (Farmer Support Centers, Hacienda Alsacia); Starbucks press 2025-04-24 (C.A.F.E. Practices)",
+      "src": [
+        {
+          "url": "https://about.starbucks.com/stories/2025/keeping-your-cup-full-how-starbucks-is-working-to-save-the-future-of-coffee/",
+          "zh": "星巴克官網 2025：農民支援中心",
+          "en": "Starbucks 2025: Farmer Support Centers"
+        },
+        {
+          "url": "https://about.starbucks.com/press/2025/reaffirming-starbucks-dedication-to-ethically-sourced-coffee/",
+          "zh": "星巴克官網 2025：C.A.F.E. Practices",
+          "en": "Starbucks 2025: C.A.F.E. Practices"
+        }
+      ]
     },
     "key_activities": {
       "zh": "公司自行控管咖啡的採購、烘焙與配送，並透過自營門市銷售咖啡、茶、飲品與餐點。Back to Starbucks 的做法包括 Green Apron 服務、改良 Smart Queue 排隊系統、完成超過 1,700 家北美門市改造（恢復舒適座位與「第三空間」），以及關閉未達標準的北美門市。",
@@ -137,7 +149,7 @@
     "_note": "每格一句重點，由 A 從 D 的內容整理，待 D 確認。One-line key point per block, condensed by A from D's text; pending D's confirmation.",
     "key_partners": {
       "zh": "咖啡生豆、乳品、食品與包材供應商",
-      "en": "Suppliers of green coffee, dairy, food and packaging"
+      "en": "Green coffee, dairy, food and packaging suppliers"
     },
     "key_activities": {
       "zh": "自行採購烘焙配送；改革：服務模式、門市改造、關店",

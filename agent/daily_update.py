@@ -31,9 +31,10 @@ from news_trends import API, TAGS, UA, tag_title
 DATA = AGENT_DIR / "data"
 MODEL = os.environ.get("GEMINI_MODEL", "gemini-3.1-flash-lite")
 CONCLUSION = ("Two years into Back to Starbucks, customers are coming back in North America "
-              "(Q3 FY2026 comparable sales +8.1%), but profit is not yet back "
+              "(FY2026 comparable sales +6.6%, transactions +3.6%), but profit is not yet back "
               "(FY2026 North America operating margin 12.0% vs 19.8% in FY2024).")
 # tag -> BMC blocks and PESTEL factor (same mapping is used in the browser)
+INVEST_RX = re.compile(r"\b(stock|stocks|shares|dividend|yield|yields|invest(ed|ing|or|ors)?|price target|buy rating|sell rating|portfolio)\b", re.I)
 TAG_MAP = {
     "earnings": (["revenue_streams"], "E"),
     "closures": (["cost_structure", "key_resources"], "E"),
@@ -189,7 +190,8 @@ def main() -> int:
             return 0
         print(f"{e}; no previous brief", file=sys.stderr)
         return 1
-    heads = heads[:30]
+    # Playbook rule 6: skip stock-price / investing articles (not about running the NA business)
+    heads = [h for h in heads if not INVEST_RX.search(h["title"])][:30]
     base = baseline()
     n = len(heads) or 1
     counts = Counter(t for h in heads for t in h["tags"])
