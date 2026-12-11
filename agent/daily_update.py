@@ -217,7 +217,7 @@ def main() -> int:
     day = tw_day(now)
     hist_p = DATA / "daily_history.json"
     done = json.loads(hist_p.read_text(encoding="utf-8")) if hist_p.exists() else []
-    if any(h["date"] == day and h.get("stance") != "failed" for h in done) and not os.environ.get("FORCE_BRIEF"):
+    if any(h["date"] == day and h.get("stance") != "failed" and h.get("n", 1) > 0 for h in done) and not os.environ.get("FORCE_BRIEF"):
         print(f"Brief for {day} already done; backup run skipped (set FORCE_BRIEF=1 to redo)")
         return 0
     prev = json.loads((DATA / "daily_brief.json").read_text(encoding="utf-8")) if (DATA / "daily_brief.json").exists() else None
