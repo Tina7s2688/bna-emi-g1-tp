@@ -42,9 +42,9 @@
  {
   "date": "2026-12-11",
   "n": 0,
-  "stance": "failed",
-  "summary_en": "News fetch failed today (GDELT rate limit); the previous brief is shown.",
-  "summary_zh": "今天抓取新聞失敗（GDELT 限流），網站顯示上一次的結果。",
+  "stance": null,
+  "summary_en": null,
+  "summary_zh": null,
   "top": null
  }
 ]
