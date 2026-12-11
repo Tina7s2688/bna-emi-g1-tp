@@ -133,9 +133,10 @@ def fetch_gnews() -> list[dict]:
         src = it.find("source")
         pub = (src.text or "").strip() if src is not None else ""
         site = urllib.parse.urlparse(src.get("url", "") if src is not None else "").netloc.removeprefix("www.")
-        t = clean_title(it.findtext("title", ""))
+        t = it.findtext("title", "")
         if pub and t.endswith(" - " + pub):
-            t = t[: -len(pub) - 3].strip()
+            t = t[: -len(pub) - 3]
+        t = clean_title(t)
         if not t or t.lower() in seen or "starbucks" not in t.lower():
             continue
         seen.add(t.lower())
