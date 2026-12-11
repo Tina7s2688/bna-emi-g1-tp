@@ -104,7 +104,10 @@ def fetch() -> list[dict]:
                     seen.add(t.lower())
                     out.append({"title": t, "url": a.get("url", ""), "domain": a.get("domain", ""),
                                 "date": a.get("seendate", "")[:8], "tags": tag_title(t)})
-                return out
+                if out:
+                    return out
+                print("  GDELT returned no Starbucks headlines", file=sys.stderr)
+                break
             print(f"  GDELT not JSON (try {attempt+1}): {body[:60]!r}", file=sys.stderr)
         except Exception as e:
             print(f"  GDELT error (try {attempt+1}): {e}", file=sys.stderr)
