@@ -41,10 +41,10 @@
  },
  {
   "date": "2026-12-11",
-  "n": 0,
-  "stance": null,
-  "summary_en": null,
-  "summary_zh": null,
-  "top": null
+  "n": 30,
+  "stance": "supports",
+  "summary_en": "Recent headlines confirm Starbucks is executing a growth-oriented turnaround, evidenced by rising transaction counts and strategic expansions, though the company continues to face operational and market challenges.",
+  "summary_zh": "近期新聞證實星巴克正執行以成長為導向的轉型計畫，交易量回升與策略擴張均有所體現，但公司仍面臨營運與市場挑戰。",
+  "top": "menu"
  }
 ]
