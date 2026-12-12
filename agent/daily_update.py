@@ -250,13 +250,19 @@ def archive(brief: dict) -> None:
         p.write_text(json.dumps(rep, ensure_ascii=False, indent=1), encoding="utf-8")
 
 
+# country web addresses outside North America (the first saved reports were made before the region filter)
+FOREIGN_RX = re.compile(r"\.(uk|au|nz|ie|in|sg|my|ph|hk|cn|jp|kr|za|ng|ae|de|fr|it|es)$|^soranews24\.com$", re.I)
+
+
 def week_headlines(mon: str, sun: str) -> list[dict]:
     """Every saved headline dated inside the week, without repeats or investing articles."""
     a, b, seen, out = mon.replace("-", ""), sun.replace("-", ""), set(), []
     for p in sorted((DATA / "briefs").glob("*.json")):
         for h in json.loads(p.read_text(encoding="utf-8"))["headlines"]:
-            k = h["title"].lower()
-            if a <= h["date"] <= b and k not in seen and not INVEST_RX.search(h["title"]):
+            k = re.sub(r"[^a-z0-9]", "", h["title"].lower())  # same headline with different spacing counts once
+            if FOREIGN_RX.search(h["domain"]):
+                continue
+            if a <= h["date"] <= b and not any(k.startswith(x) or x.startswith(k) for x in seen) and not INVEST_RX.search(h["title"]):
                 seen.add(k)
                 out.append(h)
     return sorted(out, key=lambda h: h["date"], reverse=True)
