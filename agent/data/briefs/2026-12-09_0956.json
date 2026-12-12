@@ -1,0 +1,125 @@
+{
+ "run": "2026-12-09 01:56 UTC",
+ "date": "2026-12-09",
+ "stale": false,
+ "headlines": [
+  {
+   "title": "Starbucks Stock Yields 2.3%. Here How Much $10,000 Invested Pays in 2027, Even Without Another Raise.",
+   "url": "https://www.fool.com/investing/2026/12/04/starbucks-yields-23-heres-how-much-10000-invested-pays-2027/",
+   "domain": "fool.com",
+   "date": "20261204",
+   "tags": [
+    "earnings"
+   ]
+  },
+  {
+   "title": "Starbucks Workers United: Raging Against the Coffee Machine!",
+   "url": "https://wibailoutpeople.org/2026/12/03/starbucks-workers-united-raging-against-the-coffee-machine/",
+   "domain": "wibailoutpeople.org",
+   "date": "20261204",
+   "tags": [
+    "labor"
+   ]
+  }
+ ],
+ "tags": [
+  {
+   "tag": "earnings",
+   "count": 1,
+   "share": 0.5,
+   "base": 0.06,
+   "bmc": [
+    "revenue_streams"
+   ],
+   "pestel": "E"
+  },
+  {
+   "tag": "closures",
+   "count": 0,
+   "share": 0.0,
+   "base": 0.045,
+   "bmc": [
+    "cost_structure",
+    "key_resources"
+   ],
+   "pestel": "E"
+  },
+  {
+   "tag": "labor",
+   "count": 1,
+   "share": 0.5,
+   "base": 0.249,
+   "bmc": [
+    "key_resources",
+    "cost_structure"
+   ],
+   "pestel": "S"
+  },
+  {
+   "tag": "menu",
+   "count": 0,
+   "share": 0.0,
+   "base": 0.288,
+   "bmc": [
+    "value_propositions"
+   ],
+   "pestel": "S"
+  },
+  {
+   "tag": "digital",
+   "count": 0,
+   "share": 0.0,
+   "base": 0.041,
+   "bmc": [
+    "channels",
+    "customer_relationships"
+   ],
+   "pestel": "T"
+  },
+  {
+   "tag": "intl",
+   "count": 0,
+   "share": 0.0,
+   "base": 0.059,
+   "bmc": [
+    "key_partners"
+   ],
+   "pestel": "P"
+  },
+  {
+   "tag": "strategy",
+   "count": 0,
+   "share": 0.0,
+   "base": 0.093,
+   "bmc": [
+    "key_activities"
+   ],
+   "pestel": ""
+  }
+ ],
+ "ai": {
+  "stance": "unrelated",
+  "summary_en": "The provided headlines discuss dividend yields and labor union activities, which do not address the specific financial performance or operational margin trends mentioned in the conclusion.",
+  "summary_zh": "所提供的標題討論了股息殖利率與工會活動，並未提及結論中所述的財務績效或營運利潤率趨勢。",
+  "points": [
+   {
+    "en": "Headlines regarding stock dividends and labor relations do not provide data on North American sales growth or operating margins.",
+    "zh": "關於股票股利與勞資關係的標題，並未提供北美銷售成長或營運利潤率的相關數據。",
+    "headlines": [
+     1,
+     2
+    ],
+    "bmc": [
+     "key_resources"
+    ]
+   }
+  ]
+ },
+ "check": [],
+ "model": "gemini-3.1-flash-lite",
+ "run_tw": "2026-12-09 09:56",
+ "period": [
+  "2026-12-02",
+  "2026-12-09"
+ ]
+}

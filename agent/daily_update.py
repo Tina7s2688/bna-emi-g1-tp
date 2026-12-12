@@ -123,7 +123,37 @@ def fetch() -> list[dict]:
         return fetch_gnews()
     except Exception as e:
         print(f"  Google News RSS error: {e}", file=sys.stderr)
-    raise RuntimeError("GDELT and Google News RSS failed")
+    out = fetch_trade()
+    if out:
+        return out
+    raise RuntimeError("All news sources failed")
+
+
+TRADE_FEEDS = {"Restaurant Dive RSS": "https://www.restaurantdive.com/feeds/news/",
+               "Nation's Restaurant News RSS": "https://www.nrn.com/rss.xml"}
+
+
+def fetch_trade() -> list[dict]:
+    """Third source: the publishers' own RSS feeds (last 7 days, headline names Starbucks)."""
+    import xml.etree.ElementTree as ET
+    from email.utils import parsedate_to_datetime
+    since, seen, out = datetime.now(timezone.utc) - timedelta(days=7), set(), []
+    for name, url in TRADE_FEEDS.items():
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": UA})
+            with urllib.request.urlopen(req, timeout=60) as r:
+                root = ET.fromstring(r.read())
+            for it in root.iter("item"):
+                t, when = clean_title(it.findtext("title", "")), parsedate_to_datetime(it.findtext("pubDate", ""))
+                if "starbucks" not in t.lower() or t.lower() in seen or when < since:
+                    continue
+                seen.add(t.lower())
+                link = it.findtext("link", "").strip()
+                out.append({"title": t, "url": link, "domain": urllib.parse.urlparse(link).netloc.removeprefix("www."),
+                            "date": when.strftime("%Y%m%d"), "tags": tag_title(t), "via": name})
+        except Exception as e:
+            print(f"  {name} error: {e}", file=sys.stderr)
+    return sorted(out, key=lambda h: h["date"], reverse=True)
 
 
 def fetch_gnews() -> list[dict]:
@@ -165,9 +195,9 @@ def baseline() -> dict[str, float]:
     return {k: round(c[k] / n, 3) for k in TAGS}
 
 
-def gemini(key: str, heads: list[dict]) -> dict:
+def gemini(key: str, heads: list[dict], when: str = "the last 7 days") -> dict:
     lines = "\n".join(f"[{i+1}] {h['date']} {h['domain']}: {h['title']}" for i, h in enumerate(heads))
-    prompt = (f"Our conclusion: {CONCLUSION}\n\nHeadlines from the last 7 days:\n{lines}\n\n"
+    prompt = (f"Our conclusion: {CONCLUSION}\n\nHeadlines from {when}:\n{lines}\n\n"
               "Say whether these headlines support, challenge, or are unrelated to our conclusion, "
               "in a short summary and up to 5 points. "
               "Choose points by: link to North America stores, effect on operations, and strength of evidence. "
@@ -207,11 +237,74 @@ def check(ai: dict, n: int) -> tuple[dict, list[str]]:
     return ai, notes
 
 
+def archive(brief: dict) -> None:
+    """Keep every report: one file per run, never overwritten."""
+    run = datetime.strptime(brief["run"], "%Y-%m-%d %H:%M UTC")
+    tw = run + timedelta(hours=8)
+    folder = DATA / "briefs"
+    folder.mkdir(exist_ok=True)
+    p = folder / f"{tw:%Y-%m-%d_%H%M}.json"
+    if not p.exists():
+        rep = {**brief, "stale": False, "run_tw": f"{tw:%Y-%m-%d %H:%M}",
+               "period": [f"{tw - timedelta(days=7):%Y-%m-%d}", f"{tw:%Y-%m-%d}"]}
+        p.write_text(json.dumps(rep, ensure_ascii=False, indent=1), encoding="utf-8")
+
+
+def week_headlines(mon: str, sun: str) -> list[dict]:
+    """Every saved headline dated inside the week, without repeats or investing articles."""
+    a, b, seen, out = mon.replace("-", ""), sun.replace("-", ""), set(), []
+    for p in sorted((DATA / "briefs").glob("*.json")):
+        for h in json.loads(p.read_text(encoding="utf-8"))["headlines"]:
+            k = h["title"].lower()
+            if a <= h["date"] <= b and k not in seen and not INVEST_RX.search(h["title"]):
+                seen.add(k)
+                out.append(h)
+    return sorted(out, key=lambda h: h["date"], reverse=True)
+
+
+def weekly(day: str, key: str) -> None:
+    """Once a week (Mon-Sun, Taiwan time) is over, write its report from the saved daily reports.
+
+    Code counts the topics and compares them with the week before; AI only writes the summary and points.
+    If the AI step fails nothing is written and the next run tries again. Old reports are never overwritten.
+    """
+    folder = DATA / "weekly"
+    folder.mkdir(exist_ok=True)
+    runs = sorted(p.name[:10] for p in (DATA / "briefs").glob("*.json"))
+    weeks = {}
+    for r in runs:
+        t = datetime.strptime(r, "%Y-%m-%d")
+        weeks.setdefault((t - timedelta(days=t.weekday())).strftime("%Y-%m-%d"), []).append(r)
+    for mon, days in sorted(weeks.items()):
+        m = datetime.strptime(mon, "%Y-%m-%d")
+        sun = (m + timedelta(days=6)).strftime("%Y-%m-%d")
+        p = folder / f"{mon}.json"
+        if sun >= day or p.exists():
+            continue
+        heads = week_headlines(mon, sun)[:60]
+        if not heads or not key:
+            print(f"Weekly {mon}: skipped ({'no headlines' if not heads else 'no GEMINI_API_KEY'})")
+            continue
+        before = (m - timedelta(days=7)).strftime("%Y-%m-%d")  # compare only with a week the Agent was running
+        prev = week_headlines(before, (m - timedelta(days=1)).strftime("%Y-%m-%d")) if before in weeks else []
+        try:
+            ai, notes = check(gemini(key, heads, f"the week {mon} to {sun}"), len(heads))
+        except RuntimeError as e:
+            print(f"Weekly {mon}: {e}; will try again next run")
+            continue
+        count = lambda hs: {k: sum(k in h["tags"] for h in hs) for k in TAGS}
+        rep = {"week": [mon, sun], "run": datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC"), "days": days,
+               "headlines": heads, "topics": count(heads), "ai": ai, "check": notes, "model": MODEL,
+               "prev": {"n": len(prev), "topics": count(prev)} if prev else None}
+        p.write_text(json.dumps(rep, ensure_ascii=False, indent=1), encoding="utf-8")
+        print(f"Weekly {mon}: {len(heads)} headlines")
+
+
 def run_info() -> dict:
     """Run log fields shown on the How it works page."""
     cron = os.environ.get("RUN_SCHEDULE", "")
     return {"done": datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC"),
-            "by": "main" if cron.startswith("17 23") else "backup" if cron.startswith("17 5") else "manual"}
+            "by": "main" if cron.startswith("17 23") else "backup" if cron else "manual"}
 
 
 def record_failure(day: str) -> None:
@@ -222,7 +315,7 @@ def record_failure(day: str) -> None:
         return
     hist.append({"date": day, "n": 0, "stance": "failed", "summary_en": "News fetch failed today (both news sources); the previous brief is shown.",
                  "summary_zh": "今天兩個新聞來源都抓取失敗，網站顯示上一次的結果。", "top": None, **run_info()})
-    hist_p.write_text(json.dumps(hist[-30:], ensure_ascii=False, indent=1), encoding="utf-8")
+    hist_p.write_text(json.dumps(hist[-400:], ensure_ascii=False, indent=1), encoding="utf-8")
 
 
 def main() -> int:
@@ -231,6 +324,7 @@ def main() -> int:
     load_dotenv()
     now = datetime.now(timezone.utc)
     day = tw_day(now)
+    weekly(day, os.environ.get("GEMINI_API_KEY", "").strip())
     hist_p = DATA / "daily_history.json"
     done = json.loads(hist_p.read_text(encoding="utf-8")) if hist_p.exists() else []
     if any(h["date"] == day and h.get("stance") != "failed" and h.get("n", 1) > 0 for h in done) and not os.environ.get("FORCE_BRIEF"):
@@ -240,6 +334,9 @@ def main() -> int:
     try:
         heads = fetch()
     except RuntimeError as e:
+        if prev and prev.get("date") == day and prev.get("headlines") and not prev.get("stale"):
+            print(f"{e}; today's brief ({prev['run']}) is already good, nothing changed")
+            return 0
         if prev:
             prev["stale"] = True
             (DATA / "daily_brief.json").write_text(json.dumps(prev, ensure_ascii=False, indent=1), encoding="utf-8")
@@ -269,12 +366,14 @@ def main() -> int:
     (DATA / "daily_brief.json").write_text(json.dumps(brief, ensure_ascii=False, indent=1), encoding="utf-8")
     hist_p = DATA / "daily_history.json"
     hist = json.loads(hist_p.read_text(encoding="utf-8")) if hist_p.exists() else []
+    if heads:
+        archive(brief)
     hist = [h for h in hist if h["date"] != brief["date"]]
     hist.append({"date": brief["date"], "n": len(heads), "stance": (brief["ai"] or {}).get("stance"),
                  "summary_en": (brief["ai"] or {}).get("summary_en"), "summary_zh": (brief["ai"] or {}).get("summary_zh"),
                  "top": max(tags, key=lambda t: t["count"])["tag"] if heads else None,
                  "source": (heads[0].get("via") or "GDELT") if heads else None, **run_info()})
-    hist_p.write_text(json.dumps(hist[-30:], ensure_ascii=False, indent=1), encoding="utf-8")
+    hist_p.write_text(json.dumps(hist[-400:], ensure_ascii=False, indent=1), encoding="utf-8")
     print(f"Brief {brief['date']}: {len(heads)} headlines; AI={'yes' if brief['ai'] else 'no'}; notes={brief['check']}")
     return 0
 

@@ -1,0 +1,50 @@
+{
+ "_note": "Learning journey. Members write their own text (zh and en). A card appears on the site only when filled in.",
+ "members": [
+  {
+   "role": "A",
+   "learned_zh": "",
+   "learned_en": "",
+   "problem_zh": "",
+   "problem_en": "",
+   "solved_zh": "",
+   "solved_en": ""
+  },
+  {
+   "role": "B",
+   "learned_zh": "",
+   "learned_en": "",
+   "problem_zh": "",
+   "problem_en": "",
+   "solved_zh": "",
+   "solved_en": ""
+  },
+  {
+   "role": "C",
+   "learned_zh": "",
+   "learned_en": "",
+   "problem_zh": "",
+   "problem_en": "",
+   "solved_zh": "",
+   "solved_en": ""
+  },
+  {
+   "role": "D",
+   "learned_zh": "",
+   "learned_en": "",
+   "problem_zh": "",
+   "problem_en": "",
+   "solved_zh": "",
+   "solved_en": ""
+  },
+  {
+   "role": "E",
+   "learned_zh": "",
+   "learned_en": "",
+   "problem_zh": "",
+   "problem_en": "",
+   "solved_zh": "",
+   "solved_en": ""
+  }
+ ]
+}

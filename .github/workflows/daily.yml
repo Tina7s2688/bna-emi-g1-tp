@@ -1,7 +1,7 @@
 # Daily brief for the G1 Daily Grind site.
 # Runs every morning: main run 07:17 Taiwan time (23:17 UTC) and a backup at 13:17 Taiwan (05:17 UTC).
 # Off the top of the hour because GitHub delays busy times (PRD §6). The backup skips itself if the
-# morning run already succeeded. Or run by hand: Actions tab -> "Daily brief" -> Run workflow.
+# morning run already succeeded. More backups at 16:17 and 19:17 Taiwan work the same way. Or run by hand: Actions tab -> "Daily brief" -> Run workflow.
 # The Gemini key comes from the repo secret GEMINI_API_KEY (Settings -> Secrets and variables -> Actions).
 # It is never printed or written to a file. Without the secret the brief is rule-based only.
 name: Daily brief
@@ -9,6 +9,8 @@ on:
   schedule:
     - cron: "17 23 * * *"
     - cron: "17 5 * * *"
+    - cron: "17 8 * * *"
+    - cron: "17 11 * * *"
   workflow_dispatch:
     inputs:
       force:
@@ -43,6 +45,6 @@ jobs:
         run: |
           git config user.name "daily-brief-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add index.html agent/data/daily_brief.json agent/data/daily_history.json
+          git add index.html agent/data/daily_brief.json agent/data/daily_history.json agent/data/briefs agent/data/weekly
           git diff --cached --quiet || git commit -m "Daily brief $(date -u +%F)"
           git push
