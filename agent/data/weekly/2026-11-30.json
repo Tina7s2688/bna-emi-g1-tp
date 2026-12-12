@@ -1,0 +1,58 @@
+{
+ "week": [
+  "2026-11-30",
+  "2026-12-06"
+ ],
+ "run": "2026-12-12 09:06 UTC",
+ "days": [
+  "2026-12-05"
+ ],
+ "headlines": [
+  {
+   "title": "Starbucks Workers United : Raging Against the Coffee Machine !",
+   "url": "https://wibailoutpeople.org/2026/12/03/starbucks-workers-united-raging-against-the-coffee-machine/",
+   "domain": "wibailoutpeople.org",
+   "date": "20261204",
+   "tags": [
+    "labor"
+   ]
+  }
+ ],
+ "topics": {
+  "earnings": 0,
+  "closures": 0,
+  "labor": 1,
+  "menu": 0,
+  "digital": 0,
+  "intl": 0,
+  "strategy": 0
+ },
+ "ai": {
+  "stance": "challenges",
+  "summary_en": "Ongoing labor disputes and union activism challenge the sustainability of Starbucks' North American recovery, potentially pressuring operating margins despite recent sales growth.",
+  "summary_zh": "持續的勞資糾紛與工會行動對星巴克北美復甦的永續性構成挑戰，儘管近期銷售成長，但仍可能對營益率造成壓力。",
+  "points": [
+   {
+    "en": "Starbucks Workers United continues to organize against the company, which may disrupt store operations and increase labor-related costs.",
+    "zh": "星巴克工會持續組織抗爭，這可能會干擾門市營運並增加勞動力相關成本。",
+    "headlines": [
+     1
+    ],
+    "bmc": [
+     "key_activities",
+     "cost_structure"
+    ],
+    "major": false,
+    "pestel": [
+     "social",
+     "legal"
+    ],
+    "infer_en": "Continued labor unrest could hinder the company's ability to restore operating margins to historical levels in North America.",
+    "infer_zh": "持續的勞資動盪可能會阻礙公司將北美營益率恢復至歷史水準的能力。"
+   }
+  ]
+ },
+ "check": [],
+ "model": "gemini-3.1-flash-lite",
+ "prev": null
+}
