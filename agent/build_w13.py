@@ -92,6 +92,7 @@ PAGE = r"""<!doctype html>
 <meta name="description" content="BNA G1 Daily Grind — Starbucks North America: PESTEL, BMC, value chain, KPIs and two-year news trends.">
 <style>
 /*BASE_CSS*/
+:where(a){color:var(--green)}
 .kpis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:12px 0}.kpi{border:1px solid var(--line);border-left:5px solid var(--muted);border-radius:10px;padding:11px;min-width:0}.kpi.red{border-left-color:var(--red)}.kpi.yellow{border-left-color:var(--next)}.kpi.green{border-left-color:var(--done)}.kpi .v{font-size:20px;font-weight:750;margin:3px 0}
 .tabs{display:flex;gap:6px;flex-wrap:wrap;margin:8px 0 12px}.tabs button[aria-selected="true"]{background:var(--green);color:#fff;border-color:var(--green)}
 .pt{margin:9px 0;padding-left:11px;border-left:3px solid var(--line)}.pt.inference{border-left-color:var(--purple)}.cite{font-size:12px;margin-left:4px}.cite a{color:var(--blue)}
