@@ -8,12 +8,12 @@
  },
  "items": [
   {
-   "id": "AQ1", "link": "pestel", "ev": ["E062"],
+   "id": "AQ1", "link": "pestel", "ev": ["E091"],
    "q_zh": "外部環境（經濟、社會、科技）如何改變北美顧客的需求？",
    "q_en": "How do outside forces (economic, social, technological) change what North American customers need?",
    "a_zh": "消費者更挑剔、更重視速度與門市體驗；星巴克以增加人力和 App 回應，來客開始回升。",
    "a_en": "Customers are more selective and care about speed and the store experience; Starbucks answered with more labor and its app, and traffic is recovering.",
-   "big": "+4.5%", "big_zh": "北美來客（FY2026 第三季）", "big_en": "NA transactions (Q3 FY2026)",
+   "big": "+3.6%", "big_zh": "北美來客（FY2026 全年）", "big_en": "NA transactions (FY2026 full year)",
    "go_zh": "看 PESTEL", "go_en": "See PESTEL"
   },
   {

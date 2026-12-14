@@ -813,8 +813,8 @@
    "value": "+0.4 pp",
    "period": "FY2025→FY2026",
    "note": {
-    "zh": "由比率推算，不是官方表格",
-    "en": "Calculated from ratios, not an official table"
+    "zh": "由未四捨五入的比率計算，不是官方表格",
+    "en": "Calculated from unrounded ratios, not an official table"
    }
   },
   {

@@ -34,7 +34,14 @@ CONCLUSION = ("Two years into Back to Starbucks, customers are coming back in No
               "(FY2026 comparable sales +6.6%, transactions +3.6%), but profit is not yet back "
               "(FY2026 North America operating margin 12.0% vs 19.8% in FY2024).")
 # tag -> BMC blocks and PESTEL factor (same mapping is used in the browser)
-INVEST_RX = re.compile(r"\b(stock|stocks|shares|dividend|yield|yields|invest(ed|ing|or|ors)?|price target|buy rating|sell rating|portfolio)\b", re.I)
+# stock-price and investing headlines ("price" alone is kept: menu prices are about running the business)
+INVEST = r"\b(stock|stocks|shares|dividend|yield|yields|invest(ed|ing|or|ors)?|price target|buy rating|sell rating|portfolio|sbux|broader market|resistance|3 assets)\b"
+INVEST_RX = re.compile(INVEST, re.I)
+INVEST_SITES = {"fool.com", "seekingalpha.com", "tradingview.com", "marketbeat.com", "zacks.com"}
+# headlines about another country, unless they also name the U.S., Canada or North America
+ABROAD = r"\b(japan|japanese|tokyo|china|chinese|korea|korean|uk|u\.k|united kingdom|britain|british|india|indian|australia|australian|new zealand|malaysia|singapore|indonesia|philippines|thailand|vietnam|hong kong|taiwan|germany|france|italy|spain|ireland|saudi|dubai|europe|european|middle east)\b"
+HOME = r"\b(u\.s|usa|united states|america|american|canada|canadian)\b"
+ABROAD_RX, HOME_RX = re.compile(ABROAD, re.I), re.compile(HOME, re.I)
 TAG_MAP = {
     "earnings": (["revenue_streams"], "E"),
     "closures": (["cost_structure", "key_resources"], "E"),
@@ -254,15 +261,20 @@ def archive(brief: dict) -> None:
 FOREIGN_RX = re.compile(r"\.(uk|au|nz|ie|in|sg|my|ph|hk|cn|jp|kr|za|ng|ae|de|fr|it|es)$|^soranews24\.com$", re.I)
 
 
+def keep(h: dict) -> bool:
+    """North America, and about running the business: no overseas stories, no stock-price articles."""
+    t, d = h["title"], h.get("domain", "")
+    return not (INVEST_RX.search(t) or d in INVEST_SITES or FOREIGN_RX.search(d)
+                or (ABROAD_RX.search(t) and not HOME_RX.search(t)))
+
+
 def week_headlines(mon: str, sun: str) -> list[dict]:
     """Every saved headline dated inside the week, without repeats or investing articles."""
     a, b, seen, out = mon.replace("-", ""), sun.replace("-", ""), set(), []
     for p in sorted((DATA / "briefs").glob("*.json")):
         for h in json.loads(p.read_text(encoding="utf-8"))["headlines"]:
             k = re.sub(r"[^a-z0-9]", "", h["title"].lower())  # same headline with different spacing counts once
-            if FOREIGN_RX.search(h["domain"]):
-                continue
-            if a <= h["date"] <= b and not any(k.startswith(x) or x.startswith(k) for x in seen) and not INVEST_RX.search(h["title"]):
+            if a <= h["date"] <= b and not any(k.startswith(x) or x.startswith(k) for x in seen) and keep(h):
                 seen.add(k)
                 out.append(h)
     return sorted(out, key=lambda h: h["date"], reverse=True)
@@ -294,7 +306,8 @@ def weekly(day: str, key: str) -> None:
         before = (m - timedelta(days=7)).strftime("%Y-%m-%d")  # compare only with a week the Agent was running
         prev = week_headlines(before, (m - timedelta(days=1)).strftime("%Y-%m-%d")) if before in weeks else []
         try:
-            ai, notes = check(gemini(key, heads, f"the week {mon} to {sun}"), len(heads))
+            # one or two headlines are not a trend: list them, no AI conclusion
+            ai, notes = (None, ["fewer than 3 headlines: no conclusion"]) if len(heads) < 3 else check(gemini(key, heads, f"the week {mon} to {sun}"), len(heads))
         except RuntimeError as e:
             print(f"Weekly {mon}: {e}; will try again next run")
             continue
@@ -351,8 +364,8 @@ def main() -> int:
             return 0
         print(f"{e}; no previous brief", file=sys.stderr)
         return 1
-    # Playbook rule 6: skip stock-price / investing articles (not about running the NA business)
-    heads = [h for h in heads if not INVEST_RX.search(h["title"])][:30]
+    # Playbook rule 6: skip overseas and stock-price articles (not about running the NA business)
+    heads = [h for h in heads if keep(h)][:30]
     base = baseline()
     n = len(heads) or 1
     counts = Counter(t for h in heads for t in h["tags"])

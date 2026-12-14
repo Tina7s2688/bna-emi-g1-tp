@@ -1,50 +1,50 @@
 {
- "_note": "Learning journey. Members write their own text (zh and en). A card appears on the site only when filled in.",
+ "_note": "Learning journey. Members' own words (B's Chinese is a translation). A card appears only when filled in.",
  "members": [
   {
    "role": "A",
-   "learned_zh": "",
-   "learned_en": "",
-   "problem_zh": "",
-   "problem_en": "",
-   "solved_zh": "",
-   "solved_en": ""
+   "difficulty_zh": "最卡的是讓 AI Agent 找新聞，一直搜不到資料。我和 AI 討論、試了很多方法才成功。免費排程在整點常被延後，我就避開整點，再多設幾個時間備援。",
+   "difficulty_en": "The hardest part was getting our agent to find news. It kept returning nothing, so I tested many methods with AI until one worked. Free scheduled runs were often delayed on the hour, so I avoided those times and added backup runs.",
+   "ai_zh": "我和 AI 討論 PRD 和 Agent 的做法。但它有時會腦補，財報數字也會前後不一致，網頁設計也沒有從使用者的角度想。所以我負責人工確認，找出問題再要求它修改。",
+   "ai_en": "I used AI to discuss our PRD and ways to build the agent. Sometimes it made things up, gave inconsistent financial figures, or designed pages without thinking about users. So I checked its work myself, found the problems and asked for changes.",
+   "learned_zh": "這次團隊的合作方式和以往不太一樣，我也更認識星巴克。我學到思考品質很重要：想得多深、和 AI 討論得多細，都會影響成果。會用 AI 不夠，要把它用好。",
+   "learned_en": "Our team worked together differently this time, and I now understand Starbucks better. I learned that the quality of my thinking matters: how deeply I think and how carefully I discuss details with AI. Knowing how to use AI is not enough; using it well matters more."
   },
   {
    "role": "B",
-   "learned_zh": "",
-   "learned_en": "",
-   "problem_zh": "",
-   "problem_en": "",
-   "solved_zh": "",
-   "solved_en": ""
+   "difficulty_zh": "最大的困難是我對資訊技術還很陌生。雖然我們用 vibe coding，我還是需要學會基礎，才能真正為專題出力。我靠著和 AI、組員討論來解決。",
+   "difficulty_en": "Probably the biggest difficulty is that I am still new to this IT environment. Even though we use vibe coding, I still need to learn the basics so that I can contribute effectively to our term project (TP). I solved this by discussing things with AI and my teammates.",
+   "ai_zh": "我會仔細檢查 AI 的建議，不會全部接受。例如網站的說明一開始太長，我們就縮短，讓人更好讀。我們也和 AI 討論並重新安排兩分鐘影片的架構。我們把 AI 當成討論夥伴，而不是讓它作主，也不對它的結果照單全收。",
+   "ai_en": "For our TP, I carefully reviewed the suggestions AI gave me instead of accepting everything. For example, at first, the explanations on our website were too long, so we shortened them to make them easier to read. We also discussed and rearranged the structure of our 2-minute TP video with AI. Overall, we treated AI as a discussion partner rather than giving it full authority or simply being a “yes man” to its output.",
+   "learned_zh": "我學到很多：怎麼團隊合作、在其他作業之間安排時間，以及怎麼和 AI 一起工作。我也學會啟用特定技能、建立 AI 讀得懂的 kb.md 檔。最重要的是，我更了解商業，也學會怎麼做網站。",
+   "learned_en": "I learned a lot of things, from how to collaborate in a team and manage my time well while there are other assignments, to how to co-work with AI. I also learned how to activate specific skills and create a kb.md file (AI-readable format) and most importantly, I learned more about business and how to build a website."
   },
   {
    "role": "C",
+   "difficulty_zh": "",
+   "difficulty_en": "",
+   "ai_zh": "",
+   "ai_en": "",
    "learned_zh": "",
-   "learned_en": "",
-   "problem_zh": "",
-   "problem_en": "",
-   "solved_zh": "",
-   "solved_en": ""
+   "learned_en": ""
   },
   {
    "role": "D",
-   "learned_zh": "",
-   "learned_en": "",
-   "problem_zh": "",
-   "problem_en": "",
-   "solved_zh": "",
-   "solved_en": ""
+   "difficulty_zh": "原本的網站是單頁式，內容很長，我常要上下來回找資料，覺得有點亂，不知道從哪裡看起。後來我建議改成分頁的網站，讓讀者比較好操作，並先用AI做出示範網頁給組員參考。",
+   "difficulty_en": "Our original website was one long page, so I often scrolled up and down to find information. It felt a bit messy, and I did not know where to start. I suggested separate pages that are easier to use, and built a demo site with AI for the team.",
+   "ai_zh": "PRD有提到要做競爭者分析，但AI做出來只是列出可能的對手，看不出彼此的差異。我和AI反覆對話，加上比較表和市場定位圖，讓讀者一眼就能看出星巴克的優勢和定位。",
+   "ai_en": "Our PRD planned a competitor analysis, but the AI only listed possible rivals, so we could not see how they differed. Through repeated conversations with AI, I added a comparison table and a market positioning map, so readers can quickly see Starbucks' strengths and position.",
+   "learned_zh": "這堂課讓我學會用提示詞一步一步引導AI，先寫PRD規劃流程，再用SVG把想法畫出來，最後做成網頁。我也發現，把想法拆成小步驟和AI溝通，成果更接近我想要的樣子。",
+   "learned_en": "This course taught me to guide AI step by step with prompts. I planned the process with a PRD, drew my ideas in SVG, and finally built web pages. I also found that when I break my ideas into small steps, the results get much closer to what I want."
   },
   {
    "role": "E",
-   "learned_zh": "",
-   "learned_en": "",
-   "problem_zh": "",
-   "problem_en": "",
-   "solved_zh": "",
-   "solved_en": ""
+   "difficulty_zh": "在測試跨裝置網站時，我發現手機版第 06 頁「Run the Agent」按鈕在特定解析度下出現選單排版跑位與回應延遲。我透過截圖紀錄錯誤頁碼與螢幕畫面回報給 Tina，並對照 PRD 規範完成修復驗證。",
+   "difficulty_en": "While testing the responsive website across devices, I found layout overflow and response delay on mobile Page 06's \"Run the Agent\" button. I took screenshots with resolution details, reported them to Tina, and verified the fix against our PRD standards.",
+   "ai_zh": "在撰寫商業洞察時，我使用 AI 輔助分析。當 AI 將「門市人力投資」直接寫成「導致來客數回升的確定因果」時，我對照財報發現缺乏數據證明，隨即修正並將其標示為「推論」而非「事實」，確保資料嚴謹度。",
+   "ai_en": "I used AI to generate draft business insights for PESTEL analysis. When AI claimed labor investments directly caused traffic recovery, I checked FY2026 filings, found no proven causality, and corrected the statement to be labeled as an inference rather than a verified fact.",
+   "learned_zh": "我學會運用「事實→推論→建議」三層架構進行商業分析，並深入理解 PESTEL 科技與環境面向對供應鏈的影響。透過跨裝置網站測試與跨組協作，我掌握了從數據驗證到產品說明的完整流程。",
+   "learned_en": "I learned to apply the three-layer logic of fact, inference, and recommendation to business insights, while understanding environmental and technological impacts on Starbucks' supply chain. Conducting cross-device site testing also enhanced my skills in evidence verification and team collaboration within a PRD framework."
   }
  ]
 }
