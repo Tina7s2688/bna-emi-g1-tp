@@ -195,8 +195,14 @@ def fetch_gnews() -> list[dict]:
     return out[:150]
 
 
+def home_log(log: list[dict]) -> list[dict]:
+    """The two-year news record under the same rule as the daily brief: North America only, no stock articles."""
+    return [a for a in log if keep(a) and "intl" not in a["tags"]]
+
+
 def baseline() -> dict[str, float]:
     log = json.loads((DATA / "news_log.json").read_text(encoding="utf-8")) if (DATA / "news_log.json").exists() else []
+    log = home_log(log)
     n = len(log) or 1
     c = Counter(t for a in log for t in a["tags"])
     return {k: round(c[k] / n, 3) for k in TAGS}
