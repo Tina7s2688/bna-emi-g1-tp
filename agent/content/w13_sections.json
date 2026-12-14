@@ -619,8 +619,8 @@
     "bmc": [
      "cost_structure"
     ],
-    "en": "North America coffeehouse operating expenses were the largest cost at 51.5% of revenue in FY2026 (51.0% in FY2025).",
-    "zh": "北美門市營運費用是最大成本，占營收 51.5%（FY2026；FY2025 為 51.0%）。"
+    "en": "North America coffeehouse operating expenses were the largest cost at 51.5% of North America revenue in FY2026 (51.0% in FY2025).",
+    "zh": "北美門市營運費用是最大成本，占北美營收 51.5%（FY2026；FY2025 為 51.0%）。"
    }
   ],
   "chain": [
@@ -772,7 +772,7 @@
   {
    "id": 2,
    "color": "yellow",
-   "zh": "門市營運費用占營收",
+   "zh": "門市營運費用占北美營收",
    "en": "Coffeehouse opex / North America revenue",
    "value": "46.2% → 51.0% → 51.5%",
    "period": "FY2024–FY2026",
@@ -795,14 +795,14 @@
   },
   {
    "id": 4,
-   "color": "yellow",
+   "color": "red",
    "zh": "北美自營門市數",
    "en": "North American company-operated stores",
    "value": "11,018 → 10,902",
    "period": "FY2026",
    "note": {
-    "zh": "關店帶來的特定營運變化",
-    "en": "Specific operational change from closures"
+    "zh": "年報證實的關店重組",
+    "en": "Store closures confirmed by the annual report"
    }
   },
   {

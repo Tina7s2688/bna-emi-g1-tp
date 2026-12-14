@@ -77,8 +77,8 @@
       "source": "[S_] FY2026 earnings release; [S_] FY2026 10-K, Note 17; [S_] Q4 FY2026 earnings call, p.13"
     },
     "cost_structure": {
-      "zh": "北美最大的成本是門市營運費用，占北美營收由 FY2024 的 46.2% 升到 FY2025 的 51.0%、FY2026 的 51.5%；北美營業利益率 19.8% → 11.5% → 12.0%。公司說明 FY2025 第四季利潤率下降與重組成本、人力時數投入、通膨有關，FY2026 第四季回升來自重組成本降低與銷售槓桿。",
-      "en": "The largest North America cost is coffeehouse operating expenses, whose share of North America revenue rose from 46.2% in FY2024 to 51.0% in FY2025 and 51.5% in FY2026; North America operating margin went 19.8% → 11.5% → 12.0%. The company attributes the Q4 FY2025 margin decline to restructuring costs, labor-hour investments, and inflation, and the Q4 FY2026 recovery to lower restructuring costs and sales leverage.",
+      "zh": "北美最大的成本是門市營運費用，占自營門市營收由 FY2024 的 51.4% 升到 FY2025 的 56.4%，FY2026 維持 56.4%；北美營業利益率（北美部門，含授權門市）19.8% → 11.5% → 12.0%。公司說明 FY2025 第四季利潤率下降與重組成本、人力時數投入、通膨有關，FY2026 第四季回升來自重組成本降低與銷售槓桿。",
+      "en": "The largest North America cost is coffeehouse operating expenses, whose share of company-operated store revenue rose from 51.4% in FY2024 to 56.4% in FY2025 and stayed at 56.4% in FY2026; North America operating margin (whole segment, including licensed stores) went 19.8% → 11.5% → 12.0%. The company attributes the Q4 FY2025 margin decline to restructuring costs, labor-hour investments, and inflation, and the Q4 FY2026 recovery to lower restructuring costs and sales leverage.",
       "label": "calculation",
       "label_note": "計算 Calculation（含來源事實 including source facts）",
       "source": "[S_] FY2026 10-K, Note 17; [S_] FY2025 and FY2026 earnings releases"
@@ -180,8 +180,8 @@
       "en": "Mostly company-store sales; North America revenue recovered"
     },
     "cost_structure": {
-      "zh": "門市營運費用占比持續上升，壓低利益率",
-      "en": "Store operating cost share keeps rising, holding down margin"
+      "zh": "門市營運費用占自營門市營收 FY2025 跳升到 56.4%，FY2026 持平，壓低利益率",
+      "en": "Store operating costs jumped to 56.4% of company-operated revenue in FY2025 and stayed flat in FY2026, holding down margin"
     }
   }
 }

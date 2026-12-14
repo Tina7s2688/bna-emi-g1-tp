@@ -1,6 +1,6 @@
 # KB.md — G1 Daily Grind · Starbucks North America
 
-> Knowledge base for BNA-EMI 1151 Group 1 (TP-BI, W14). Version v1.0, generated 2026-12-08 02:49 UTC by `agent/build_kb.py` from checked files only.
+> Knowledge base for BNA-EMI 1151 Group 1 (TP-BI, W14). Version v1.0, generated 2026-12-14 11:26 UTC by `agent/build_kb.py` from checked files only.
 > 本檔為 AI 專案（Gemini / Claude / ChatGPT）的知識庫輸入，也是影片腳本與網頁的共同依據。
 
 ## 0. How an AI must use this file 使用規則
@@ -25,8 +25,8 @@
 
 | AQ | Question | Answer | Key number | Section |
 |---|---|---|---|---|
-| AQ1 | How do outside forces (economic, social, technological) change what North American customers need?<br>外部環境（經濟、社會、科技）如何改變北美顧客的需求？ | Customers are more selective and care about speed and the store experience; Starbucks answered with more labor and its app, and traffic is recovering. [E062]<br>消費者更挑剔、更重視速度與門市體驗；星巴克以增加人力和 App 回應，來客開始回升。 | **+4.5%** (NA transactions (Q3 FY2026)) | #pestel |
-| AQ2 | Which BMC blocks hold the North America model up, and which side does the plan focus on?<br>北美商業模式靠哪幾格撐住？改革焦點在哪一側？ | Both sides: the right side brings back the third place and service, the left side closes stores and restructures; the biggest cost block is running the stores. <br>兩側都有：右側找回第三空間與服務，左側關店重組、提高效率；成本最大的一格是門市營運。 | **51.5%** (Store operating costs / NA revenue (FY2026)) | #bmc |
+| AQ1 | How do outside forces (economic, social, technological) change what North American customers need?<br>外部環境（經濟、社會、科技）如何改變北美顧客的需求？ | Customers are more selective and care about speed and the store experience; Starbucks answered with more labor and its app, and traffic is recovering. [E091]<br>消費者更挑剔、更重視速度與門市體驗；星巴克以增加人力和 App 回應，來客開始回升。 | **+3.6%** (North America transactions (FY2026 full year)) | #pestel |
+| AQ2 | Which BMC blocks hold the North America model up, and which side does the plan focus on?<br>北美商業模式靠哪幾格撐住？改革焦點在哪一側？ | Both sides: the right side brings back the third place and service, the left side closes stores and restructures; the biggest cost block is running the stores. <br>兩側都有：右側找回第三空間與服務，左側關店重組、提高效率；成本最大的一格是門市營運。 | **51.5%** (Store operating costs / North America revenue (FY2026)) | #bmc |
 | AQ3 | What do five years of revenue, gross margin and operating-expense ratio say about how Starbucks makes money?<br>近 5 年營收、毛利率與營業費用率透露什麼獲利邏輯？ | Revenue grew 5.4% from FY2023 to FY2026 (17.6% over five years from FY2022) and gross margin held near 68%, but the operating-expense ratio rose from 53.1% to 58.8%: profit fell because of store and labor costs, not product costs. <br>營收 FY2023→FY2026 成長 5.4%（FY2022 起 5 年為 17.6%），毛利率穩定在約 68%，但營業費用率從 53.1% 升到 58.8%：獲利下滑來自門市與人力費用，不是產品成本。 | **16.3% → 9.7%** (Company operating margin (FY2023 → FY2026)) | #bi |
 | AQ4 | Where do two years of news attention and company filings point?<br>兩年新聞熱度和公司公告，指向星巴克往哪裡走？ | Leadership changed first, then stores closed and restructured; falling attention means the plan is now routine execution, while workers and unions remain a steady pressure. <br>先換高層、再關店重組；熱度下降代表改革進入日常執行，員工與工會仍是持續的壓力。 | **People first → then stores** (Order of SEC 8-K filings) | #trends |
 
@@ -54,9 +54,9 @@ The 10-K does not formally define demographic segments. What we can confirm: the
 
 Scope: Scope: North America company-operated stores. Some 10-K descriptions are company-wide or global; this is noted in each block. / 範圍：北美自營門市。部分 10-K 描述為全公司或全球範圍，已在格內標明。
 
-- **Key Partners 關鍵夥伴** — North America company-operated stores rely on coffee producers, trading companies and exporters for green coffee, and on suppliers of dairy and plant-based milk, food, and paper and plastic products; the company also runs ten farmer support centers (global).  
-  北美自營門市依賴咖啡生產者、貿易商與出口商供應生豆，並向乳製品與植物奶、食品、紙杯與餐具等供應商採購；公司另設有 10 個農民支援中心（全球）。  
-  _來源事實 Source fact; [S_] FY2025 10-K, Item 1, Product Supply, pp.9–10_
+- **Key Partners 關鍵夥伴** — North America company-operated stores rely on coffee producers, trading companies and exporters for green coffee, and on suppliers of dairy and plant-based milk, food, and paper and plastic products (the annual report does not name individual suppliers). Coffee is sourced under the C.A.F.E. Practices ethical sourcing standard; the company runs 10 Farmer Support Centers worldwide, where agronomists help farmers at no cost whether or not they sell to Starbucks, plus its own research farm, Hacienda Alsacia in Costa Rica.  
+  北美自營門市依賴咖啡生產者、貿易商與出口商供應生豆，並向乳製品與植物奶、食品、紙杯與餐具等供應商採購（年報未公開個別供應商名稱）。咖啡採購依 C.A.F.E. Practices 道德採購標準；公司在全球設有 10 個農民支援中心，農學專家免費協助農民，不論對方是否賣豆給星巴克；另有自己的研究農場 Hacienda Alsacia（哥斯大黎加）。  
+  _來源事實 Source fact; [S_] FY2025 10-K, Item 1, Product Supply, pp.9–10; Starbucks Stories 2025 (Farmer Support Centers, Hacienda Alsacia); Starbucks press 2025-04-24 (C.A.F.E. Practices)_
 - **Key Activities 關鍵活動** — The company controls substantially all coffee purchasing, roasting, and distribution, and sells coffee, tea, beverages, and food through company-operated stores. Back to Starbucks actions include Green Apron Service, refining the Smart Queue system, completing more than 1,700 store uplifts across North America (restoring comfortable seating and the third place), and closing North America coffeehouses that did not meet its criteria.  
   公司自行控管咖啡的採購、烘焙與配送，並透過自營門市銷售咖啡、茶、飲品與餐點。Back to Starbucks 的做法包括 Green Apron 服務、改良 Smart Queue 排隊系統、完成超過 1,700 家北美門市改造（恢復舒適座位與「第三空間」），以及關閉未達標準的北美門市。  
   _來源事實 Source fact（公司說法 company statements）; [S_] FY2025 10-K, Item 1, pp.3, 9; [S_] Q4 FY2026 earnings call, pp.4–5_
@@ -64,19 +64,19 @@ Scope: Scope: North America company-operated stores. Some 10-K descriptions are 
   北美自營門市在 FY2025 年底有 11,018 家，FY2026 年底有 10,902 家；FY2026 年底美國約有 214,000 名員工在自營門市工作；Starbucks 商標被公司列為具重大重要性。公司說，美國自營門市已有超過 3,000 名門市教練（皆為內部晉升），近 90% 的北美自營門市已有每日配送。  
   _來源事實 Source fact（公司說法 company statements）; [S_] FY2025 10-K, Item 1, pp.5, 8, 11; [S_] FY2026 earnings release, store data table; [S_] Q4 FY2026 earnings call, p.4_
 - **Value Propositions 價值主張** — By the company's own description, the Starbucks Experience is built on the Green Apron Service Model, convenience, a seamless digital experience, and warm, welcoming stores that reflect their communities. On the call, the CEO described the brand promise as exceptional coffee, human connection, and a great customer experience in a true third place.  
-  公司自述，「星巴克體驗」建立在 Green Apron 服務模式、便利性、順暢的數位體驗，以及反映社區特色的溫暖歡迎門市上。執行長在電話會議中把品牌承諾描述為出色的咖啡、人與人的連結，以及在真正的第三空間裡的顧客體驗。  
+  公司自述，「星巴克體驗」建立在 Green Apron 服務模式、便利性、順暢的數位體驗，以及反映社區特色的溫暖歡迎門市上。執行長在財報說明會中把品牌承諾描述為出色的咖啡、人與人的連結，以及在真正的第三空間裡的顧客體驗。  
   _來源事實 Source fact（公司自述 company's own description）; [S_] FY2025 10-K, Item 1, p.7; [S_] Q4 FY2026 earnings call, p.4_
 - **Customer Relationships 顧客關係** — In the U.S. and Canada, customers who register a Starbucks Card are automatically enrolled in Starbucks Rewards and earn Stars. On the call, the company said the new Green, Gold, and Reserve tiers see members moving up as their visit frequency rises, and that 90-day active members reached a record 36 million (region not stated).  
-  在美國與加拿大，註冊 Starbucks Card 的顧客會自動加入 Starbucks Rewards 並累積星星。電話會議說，新的 Green、Gold、Reserve 等級讓會員因光顧頻率提高而升級，90 天內活躍會員創紀錄達 3,600 萬（原文未標明地區）。  
+  在美國與加拿大，註冊 Starbucks Card 的顧客會自動加入 Starbucks Rewards 並累積星星。財報說明會說，新的 Green、Gold、Reserve 等級讓會員因光顧頻率提高而升級，90 天內活躍會員創紀錄達 3,600 萬（原文未標明地區）。  
   _來源事實 Source fact; [S_] FY2025 10-K, Item 1, p.8; [S_] Q4 FY2026 earnings call, pp.4, 18_
 - **Channels 通路** — Customers buy in company-operated stores, and at certain locations can order ahead through Mobile Order and Pay in the Starbucks app. On the call, the company said roughly half of its customers use the drive-thru (region not stated), that U.S. delivery revenue more than tripled over five years, and that delivery will be integrated into the app starting in Q2.  
-  顧客在自營門市購買，部分門市也可透過 Starbucks App 的 Mobile Order and Pay 預先點餐。電話會議說約一半的顧客使用得來速（原文未標明地區）；美國外送營收五年內成長超過三倍，並預計從第二季起把外送整合進 Starbucks App。  
+  顧客在自營門市購買，部分門市也可透過 Starbucks App 的 Mobile Order and Pay 預先點餐。財報說明會說約一半的顧客使用得來速（原文未標明地區）；美國外送營收五年內成長超過三倍，並預計從第二季起把外送整合進 Starbucks App。  
   _來源事實 Source fact; [S_] FY2025 10-K, Item 1, p.8; [S_] Q4 FY2026 earnings call, pp.6–7_
 - **Customer Segments 目標客群** — The 10-K does not clearly define customer segments. On the call, the company said Q4 sales growth was broad-based across income levels, generations, and day parts, that Rewards members led transaction and sales growth, and that FY2027 marketing aims to bring in new and lapsed customers.  
-  10-K 沒有明確定義顧客區隔。電話會議說，第四季銷售成長橫跨不同收入族群、世代與時段，Rewards 會員是交易與銷售成長的主力，FY2027 的行銷要吸引新顧客與久未光顧的顧客。  
+  10-K 沒有明確定義顧客區隔。財報說明會說，第四季銷售成長橫跨不同收入族群、世代與時段，Rewards 會員是交易與銷售成長的主力，FY2027 的行銷要吸引新顧客與久未光顧的顧客。  
   _來源事實 Source fact（僅描述成長涵蓋範圍，不是正式的顧客分群 describes the breadth of growth, not a formal segmentation）; [S_] FY2025 10-K, Item 1, p.3; [S_] Q4 FY2026 earnings call, pp.4–5, 8_
-- **Cost Structure 成本結構** — The largest North America cost is coffeehouse operating expenses, whose share of North America revenue rose from 46.2% in FY2024 to 51.0% in FY2025 and 51.5% in FY2026; North America operating margin went 19.8% → 11.5% → 12.0%. The company attributes the Q4 FY2025 margin decline to restructuring costs, labor-hour investments, and inflation, and the Q4 FY2026 recovery to lower restructuring costs and sales leverage.  
-  北美最大的成本是門市營運費用，占北美營收由 FY2024 的 46.2% 升到 FY2025 的 51.0%、FY2026 的 51.5%；北美營業利益率 19.8% → 11.5% → 12.0%。公司說明 FY2025 第四季利潤率下降與重組成本、人力時數投入、通膨有關，FY2026 第四季回升來自重組成本降低與銷售槓桿。  
+- **Cost Structure 成本結構** — The largest North America cost is coffeehouse operating expenses, whose share of company-operated store revenue rose from 51.4% in FY2024 to 56.4% in FY2025 and stayed at 56.4% in FY2026; North America operating margin (whole segment, including licensed stores) went 19.8% → 11.5% → 12.0%. The company attributes the Q4 FY2025 margin decline to restructuring costs, labor-hour investments, and inflation, and the Q4 FY2026 recovery to lower restructuring costs and sales leverage.  
+  北美最大的成本是門市營運費用，占自營門市營收由 FY2024 的 51.4% 升到 FY2025 的 56.4%，FY2026 維持 56.4%；北美營業利益率（北美部門，含授權門市）19.8% → 11.5% → 12.0%。公司說明 FY2025 第四季利潤率下降與重組成本、人力時數投入、通膨有關，FY2026 第四季回升來自重組成本降低與銷售槓桿。  
   _計算 Calculation（含來源事實 including source facts）; [S_] FY2026 10-K, Note 17; [S_] FY2025 and FY2026 earnings releases_
 - **Revenue Streams 收入來源** — North America revenue is mostly company-operated stores: FY2026 North America revenue was $28,897.8 million (+5.6%), of which company-operated stores were $26,363.9 million (91.2%), and licensed-store revenue fell two years in a row (−6.3%, −1.8%). In Q4, North America comparable sales rose 7.9% (ticket +5.0%, transactions +2.7%); the CFO said sales transfer from closed stores added about 200 basis points to comparable sales (Q4, apparently U.S.).  
   北美收入以自營門市為主：FY2026 北美營收 $28,897.8 百萬美元（+5.6%），其中自營門市 $26,363.9 百萬美元，占 91.2%，授權門市營收連兩年下降（−6.3%、−1.8%）。第四季北美同店銷售 +7.9%（客單價 +5.0%、交易量 +2.7%）；財務長說關閉門市的銷售轉移約貢獻 200 個基點的同店銷售（第四季，應指美國）。  
@@ -231,8 +231,8 @@ In North America, running the stores is the biggest cost (51.5%), then product a
 - **事實 Fact** North America product and distribution costs were 28.7% of revenue in FY2026, up from 27.9%. [E076] [E077]
   - 北美產品與配送成本占營收 28.7%（FY2026），高於前一年的 27.9%。
   - BMC: Cost Structure 成本結構
-- **事實 Fact** North America coffeehouse operating expenses were the largest cost at 51.5% of revenue in FY2026 (51.0% in FY2025). [E077]
-  - 北美門市營運費用是最大成本，占營收 51.5%（FY2026；FY2025 為 51.0%）。
+- **事實 Fact** North America coffeehouse operating expenses were the largest cost at 51.5% of North America revenue in FY2026 (51.0% in FY2025). [E077]
+  - 北美門市營運費用是最大成本，占北美營收 51.5%（FY2026；FY2025 為 51.0%）。
   - BMC: Cost Structure 成本結構
 
 The 10-K names no competitors; rival facts come from their own filings or official releases. Rivals report calendar quarters while Starbucks' fiscal year ends in September, so we do not compare them directly. / 10-K 沒有點名競爭者；下列對手資料來自各自的財報或官方新聞。對手為日曆季度，星巴克為 9 月結束的會計年度，不做直接比較。
@@ -264,12 +264,12 @@ Colors show the update type, not good/bad: red = major event, yellow = specific 
 
 | KPI | Value | Period | Color | Note |
 |---|---|---|---|---|
-| NA operating margin / 北美營業利益率 | 19.8% → 11.5% → 12.0% | FY2024–FY2026 | red | Big drop, small recovery; linked to Back to Starbucks restructuring |
-| Coffeehouse opex / NA revenue / 門市營運費用占營收 | 46.2% → 51.0% → 51.5% | FY2024–FY2026 | yellow | Specific change in cost structure |
-| NA revenue / 北美營收 | $28,897.8M (+5.6%) | FY2026 | green | Growth calculated (10-K says ~6%); company stores 91.2% |
-| NA company-operated stores / 北美自營門市數 | 11,018 → 10,902 | FY2026 | yellow | Specific operational change from closures |
-| Margin bridge / 利益率拆解 | +0.4 pp | FY2025→FY2026 | yellow | Calculated from ratios, not an official table |
-| Restructuring & impairments / NA revenue / 重組與減損占營收 | 2.4% → 1.7% | FY2025–FY2026 | yellow | Specific cost change |
+| North America operating margin / 北美營業利益率 | 19.8% → 11.5% → 12.0% | FY2024–FY2026 | red | Big drop, small recovery; linked to Back to Starbucks restructuring |
+| Coffeehouse opex / North America revenue / 門市營運費用占北美營收 | 46.2% → 51.0% → 51.5% | FY2024–FY2026 | yellow | Specific change in cost structure |
+| North America revenue / 北美營收 | $28,897.8M (+5.6%) | FY2026 | green | Growth calculated (10-K says ~6%); company stores 91.2% |
+| North American company-operated stores / 北美自營門市數 | 11,018 → 10,902 | FY2026 | red | Store closures confirmed by the annual report |
+| Margin bridge / 利益率拆解 | +0.4 pp | FY2025→FY2026 | yellow | Calculated from unrounded ratios, not an official table |
+| Restructuring & impairments / North America revenue / 重組與減損占營收 | 2.4% → 1.7% | FY2025–FY2026 | yellow | Specific cost change |
 
 ### 7.2 Company-wide five-year trend (SEC XBRL; Calc)
 
@@ -303,15 +303,15 @@ Check: revenue − operating expenses + equity-investee income (+ FY2023 asset-s
 | Licensed stores / 授權門市 | 4,505.1 (12.5%) | 4,350.4 (11.7%) | 4,615.8 (12.2%) |
 | Other / 其他 | 1,905.2 (5.3%) | 2,089.2 (5.6%) | 2,354.6 (6.2%) |
 
-**North America revenue by type (% of NA revenue) / 北美收入類型（占北美營收）** — source [S7] [S8]
+**North America revenue by type (% of total) / 北美收入類型（占北美營收）** — source [S7] [S8]
 
 | Item | FY2024 | FY2025 | FY2026 |
 |---|---|---|---|
-| NA company-operated / 北美自營門市 | 24,258.7 (89.8%) | 24,793.0 (90.6%) | 26,363.9 (91.2%) |
-| NA licensed / 北美授權門市 | 2,747.4 (10.2%) | 2,575.6 (9.4%) | 2,529.1 (8.8%) |
-| NA other / 北美其他 | 3.4 (0.0%) | 4.5 (0.0%) | 4.8 (0.0%) |
+| North America company-operated / 北美自營門市 | 24,258.7 (89.8%) | 24,793.0 (90.6%) | 26,363.9 (91.2%) |
+| North America licensed / 北美授權門市 | 2,747.4 (10.2%) | 2,575.6 (9.4%) | 2,529.1 (8.8%) |
+| North America other / 北美其他 | 3.4 (0.0%) | 4.5 (0.0%) | 4.8 (0.0%) |
 
-**North America costs (% of NA revenue) / 北美各項成本（占北美營收）** — source [S1] Note 17（C 核對 checked by C；A 驗算加總 sums verified by A）
+**North America costs (% of revenue) / 北美各項成本（占北美營收）** — source [S1] Note 17（C 核對 checked by C；A 驗算加總 sums verified by A）
 
 | Item | FY2024 | FY2025 | FY2026 |
 |---|---|---|---|
@@ -326,8 +326,8 @@ North America segment (10-K Note 17): operating_income FY2024 $5,355.3M; operati
 
 ## 8. Business insight & recommendations 洞察與建議
 
-- **事實 Fact** North America comparable store sales grew 8.1% in Q3 FY2026 (transactions +4.5%, ticket +3.5%). [E062]
-  - FY2026 第三季北美同店銷售成長 8.1%（來客 +4.5%、客單價 +3.5%）。
+- **事實 Fact** North America comparable store sales grew 6.6% in FY2026 (transactions +3.6%, ticket +3.0%), after a 2% decline in FY2025. [E091]
+  - FY2026 全年北美同店銷售成長 6.6%（來客 +3.6%、客單價 +3.0%），FY2025 為衰退 2%。
   - BMC: Value Propositions 價值主張, Customer Segments 目標客群
 - **事實 Fact** FY2026 North America operating margin rose 50 bps to 12.0%: sales leverage (~290 bps) partly offset by Back to Starbucks labor investment (~180 bps). [E091]
   - FY2026 北美營業利益率上升 50 個基點至 12.0%：營收槓桿（約 290 bps）被 Back to Starbucks 的人力投資（約 180 bps）部分抵銷。
@@ -337,7 +337,7 @@ North America segment (10-K Note 17): operating_income FY2024 $5,355.3M; operati
   - BMC: Cost Structure 成本結構, Revenue Streams 收入來源
 
 Recommendations:
-1. Track quarterly NA margin and labor cost to see whether revenue starts to cover the service investment. / 追蹤每季北美利益率與人力成本，確認服務投資是否開始被營收抵銷。
+1. Track quarterly North America margin and labor cost to see whether revenue starts to cover the service investment. / 追蹤每季北美利益率與人力成本，確認服務投資是否開始被營收抵銷。
 2. Keep monitoring 8-K closure and restructuring filings and their effect on revenue. / 持續監測 8-K 的關店與重組公告，評估門市數下降對營收的影響。
 3. Dutch Bros is growing fast; add same-period rival comparisons next period. / Dutch Bros 成長快速，下一期加入同一期間的對手比較。
 
@@ -357,7 +357,7 @@ GDELT quarterly coverage (columns: quarter, tag, articles, all_gdelt_articles, s
 | 2026Q3 | all | 3621 | 10726849 | 33.76 |
 | 2026Q4 | all | 707 | 1978960 | 35.73 |
 
-Headline-topic quarters not yet available (GDELT rate limits): 2026Q1, 2026Q2, 2026Q3, 2026Q4
+Headline-topic quarters not yet available (GDELT rate limits): 2026Q4
 
 SEC 8-K filings by quarter and item-code topic (30 filings):
 
@@ -380,7 +380,7 @@ Takeaways (from the site, checked by A):
 - Products & menu is consistently the largest headline topic (Value Propositions).
 - Limits: news volume is media attention, not performance; topic tags are keyword rules.
 
-Latest daily brief (2026-12-07 05:41 UTC, AI-generated, not reviewed by a person): stance **unrelated** — The provided headlines focus on dividend yields, labor union activities, local signage permits, and seasonal product launches in the UK. None of these reports address North American comparable sales growth or operating margins, making them irrelevant to the stated conclusion.
+Latest daily brief (2026-12-14 11:05 UTC, AI-generated, not reviewed by a person): stance **mixed** — While Starbucks is actively revamping store operations and delivery strategies to improve the North America customer experience, ongoing unionization efforts and operational shifts suggest that achieving margin recovery remains a complex, multi-year challenge.
 
 ## 10. Evidence index 證據清單
 
@@ -423,7 +423,6 @@ Latest daily brief (2026-12-07 05:41 UTC, AI-generated, not reviewed by a person
 | E055 | Starbucks FY2026 Form 10-K | 2026-11 | [link](https://www.sec.gov/Archives/edgar/data/829224/000082922426000162/sbux-20260927.htm) | In the U.S., the California Consumer Privacy Act (CCPA) and numerous other state privacy laws impose disclosure obligations and grant consumers rights over their personal data. Some such laws include  |
 | E056 | Starbucks FY2026 Form 10-K | 2026-11 | [link](https://www.sec.gov/Archives/edgar/data/829224/000082922426000162/sbux-20260927.htm) | Overall, the regulatory environment is growing more complex due to evolving laws, market expansion, and jurisdictional conflicts. Due to evolving technologies, such as artificial intelligence technolo |
 | E057 | Starbucks FY2026 Form 10-K | 2026-11 | [link](https://www.sec.gov/Archives/edgar/data/829224/000082922426000162/sbux-20260927.htm) | The Starbucks Rewards loyalty program is designed to increase the frequency of coffeehouse visits by cardholders and is available in most of our markets. In nearly all markets, including the U.S. and  |
-| E062 | Q3 FY2026 results release (8-K Ex.99.1) | 2026-07-29 | [link](https://www.sec.gov/Archives/edgar/data/829224/000082922426000129/sbux-06282026xearningsrele.htm) | Net revenues for the North America segment increased 7% over Q3 FY25 to $7.4 billion in Q3 FY26, primarily driven by an increase in company-operated store revenue due to an 8.1% increase in comparable |
 | E065 | Starbucks FY2026 Form 10-K | 2026-11 | [link](https://www.sec.gov/Archives/edgar/data/829224/000082922426000162/sbux-20260927.htm) | Table of Contents competition in all channels and markets and do not hold leadership positions in every segment. In the U.S., large quick-service competitors offering coffee, tea, and other competitiv |
 | E066 | Starbucks FY2026 Form 10-K | 2026-11 | [link](https://www.sec.gov/Archives/edgar/data/829224/000082922426000162/sbux-20260927.htm) | Throughout this MD&A, we commonly discuss the following key operating metrics, which we believe are useful to investors because management uses these metrics to assess the growth of our business and t |
 | E068 | Q4 & FY2025 results release (8-K Ex.99.1) | 2025-10-29 | [link](https://www.sec.gov/Archives/edgar/data/829224/000082922425000074/sbux-09282025xexhibit991.htm) | Operating income decreased to $308.5 million in Q4 FY25 compared to $1.3 billion in Q4 FY24. Operating margin of 4.5% contracted from 18.7% in the prior year, primarily due to restructuring costs asso |
@@ -441,7 +440,7 @@ Latest daily brief (2026-12-07 05:41 UTC, AI-generated, not reviewed by a person
 
 - Pipeline: collect (SEC EDGAR, GDELT) → evidence store (E###) → AI draft (Gemini, playbook `agent/ANALYSIS_PLAYBOOK.md`) → code checks (IDs, links, numbers) → team review (handoff files) → publish.
 - Daily brief: GitHub Actions every morning (07:17 Taiwan time, backup 13:17; `agent/daily_update.py`), North American sources only; live button on the site uses keyword rules only.
-- Team: A Tina (IB3): Agent, integration, website, deployment; B Devina (IBS3): KPI dashboard, PESTEL Economic; C KuanYu (IPCM4): Value chain & competition, PESTEL Political & Legal; D Ann (IPCM3): Target audience & persona, BMC, PESTEL Social; E Tony (IPCM2): Business insight, PESTEL Tech & Environmental, site testing
+- Team: A Tina (IBS3): Agent, integration, website, deployment; B Devina (IBS3): KPI dashboard, PESTEL Economic; C KuanYu (IPCM4): Value chain & competition, PESTEL Political & Legal; D Ann (IPCM3): Target audience & persona, BMC, PESTEL Social; E Tony (IPCM2): Business insight, PESTEL Tech & Environmental, site testing
 
 | Version | Date | Change |
 |---|---|---|
