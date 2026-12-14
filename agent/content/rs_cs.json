@@ -1,5 +1,5 @@
 {
-  "_note": "RS/CS tables for the SPA, from C (RS_CS_analysis.md) and A (RS_data_for_C.md). All sums verified: segments = total, types = total, NA types = NA revenue, NA revenue − NA costs = NA operating income.",
+  "_note": "RS/CS tables for the SPA, from C (RS_CS_analysis.md) and A (RS_data_for_C.md). All sums verified: segments = total, types = total, North America types = North America revenue, North America revenue − North America costs = North America operating income.",
   "years": [
     "FY2024",
     "FY2025",
@@ -125,13 +125,13 @@
     {
       "title": {
         "zh": "北美收入類型（占北美營收）",
-        "en": "North America revenue by type (% of NA revenue)"
+        "en": "North America revenue by type (% of total)"
       },
       "src": "[S7] [S8]",
       "rows": [
         {
           "zh": "北美自營門市",
-          "en": "NA company-operated",
+          "en": "North America company-operated",
           "values": [
             24258.7,
             24793.0,
@@ -145,7 +145,7 @@
         },
         {
           "zh": "北美授權門市",
-          "en": "NA licensed",
+          "en": "North America licensed",
           "values": [
             2747.4,
             2575.6,
@@ -159,7 +159,7 @@
         },
         {
           "zh": "北美其他",
-          "en": "NA other",
+          "en": "North America other",
           "values": [
             3.4,
             4.5,
@@ -178,7 +178,7 @@
     {
       "title": {
         "zh": "北美各項成本（占北美營收）",
-        "en": "North America costs (% of NA revenue)"
+        "en": "North America costs (% of revenue)"
       },
       "src": "[S1] Note 17（C 核對 checked by C；A 驗算加總 sums verified by A）",
       "rows": [

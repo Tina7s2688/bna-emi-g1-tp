@@ -761,7 +761,7 @@
    "id": 1,
    "color": "red",
    "zh": "北美營業利益率",
-   "en": "NA operating margin",
+   "en": "North America operating margin",
    "value": "19.8% → 11.5% → 12.0%",
    "period": "FY2024–FY2026",
    "note": {
@@ -773,7 +773,7 @@
    "id": 2,
    "color": "yellow",
    "zh": "門市營運費用占營收",
-   "en": "Coffeehouse opex / NA revenue",
+   "en": "Coffeehouse opex / North America revenue",
    "value": "46.2% → 51.0% → 51.5%",
    "period": "FY2024–FY2026",
    "note": {
@@ -785,7 +785,7 @@
    "id": 3,
    "color": "green",
    "zh": "北美營收",
-   "en": "NA revenue",
+   "en": "North America revenue",
    "value": "$28,897.8M (+5.6%)",
    "period": "FY2026",
    "note": {
@@ -797,7 +797,7 @@
    "id": 4,
    "color": "yellow",
    "zh": "北美自營門市數",
-   "en": "NA company-operated stores",
+   "en": "North American company-operated stores",
    "value": "11,018 → 10,902",
    "period": "FY2026",
    "note": {
@@ -821,7 +821,7 @@
    "id": 6,
    "color": "yellow",
    "zh": "重組與減損占營收",
-   "en": "Restructuring & impairments / NA revenue",
+   "en": "Restructuring & impairments / North America revenue",
    "value": "2.4% → 1.7%",
    "period": "FY2025–FY2026",
    "note": {
@@ -876,7 +876,7 @@
   "recs": [
    {
     "zh": "追蹤每季北美利益率與人力成本，確認服務投資是否開始被營收抵銷。",
-    "en": "Track quarterly NA margin and labor cost to see whether revenue starts to cover the service investment."
+    "en": "Track quarterly North America margin and labor cost to see whether revenue starts to cover the service investment."
    },
    {
     "zh": "持續監測 8-K 的關店與重組公告，評估門市數下降對營收的影響。",
@@ -1055,7 +1055,7 @@
    "f_zh": "（今年 − 去年）÷ 去年 × 100%",
    "f_en": "(This year − last year) ÷ last year × 100%",
    "x_zh": "北美營收 FY2026：（$28,897.8M − $27,373.1M）÷ $27,373.1M ＝ +5.6%",
-   "x_en": "NA revenue FY2026: ($28,897.8M − $27,373.1M) ÷ $27,373.1M = +5.6%"
+   "x_en": "North America revenue FY2026: ($28,897.8M − $27,373.1M) ÷ $27,373.1M = +5.6%"
   },
   {
    "zh": "來客數（交易數）",
@@ -1066,7 +1066,7 @@
    "f_zh": "（今年交易數 − 去年）÷ 去年 × 100%",
    "f_en": "(This year’s transactions − last year’s) ÷ last year’s × 100%",
    "x_zh": "北美同店來客數：FY2025 −4% → FY2026 +3.6%",
-   "x_en": "NA comparable transactions: FY2025 −4% → FY2026 +3.6%"
+   "x_en": "North America comparable transactions: FY2025 −4% → FY2026 +3.6%"
   },
   {
    "zh": "客單價",
@@ -1077,7 +1077,7 @@
    "f_zh": "營收 ÷ 交易數",
    "f_en": "Revenue ÷ transactions",
    "x_zh": "北美同店客單價 FY2026：+3.0%",
-   "x_en": "NA comparable average ticket FY2026: +3.0%"
+   "x_en": "North America comparable average ticket FY2026: +3.0%"
   },
   {
    "zh": "門市營運費用占比",
@@ -1086,7 +1086,7 @@
    "d_en": "Daily cost of running stores (wages, rent and so on) as a share of revenue.",
    "c": "fin",
    "f_zh": "門市營運費用 ÷ 北美營收 × 100%",
-   "f_en": "Store operating expenses ÷ NA revenue × 100%",
+   "f_en": "Store operating expenses ÷ North America revenue × 100%",
    "x_zh": "北美 FY2026：$14,878.9M ÷ $28,897.8M ＝ 51.5%",
    "x_en": "North America FY2026: $14,878.9M ÷ $28,897.8M = 51.5%"
   },
