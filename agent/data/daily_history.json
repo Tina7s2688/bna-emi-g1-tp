@@ -76,5 +76,16 @@
   "source": "Google News RSS",
   "done": "2026-12-14 11:05 UTC",
   "by": "manual"
+ },
+ {
+  "date": "2026-12-15",
+  "n": 30,
+  "stance": "mixed",
+  "summary_en": "Recent developments show Starbucks is actively refining its North America operations through strategic leadership appointments, store renovations, and digital integration. While these initiatives aim to improve customer experience and long-term efficiency, the impact on recovering operating margins remains uncertain.",
+  "summary_zh": "近期發展顯示星巴克正透過高層任命、門市翻新與數位整合積極優化北美營運。儘管這些舉措旨在改善顧客體驗與長期效率，但對恢復營業利益率的影響仍不明朗。",
+  "top": "strategy",
+  "source": "Google News RSS",
+  "done": "2026-12-14 22:36 UTC",
+  "by": "backup"
  }
 ]
