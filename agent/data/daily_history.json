@@ -87,5 +87,16 @@
   "source": "Google News RSS",
   "done": "2026-12-14 22:36 UTC",
   "by": "backup"
+ },
+ {
+  "date": "2026-12-16",
+  "n": 30,
+  "stance": "mixed",
+  "summary_en": "Recent headlines highlight ongoing operational shifts and strategic investments in North America, including leadership changes and labor relations. While marketing initiatives and store developments suggest continued engagement, the lack of progress on union contracts and margin pressures indicate that the turnaround remains complex and incomplete.",
+  "summary_zh": "近期新聞凸顯了北美市場持續的營運調整與策略投資，包括領導層變動與勞資關係。儘管行銷活動與門市擴張顯示消費者參與度，但工會合約進展停滯與利潤壓力顯示轉型過程仍充滿挑戰且尚未完成。",
+  "top": "strategy",
+  "source": "Google News RSS",
+  "done": "2026-12-15 16:54 UTC",
+  "by": "main"
  }
 ]
