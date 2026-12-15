@@ -44,11 +44,11 @@ SECTIONS = {  # id: (owner, title, task)
 # Verified figures (checked against the 10-K by check_10k.py / A) usable as citations K01.. in the insight section.
 KPI_FACTS = {
     "K01": "North America operating margin was 19.8% in FY2024, 11.5% in FY2025 and 12.0% in FY2026 (10-K Note 17).",
-    "K02": "North America coffeehouse (store) operating expenses were 46.2% of NA revenue in FY2024, 51.0% in FY2025 and 51.5% in FY2026 (10-K Note 17).",
-    "K03": "North America revenue was $28,897.8 million in FY2026, up 5.6%; company-operated stores were 91.2% of NA revenue (10-K Note 17).",
+    "K02": "North America coffeehouse (store) operating expenses were 46.2% of North America revenue in FY2024, 51.0% in FY2025 and 51.5% in FY2026 (10-K Note 17).",
+    "K03": "North America revenue was $28,897.8 million in FY2026, up 5.6%; company-operated stores were 91.2% of North America revenue (10-K Note 17).",
     "K04": "North America company-operated stores fell from 11,018 to 10,902 during FY2026 (10-K).",
-    "K05": "From FY2025 to FY2026, as a share of NA revenue: restructuring and impairments -0.7 pp, G&A -0.5 pp, D&A -0.2 pp, other operating expenses -0.2 pp, product and distribution costs +0.8 pp, coffeehouse operating expenses +0.4 pp (calculated from 10-K Note 17).",
-    "K06": "North America restructuring and impairments were 2.4% of NA revenue in FY2025 and 1.7% in FY2026 (10-K Note 17).",
+    "K05": "From FY2025 to FY2026, as a share of North America revenue: restructuring and impairments -0.7 pp, G&A -0.5 pp, D&A -0.2 pp, other operating expenses -0.2 pp, product and distribution costs +0.8 pp, coffeehouse operating expenses +0.4 pp (calculated from 10-K Note 17).",
+    "K06": "North America restructuring and impairments were 2.4% of North America revenue in FY2025 and 1.7% in FY2026 (10-K Note 17).",
 }
 
 SCHEMA = {

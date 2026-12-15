@@ -21,12 +21,12 @@
   },
   {
    "role": "C",
-   "difficulty_zh": "",
-   "difficulty_en": "",
-   "ai_zh": "",
-   "ai_en": "",
-   "learned_zh": "",
-   "learned_en": ""
+   "difficulty_zh": "星巴克年報沒列出競爭對手，而且對手按日曆季、星巴克按會計年度報告，數字難以直接比較。我改從 Dutch Bros 等對手自己的 SEC 財報取數字，標明期間，再做成比較表。",
+   "difficulty_en": "Starbucks' annual report does not name its competitors, and rivals report by calendar quarter while Starbucks uses a fiscal year, so the numbers are hard to compare directly. I took figures from the rivals' own SEC filings, such as Dutch Bros, labeled each period, and built a comparison table.",
+   "ai_zh": "我用 AI 幫忙讀 10-K 和寫草稿，數字一律回到原文核對。AI 寫到「依賴國際供應商使公司容易受到衝擊」，但原文並沒有這個說法，我改回 10-K 的實際措辭並附上來源。",
+   "ai_en": "I used AI to help read the 10-K and write drafts, and checked every number against the original. The AI wrote that relying on international suppliers made the company vulnerable to shocks, but the filing does not say this. I changed it back to the 10-K's actual wording and added the source.",
+   "learned_zh": "我學到用數字前要先確認範圍和期間。例如拿全公司的數字來解釋北美利潤率，兩者範圍並不相同，後來改用北美營業利益率 11.5% → 12.0%。",
+   "learned_en": "I learned to check the scope and period before using a number. For example, company-wide figures cannot explain the North America margin because the scopes differ, so we switched to the North America operating margin, 11.5% → 12.0%."
   },
   {
    "role": "D",
