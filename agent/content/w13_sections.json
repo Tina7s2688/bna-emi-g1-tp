@@ -893,7 +893,6 @@
    "role": "A",
    "zh_name": "林庭伃",
    "nick": "Tina",
-   "id": "113212016",
    "dept": "IBS3",
    "work": {
     "zh": "Agent、整合、網站、部署",
@@ -904,7 +903,6 @@
    "role": "B",
    "zh_name": "徐美珠",
    "nick": "Devina",
-   "id": "115112404",
    "dept": "IBS3",
    "work": {
     "zh": "KPI 儀表板、PESTEL 經濟",
@@ -915,7 +913,6 @@
    "role": "C",
    "zh_name": "林冠宇",
    "nick": "KuanYu",
-   "id": "112251042",
    "dept": "IPCM4",
    "work": {
     "zh": "價值鏈與競爭、PESTEL 政治與法律",
@@ -926,7 +923,6 @@
    "role": "D",
    "zh_name": "謝豐安",
    "nick": "Ann",
-   "id": "113251002",
    "dept": "IPCM3",
    "work": {
     "zh": "目標客群與人物誌、BMC、PESTEL 社會",
@@ -937,7 +933,6 @@
    "role": "E",
    "zh_name": "黃昱勛",
    "nick": "Tony",
-   "id": "114251017",
    "dept": "IPCM2",
    "work": {
     "zh": "商業洞察、PESTEL 科技與環境、網站測試",
