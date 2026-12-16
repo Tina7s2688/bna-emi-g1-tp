@@ -946,8 +946,8 @@
   }
  ],
  "collab": {
-  "zh": "Agent 先抓資料、建證據庫並由 AI 起草；每位組員用自己的 AI 工具對照原文檢查負責段落，以統一格式的交接檔（handoff）在群組回報；A 合併後發布。4 份交接檔共修正 20 多處 AI 原稿，例如把推論改標為推論、補上北美範圍與來源連結。",
-  "en": "The Agent collects data, builds the evidence store and drafts with AI. Each member checks their sections against the sources with their own AI tool and posts a handoff file in a fixed format to the group chat; A merges and publishes. The four handoffs corrected 20+ AI statements, e.g. relabeling inferences and adding North America scope and source links."
+  "zh": "Agent 先抓資料、建證據庫並由 AI 起草；每位組員用自己的 AI 工具對照原文檢查負責段落，以統一格式的交接檔（handoff）在群組回報；由 Tina 合併後發布。4 份交接檔共修正 20 多處 AI 原稿，例如把推論改標為推論、補上北美範圍與來源連結。",
+  "en": "The Agent collects data, builds the evidence store and drafts with AI. Each member checks their sections against the sources with their own AI tool and posts a handoff file in a fixed format to the group chat; Tina merges and publishes. The four handoffs corrected 20+ AI statements, e.g. relabeling inferences and adding North America scope and source links."
  },
  "glossary": [
   {
