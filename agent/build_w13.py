@@ -101,12 +101,13 @@ PAGE = r"""<!doctype html>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="light dark"><style>:root{color-scheme:light}:root[data-theme="dark"]{color-scheme:dark}@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark}}</style>
 <title>Daily Grind · Starbucks</title><link rel="icon" href="data:image/svg+xml,%3Csvg%20viewBox%3D%220%200%20200%20200%22%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%3E%3Ccircle%20cx%3D%2286%22%20cy%3D%2286%22%20r%3D%2256%22%20fill%3D%22%23f6efe2%22%20stroke%3D%22%231e3932%22%20stroke-width%3D%2216%22/%3E%3Cpath%20d%3D%22M128%20128l40%2040%22%20stroke%3D%22%231e3932%22%20stroke-width%3D%2224%22%20stroke-linecap%3D%22round%22/%3E%3Cg%20transform%3D%22rotate%2825%2086%2086%29%22%3E%3Cellipse%20cx%3D%2286%22%20cy%3D%2286%22%20rx%3D%2226%22%20ry%3D%2236%22%20fill%3D%22%236b3f22%22/%3E%3Cpath%20d%3D%22M86%2052c-9%2011%209%2020%200%2034s9%2022%200%2034%22%20fill%3D%22none%22%20stroke%3D%22%23f6efe2%22%20stroke-width%3D%226%22%20stroke-linecap%3D%22round%22/%3E%3C/g%3E%3C/svg%3E">
 <meta name="description" content="BNA G1 Daily Grind — Starbucks North America: PESTEL, BMC, value chain, KPIs and two-year news trends.">
-<!-- Link preview card (LINE, Discord, Facebook, Teams …). The image is media/share_card.png, 1200×630, with no figures so it never goes out of date. -->
+<!-- Link preview card (LINE, Discord, Facebook, Teams …). The image is media/share_card.png, 1200×630, with no figures so it never goes out of date.
+     Keep the words inside the middle 630×630 (LINE desktop crops a centered square). After replacing the image, raise ?v= so apps fetch the new one. -->
 <meta property="og:type" content="website"><meta property="og:site_name" content="Daily Grind">
 <meta property="og:title" content="Daily Grind｜每天讀懂北美的星巴克">
 <meta property="og:description" content="Daily Grind 是一個 AI Agent：每天讀北美星巴克的新聞、對照財報，整理成看得懂的商業分析。每個數字旁邊都標出來源。">
 <meta property="og:url" content="https://tina7s2688.github.io/bna-emi-g1-tp/">
-<meta property="og:image" content="https://tina7s2688.github.io/bna-emi-g1-tp/media/share_card.png"><meta property="og:image:type" content="image/png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image" content="https://tina7s2688.github.io/bna-emi-g1-tp/media/share_card.png?v=2"><meta property="og:image:type" content="image/png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Daily Grind：每天讀懂北美的星巴克">
 <meta property="og:locale" content="zh_TW"><meta property="og:locale:alternate" content="en_US">
 <meta name="twitter:card" content="summary_large_image">
