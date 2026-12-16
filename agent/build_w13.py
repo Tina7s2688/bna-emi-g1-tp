@@ -167,6 +167,10 @@ dl.gl{display:grid;grid-template-columns:minmax(0,220px) minmax(0,1fr);gap:6px 1
 .who{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:10px 0}.who>div{border:1px solid var(--line);border-radius:10px;padding:10px;font-size:14px;min-width:0}.who b{display:block}
 .skip{position:absolute;left:-999px}.skip:focus{left:10px;top:10px;z-index:9;background:var(--card);padding:8px}
 @media(max-width:820px){.kpis,.sides,.rivals,.sig,.who{grid-template-columns:minmax(0,1fr)}.persona{grid-template-columns:minmax(0,1fr)}dl.gl{grid-template-columns:minmax(0,1fr)}dl.gl dd{margin-bottom:8px}}
+/* Chart text stays readable at any width, also inside an iframe: sized by the chart's own width, not the screen. Two charts side by side only if each gets 520px; a chart narrower than 520px scrolls sideways with larger text; a wide chart stops at 760px. */
+.chart-grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,520px),1fr))}
+.svgx{container-type:inline-size;max-width:760px;margin:0 auto;overflow-x:auto}.svgx svg{overflow:visible}
+@container (max-width:519px){.svgx svg{min-width:520px;max-width:none!important;margin-left:10px}.svgx svg text{font-size:14px}}
 
 header{background:#1e3932!important;border-bottom:0!important;color:#fff}
 header .bar{max-width:none!important}
@@ -460,6 +464,7 @@ const GC={fin:['財務','Financial'],biz:['商業分析','Business'],data:['資�
 out+=sec('glossary','名詞解釋','Glossary',`<div class="gtool"><input id="gq" type="search" placeholder="🔍 利益率 / margin" aria-label="Search terms 搜尋名詞"><span class="tabs" id="gcat"><button type="button" data-c="" aria-pressed="true">${L('全部','All')}</button>${Object.entries(GC).map(([k,v])=>`<button type="button" data-c="${k}" aria-pressed="false">${L(...v)}</button>`).join('')}</span></div><div class="glc">${[...S.glossary].sort((a,b)=>(b.c==='fin')-(a.c==='fin')).map(g=>`<div class="gcard" data-c="${g.c||''}" data-q="${esc([g.zh,g.en,g.d_zh,g.d_en].join(' ').toLowerCase())}"><b>${L(g.zh,g.en)}</b><p>${L(g.d_zh,g.d_en)}</p>${g.f_zh?`<p class="gf"><span class="small">${L('公式','Formula')}</span><br>${L(g.f_zh,g.f_en)}</p><p class="small">${L('例','Example')}：${L(g.x_zh,g.x_en)}${cite(/FY2025 −4%/.test(g.x_zh)?['E070','E091']:['E091'])}</p>`:''}</div>`).join('')}</div><p class="muted" id="gnone" hidden>${L('找不到這個名詞。','No matching term.')}</p>`,{zh:'名詞解釋。可以搜尋或分類，財務名詞附公式和星巴克的實際數字。',en:'Glossary. Search or filter the terms. Financial terms come with a formula and real Starbucks numbers.'});
 out=out.replace('<!--BMC-->',bmcHtml).replace('<!--HIST-->',trendsHtml+tlHtml);{const i=NAV.findIndex(n=>n[0]==='bmc');NAV.unshift(...NAV.splice(i,1));}
 document.getElementById('app').innerHTML=out;
+document.querySelectorAll('.chart svg[role="img"]').forEach(s=>{const w=document.createElement('div');w.className='svgx';s.before(w);w.appendChild(s)});
 const PAGES=[['overview','01','總覽','Overview','每天讀懂北美的星巴克','Your daily read on Starbucks in North America',['hero','summary','keynum','sd','insight','week','aq','conclusion']],
 ['environment','02','外部環境','External environment','北美星巴克面對哪些外部壓力？','What outside pressures does Starbucks North America face?',['pestel']],
 ['competition','03','競爭分析','Competition','星巴克的競爭對手有哪些？','Who does Starbucks compete with?',['comp']],
