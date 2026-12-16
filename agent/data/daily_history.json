@@ -98,5 +98,16 @@
   "source": "Google News RSS",
   "done": "2026-12-15 16:54 UTC",
   "by": "main"
+ },
+ {
+  "date": "2026-12-17",
+  "n": 30,
+  "stance": "supports",
+  "summary_en": "Recent headlines support the 'Back to Starbucks' turnaround, highlighting CEO Brian Niccol's shift toward a growth-oriented strategy. While operational challenges like union negotiations persist, new technological integrations and menu innovations suggest a focus on long-term recovery for North America stores.",
+  "summary_zh": "近期新聞支持星巴克的「回歸星巴克」轉型計畫，強調執行長 Brian Niccol 已將重心轉向成長策略。儘管工會談判等營運挑戰依然存在，但新技術整合與菜單創新顯示出北美門市長期復甦的潛力。",
+  "top": "strategy",
+  "source": "Google News RSS",
+  "done": "2026-12-16 18:59 UTC",
+  "by": "backup"
  }
 ]
