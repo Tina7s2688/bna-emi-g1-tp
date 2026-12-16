@@ -629,6 +629,506 @@ pickRiv(0);
 {const tw=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT),ns=[];let n;while(n=tw.nextNode()){if(/10-K|8-K/.test(n.nodeValue)&&!n.parentElement.closest('script,style,code'))ns.push(n)}
 for(const n of ns){const p=n.parentElement;if(p.closest('.zh'))n.nodeValue=PZ(n.nodeValue);else if(p.closest('.en'))n.nodeValue=PE(n.nodeValue);else{const s=document.createElement('span');s.innerHTML=`<span class="zh">${esc(PZ(n.nodeValue))}</span><span class="en">${esc(PE(n.nodeValue))}</span>`;n.replaceWith(s)}}
 document.querySelectorAll('[title]').forEach(e=>{if(/10-K|8-K/.test(e.title))e.title=document.documentElement.lang.startsWith('zh')?PZ(e.title):PE(e.title)})}
+</script>
+<style>#dgq{--q-edge:transparent;--q-ink:#1f2a26;--q-muted:#5f6d67;--q-bg:#ffffff;--q-card:#f4f7f5;--q-line:#e1e8e4;--q-head:#1e3932;--q-accent:#00704a;--q-soft:#e8f1ec;position:fixed;right:20px;bottom:20px;z-index:60;font:inherit}
+:root[data-theme="dark"] #dgq{--q-ink:#eef3f0;--q-muted:#b3c2bb;--q-bg:#202b27;--q-card:#2a3833;--q-line:#3d4f48;--q-head:#24594a;--q-accent:#86dcb4;--q-soft:#2f453c;--q-edge:rgba(134,220,180,.55)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]) #dgq{--q-ink:#eef3f0;--q-muted:#b3c2bb;--q-bg:#202b27;--q-card:#2a3833;--q-line:#3d4f48;--q-head:#24594a;--q-accent:#86dcb4;--q-soft:#2f453c;--q-edge:rgba(134,220,180,.55)}}
+#dgq .dgq-fab{width:56px;height:56px;border-radius:50%;border:none;background:#00704a;box-shadow:0 6px 18px rgba(0,0,0,.24);cursor:pointer;display:flex;align-items:center;justify-content:center;transition:transform .15s}
+#dgq .dgq-fab:hover{transform:scale(1.06)}
+#dgq.dgq-open .dgq-fab{display:none}
+#dgq .dgq-panel{display:none;position:absolute;right:0;bottom:0;width:350px;max-width:calc(100vw - 24px);height:auto;max-height:min(480px,calc(100vh - 110px));background:var(--q-bg);color:var(--q-ink);border-radius:20px 20px 6px 20px;box-shadow:0 18px 44px rgba(0,0,0,.26),0 0 0 1px rgba(0,0,0,.04);flex-direction:column;overflow:hidden}
+#dgq.dgq-open .dgq-panel{display:flex}
+#dgq .dgq-head{display:flex;align-items:center;gap:10px;padding:13px 12px 12px 16px;background:var(--q-head);color:#fff}
+#dgq .dgq-head div{flex:1;min-width:0}
+#dgq .dgq-title{display:block;font-size:15px;font-weight:800;letter-spacing:.02em;color:#fff}
+#dgq .dgq-note{display:block;font-size:11.5px;color:rgba(255,255,255,.72);margin-top:1px}
+#dgq .dgq-x{flex:none;border:none;background:rgba(255,255,255,.14);border-radius:50%;font-size:13px;cursor:pointer;color:#fff;width:30px;height:30px}
+#dgq .dgq-x:hover{background:rgba(255,255,255,.26)}
+#dgq .dgq-body{flex:1 1 auto;min-height:0;overflow-y:auto;padding:12px;display:flex;flex-direction:column;gap:8px}
+#dgq details,#dgq summary{all:unset;display:block;box-sizing:border-box}
+#dgq .dgq-body>*{flex:none}
+#dgq .dgq-hi{margin:0 2px 2px;font-size:13px;color:var(--q-muted)}
+#dgq .dgq-cat{background:var(--q-card);border:1px solid var(--q-line);border-radius:12px;overflow:hidden}
+#dgq .dgq-cat>summary{list-style:none;cursor:pointer;display:flex !important;justify-content:space-between;align-items:center;padding:10px 12px;font-size:14px;font-weight:800;color:var(--q-accent)}
+#dgq .dgq-cat>summary::-webkit-details-marker,#dgq .dgq-qa>summary::-webkit-details-marker{display:none}
+#dgq .dgq-cat>summary span{font-size:11px;font-weight:700;color:var(--q-muted);background:var(--q-soft);border-radius:999px;padding:1px 8px}
+#dgq .dgq-qa{border-top:1px solid var(--q-line)}
+#dgq .dgq-qa>summary{list-style:none;cursor:pointer;padding:9px 12px 9px 30px;font-size:13.5px;line-height:1.5;position:relative}
+#dgq .dgq-qa>summary::before{content:"Q";position:absolute;left:12px;top:9px;font-size:11px;font-weight:800;color:var(--q-accent)}
+#dgq .dgq-qa>summary:hover{background:var(--q-soft)}
+#dgq .dgq-qa[open]>summary{font-weight:700;background:var(--q-soft)}
+#dgq .dgq-a{padding:8px 12px 12px 30px;font-size:13.5px;line-height:1.7;background:var(--q-soft)}
+#dgq .dgq-back{align-self:flex-start;border:none;background:none;color:var(--q-accent);font:inherit;font-size:13px;font-weight:700;cursor:pointer;padding:2px 0}
+#dgq .dgq-msg{max-width:92%;padding:9px 12px;border-radius:14px;font-size:13.5px;line-height:1.7}
+#dgq .dgq-bot{background:var(--q-card);border:1px solid var(--q-line);align-self:flex-start;border-bottom-left-radius:4px}
+#dgq .dgq-me{background:var(--q-head);color:#fff;align-self:flex-end;border-bottom-right-radius:4px}
+#dgq .dgq-chips{display:flex;flex-direction:column;gap:6px;margin-top:8px}
+#dgq .dgq-chip{text-align:left;border:1px solid var(--q-line);background:var(--q-soft);color:var(--q-ink);border-radius:10px;padding:6px 10px;font:inherit;font-size:13px;cursor:pointer}
+#dgq .dgq-go{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+#dgq .dgq-go a{font-size:12px;font-weight:700;padding:3px 10px;border-radius:999px;text-decoration:none;color:var(--q-accent);border:1px solid var(--q-accent);background:transparent}
+#dgq .dgq-ref{font-size:11.5px;color:var(--q-muted)}
+#dgq .dgq-tag{display:inline-block;font-size:11px;font-weight:700;border:1px solid currentColor;border-radius:999px;padding:0 7px;margin:0 4px 2px 0;color:var(--q-muted)}
+#dgq .dgq-form{display:flex;gap:8px;padding:10px 12px;border-top:1px solid var(--q-line);background:var(--q-card)}
+#dgq .dgq-in{flex:1;min-width:0;border:1px solid var(--q-line);border-radius:999px;padding:8px 14px;font:inherit;font-size:16px;background:var(--q-bg);color:var(--q-ink)}
+#dgq .dgq-in:focus{outline:2px solid var(--q-accent);outline-offset:-1px}
+#dgq .dgq-send{flex:none;width:40px;height:40px;border:none;border-radius:50%;background:var(--q-head);color:#fff;cursor:pointer;display:flex;align-items:center;justify-content:center}
+#foot{padding-bottom:84px}
+@media(max-width:700px){#dgq{right:12px;bottom:12px}#dgq .dgq-panel{position:fixed;right:10px;bottom:10px;left:auto;width:min(360px,calc(100vw - 20px));max-height:min(70vh,520px)}}
+@media print{#dgq{display:none}}
+
+#dgq a{color:var(--q-accent)}
+#dgq .dgq-go a{color:var(--q-accent)}
+#dgq .dgq-panel{box-shadow:0 18px 44px rgba(0,0,0,.22)}
+
+#dgq .dgq-panel{border:1.5px solid var(--q-edge)}#dgq .dgq-fab{border:2px solid var(--q-edge)}
+:root[data-theme="dark"] #dgq .dgq-panel{box-shadow:0 0 0 4px rgba(134,220,180,.10),0 18px 44px rgba(0,0,0,.55)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]) #dgq .dgq-panel{box-shadow:0 0 0 4px rgba(134,220,180,.10),0 18px 44px rgba(0,0,0,.55)}}
+:root[data-theme="dark"] #dgq .dgq-me,:root[data-theme="dark"] #dgq .dgq-send{background:var(--q-accent);color:#10241d}
+</style>
+<script>/* Daily Grind 導覽小幫手 Site Guide (preview) — rule-based Q&A from this site's own content; no AI call, no API key */
+(function () {
+  var PG = {
+    overview: ['01 總覽', '01 Overview'], environment: ['02 外部環境', '02 External environment'], competition: ['03 競爭分析', '03 Competition'],
+    'business-model': ['04 商業模式', '04 Business model'], financials: ['05 財務表現', '05 Financials'], updates: ['06 最新動態', '06 Latest updates'],
+    'how-it-works': ['07 運作方式', '07 How it works'], team: ['08 團隊分工', '08 Team'], glossary: ['09 名詞解釋', '09 Glossary']
+  };
+  var K10 = ['A 年報 FY2026', 'A Annual report FY2026', 'https://www.sec.gov/Archives/edgar/data/829224/000082922426000162/sbux-20260927.htm'];
+  function byIdRaw(id) { return QA.filter(function (x) { return x.id === id; })[0]; }
+
+  /* live answers computed from the site's own data, so they stay current after each Agent run */
+  var CAT = { labor: ['員工', '工會', '勞工', '勞資', '罷工', 'union', 'labor', 'worker', 'strike', 'barista'], menu: ['產品', '菜單', '新品', '飲品', '飲料', 'menu', 'product', 'drink'],
+    strategy: ['高層', '策略', '執行長', '主管', 'ceo', 'leadership', 'strategy', 'executive'], earnings: ['財報', '業績', 'earnings', 'results'],
+    closures: ['關店', '裁員', '關閉', 'closure', 'layoff', 'closing'], digital: ['數位', '會員', 'app', 'rewards', 'digital', 'loyalty'] };
+  var CATW = [].concat.apply([], Object.keys(CAT).map(function (k) { return CAT[k]; }));
+  function gt(k) { try { return GT[k] ? [GT[k][0], GT[k][1]] : [k, k]; } catch (e) { return [k, k]; } }
+  function nm(k, i) { return '「' + gt(k)[i] + '」'; }
+  function nmE(k) { return '"' + gt(k)[1] + '"'; }
+  function data() { try { return D; } catch (e) { return null; } }
+  function brief() { try { return DB; } catch (e) { return null; } }
+  function recent() { var b = brief(); if (!b || !b.headlines) return []; try { return b.headlines.filter(keepNA); } catch (e) { return b.headlines; } }
+  function countLog() { var d = data(), c = {}; (d && d.glog || []).forEach(function (a) { a.tags.forEach(function (t) { c[t] = (c[t] || 0) + 1; }); }); return c; }
+  function rank(c) { return Object.keys(c).sort(function (a, b) { return c[b] - c[a]; }); }
+  function lastQ() { var d = data(), byQ = {}; (d && d.gtags || []).forEach(function (r) { (byQ[r.quarter] = byQ[r.quarter] || {})[r.tag] = r.articles_in_sample; }); var qs = Object.keys(byQ).sort(); var q = qs[qs.length - 1]; return q ? { q: q, c: byQ[q] } : null; }
+  function topTied(c) { var r = rank(c); return r.filter(function (k) { return c[k] === c[r[0]]; }); }
+  function whichCat(text) { var t = norm(text), best = null, bl = 0; Object.keys(CAT).forEach(function (k) { CAT[k].forEach(function (w) { if (t.indexOf(w) >= 0 && w.length > bl) { bl = w.length; best = k; } }); }); return best; }
+  function topNews() {
+    var d = data(); if (!d || !d.glog) return ['目前讀不到新聞資料，請到「06 最新動態」查看。', 'News data is not available right now; see "06 Latest updates".'];
+    var c = countLog(), r = rank(c), n = d.glog.length, lq = lastQ(), rc = {}, rh = recent();
+    rh.forEach(function (h) { (h.tags || []).forEach(function (t) { rc[t] = (rc[t] || 0) + 1; }); });
+    var zh = '近兩年的標記新聞紀錄（' + n + ' 則）中，最多的是 <b>' + nm(r[0], 0) + '（' + c[r[0]] + ' 則）</b>，其次是' + nm(r[1], 0) + '（' + c[r[1]] + ' 則）、' + nm(r[2], 0) + '（' + c[r[2]] + ' 則）。';
+    var en = 'Across the two-year tagged news log (' + n + ' headlines), the most common topic is <b>' + nmE(r[0]) + ' (' + c[r[0]] + ')</b>, followed by ' + nmE(r[1]) + ' (' + c[r[1]] + ') and ' + nmE(r[2]) + ' (' + c[r[2]] + ').';
+    if (lq) { var t = topTied(lq.c), r2 = rank(lq.c);
+      zh += '最近一季（' + lq.q + '）最多的是' + t.map(function (k) { return nm(k, 0); }).join('和') + '（' + lq.c[t[0]] + ' 則）' + (t.length === 1 && r2[1] ? '，其次是' + nm(r2[1], 0) + '（' + lq.c[r2[1]] + ' 則）' : '') + '。';
+      en += ' In the latest quarter (' + lq.q + '), the top topic is ' + t.map(nmE).join(' and ') + ' (' + lq.c[t[0]] + ')' + (t.length === 1 && r2[1] ? ', then ' + nmE(r2[1]) + ' (' + lq.c[r2[1]] + ')' : '') + '.'; }
+    if (rh.length && Object.keys(rc).length) { var t3 = topTied(rc);
+      zh += '最近 7 天 Agent 保存的 ' + rh.length + ' 則新聞中，最多的是' + t3.map(function (k) { return nm(k, 0); }).join('和') + '（' + rc[t3[0]] + ' 則）。';
+      en += ' Among the ' + rh.length + ' headlines the Agent saved in the last 7 days, the top topic is ' + t3.map(nmE).join(' and ') + ' (' + rc[t3[0]] + ').'; }
+    return [zh + '<br><span class="dgq-ref">分類是程式依關鍵字自動標記，一則新聞可以屬於多個類別。</span>', en + '<br><span class="dgq-ref">Topics are tagged automatically by keyword rules; one headline can have several topics.</span>'];
+  }
+  function catCount(text) {
+    var k = whichCat(text), d = data(); if (!k || !d || !d.glog) return topNews();
+    var c = countLog(), n = d.glog.length, byQ = {}, rc = 0;
+    d.glog.forEach(function (a) { if (a.tags.indexOf(k) >= 0) byQ[a.quarter] = (byQ[a.quarter] || 0) + 1; });
+    var pq = rank(byQ)[0]; recent().forEach(function (h) { if ((h.tags || []).indexOf(k) >= 0) rc++; });
+    var pct = Math.round((c[k] || 0) / n * 100);
+    return ['近兩年' + nm(k, 0) + '新聞共 <b>' + (c[k] || 0) + ' 則</b>（占 ' + n + ' 則的 ' + pct + '%）' + (pq ? '，最多的一季是 ' + pq + '（' + byQ[pq] + ' 則）' : '') + '。最近 7 天 Agent 保存的新聞中有 ' + rc + ' 則。',
+            'There are <b>' + (c[k] || 0) + '</b> ' + nmE(k) + ' headlines in the two-year log (' + pct + '% of ' + n + ')' + (pq ? '; the busiest quarter was ' + pq + ' (' + byQ[pq] + ')' : '') + '. Headlines in this topic among those saved in the last 7 days: ' + rc + '.'];
+  }
+  function lastWeekly() { var d = data(); if (!d || !d.weekly) return null; var w = d.weekly.filter(function (x) { return x.ai && x.ai.summary_zh && x.ai.stance !== 'unrelated'; }); return w[w.length - 1] || null; }
+  function latestNews() {
+    var b = brief(), r = recent();
+    if (!b || !b.ai || b.ai.stance === 'unrelated') return ['到「06 最新動態」看本週重點和每天的 Agent 分析；也可以按「執行 Agent」看最近 24 小時的消息。', 'See "06 Latest updates" for this week\'s key news and the daily Agent analysis, or press "Run the Agent" for the last 24 hours.'];
+    return ['Agent 最近一次分析（' + b.date + '，' + r.length + ' 則新聞）：' + b.ai.summary_zh + '<br><span class="dgq-ref">AI 產生，未經人工審核。</span>',
+            'The Agent\'s latest analysis (' + b.date + ', ' + r.length + ' headlines): ' + b.ai.summary_en + '<br><span class="dgq-ref">AI-generated, not reviewed by a person.</span>'];
+  }
+  function busyQuarter() {
+    var d = data(); if (!d || !d.gdelt) return null;
+    var rows = d.gdelt.filter(function (x) { return x.tag === 'all'; }), top = rows.slice().sort(function (a, b) { return b.articles - a.articles; })[0];
+    return ['近兩年媒體報導量最多的一季是 <b>' + top.quarter + '</b>（約 ' + (+top.articles).toLocaleString('en-US') + ' 篇提到 Starbucks 的英文新聞），也就是 Back to Starbucks 改革剛開始的時候，之後整體走低。',
+            'The quarter with the most coverage in the last two years was <b>' + top.quarter + '</b> (about ' + (+top.articles).toLocaleString('en-US') + ' English articles mentioning Starbucks), right as Back to Starbucks began; coverage then trended down.'];
+  }
+
+  /* ---- direct answers for named things on the site: glossary terms, PESTEL factors, BMC blocks, rivals, team, key questions ---- */
+  function sec() { try { return S; } catch (e) { return null; } }
+  function pz(t) { try { return PZ(t); } catch (e) { return t; } }
+  function pe(t) { try { return PE(t); } catch (e) { return t; } }
+  var DEFQ = ['是什麼', '什麼是', '甚麼', '意思', '定義', '指的是', '怎麼算', '公式', 'what is', 'what are', 'what does', 'mean', 'define', 'definition', 'formula'];
+  function isDef(q) { if (/what (is|are) the /.test(q)) return false; return DEFQ.some(function (w) { return q.indexOf(w) >= 0; }); }
+  function names(t) { var o = []; String(t).toLowerCase().split(/[（）()／\/]/).forEach(function (x) { x = x.trim(); if (x.length >= 2) { o.push(x); if (/ store /.test(x)) o.push(x.replace(' store ', ' ')); } }); return o; }
+  var RIVX = { "Dunkin'": ['dunkin', ['早晨通勤，順路買咖啡和早餐', 'Morning commute: coffee and breakfast on the way'], ['速度快、早餐組合', 'Speed and breakfast combos'], '$4.29', ['搶早晨通勤客', 'Competes for morning commuters']],
+    'Tim Hortons': ['tim hortons', ['日常平價咖啡配烘焙輕食', 'Everyday low-price coffee with baked snacks'], ['平價、社區據點', 'Low prices and neighbourhood locations'], '約 $4.2–4.6', ['在美國規模較小，壓力主要在加拿大', 'Small in the U.S.; pressure is mainly in Canada'], ['tims', 'rbi']],
+    'Dutch Bros': ['dutch', ['開車經過，買冰飲或能量飲', 'Drive-by iced drinks or energy drinks'], ['熱情服務、冷飲選擇多', 'Friendly service, many cold drinks'], '$5.20', ['搶年輕冰飲客，展店快（單季新開 48 家）', 'Competes for young iced-drink buyers; opening fast (48 new shops in a quarter)']],
+    "McDonald's McCafé": ['mccaf', ['在麥當勞點餐時順便加購', 'Add-on while ordering at McDonald\'s'], ['價格低、據點多', 'Low prices, many locations'], '$4.39', ['搶價格敏感客', 'Competes for price-sensitive buyers'], ['麥當勞', 'mcdonald']] };
+  var PESTW = { P: ['政治', '關稅', '貿易', '地緣', 'political', 'politics', 'tariff', 'trade'], E: ['經濟', '通膨', '升息', '景氣', '原物料', '咖啡價格', 'economic', 'economy', 'inflation', 'interest rate'], S: ['社會', '健康', 'social', 'society', 'health'], T: ['科技', '資安', '數位平台', '人工智慧', 'technolog', 'tech', 'cyber'], En: ['環境', '氣候', '乾旱', '野火', '塑膠', '碳排', 'environmental', 'climate', 'drought'], L: ['法律', '法規', '訴訟', '隱私', '合規', 'legal', 'law', 'lawsuit', 'privacy'] };
+  function entities(q) {
+    var out = [], x = sec(), d = data(), def = isDef(q);
+    if (x && x.glossary) x.glossary.forEach(function (g) {
+      names(g.zh).concat(names(g.en)).concat(names(pz(g.zh))).forEach(function (n) { n = norm(n); if (q.indexOf(n) >= 0) out.push({ s: 12 + n.length + (def ? 25 : -20), go: ['glossary'], a: [
+        '<b>' + pz(g.zh) + '</b>：' + pz(g.d_zh) + (g.f_zh ? '<br>公式：' + g.f_zh : '') + (g.x_zh ? '<br>例：' + g.x_zh : ''),
+        '<b>' + pe(g.en) + '</b>: ' + pe(g.d_en) + (g.f_en ? '<br>Formula: ' + g.f_en : '') + (g.x_en ? '<br>Example: ' + g.x_en : '')] }); });
+    });
+    if (x && x.pestel) x.pestel.factors.forEach(function (f) {
+      (PESTW[f.key] || []).forEach(function (w) { if (q.indexOf(w) >= 0) out.push({ s: 50 + w.length, go: ['environment'], a: [
+        '<b>PESTEL ' + f.zh + '</b>：' + pz(f.summary.zh) + '<br>' + f.points.slice(0, 3).map(function (p) { return '・' + pz(p.zh); }).join('<br>'),
+        '<b>PESTEL ' + f.en + '</b>: ' + pe(f.summary.en) + '<br>' + f.points.slice(0, 3).map(function (p) { return '• ' + pe(p.en); }).join('<br>')] }); });
+    });
+    try { Object.keys(BL).forEach(function (k) {
+      [BL[k][0], BL[k][1].toLowerCase(), BL[k][1].toLowerCase().replace(/s$/, '')].forEach(function (n) { n = norm(n); if (n.length >= 2 && q.indexOf(n) >= 0) { var ky = d && d.bmc && d.bmc.keys && d.bmc.keys[k], bk = d && d.bmc && d.bmc.blocks && d.bmc.blocks[k];
+        out.push({ s: 13 + n.length, go: ['business-model'], a: [
+          '<b>BMC ' + BL[k][0] + '</b>：' + (ky ? ky.zh + '。' : '') + (bk ? '<br>' + pz(bk.zh) : ''),
+          '<b>BMC ' + BL[k][1] + '</b>: ' + (ky ? ky.en + '. ' : '') + (bk ? '<br>' + pe(bk.en) : '')] }); } });
+    }); } catch (e) {}
+    if (x && x.competition) x.competition.rivals.forEach(function (r) { var m = RIVX[r.name]; if (m && [m[0]].concat(m[5] || []).some(function (w) { return q.indexOf(w) >= 0; })) out.push({ s: 30 + m[0].length, go: ['competition'], a: [
+      '<b>' + r.name + '</b>：' + m[1][0] + '；核心優勢是' + m[2][0] + '；美國中杯熱拿鐵 ' + m[3] + '（C 級參考）；對星巴克的壓力（推論）：' + m[4][0] + '。<br>最新動態：' + r.zh,
+      '<b>' + r.name + '</b>: ' + m[1][1] + '; strength: ' + m[2][1] + '; U.S. medium hot latte ' + m[3].replace('約 ', 'about ') + ' (tier C); pressure on Starbucks (inference): ' + m[4][1] + '.<br>Latest: ' + r.en] }); });
+    if (x && x.team) x.team.forEach(function (t) { [t.zh_name, t.nick.toLowerCase()].forEach(function (n) { if (q.indexOf(norm(n)) >= 0) out.push({ s: 14 + n.length, go: ['team'], a: [
+      '<b>' + t.zh_name + ' ' + t.nick + '</b>（' + t.dept + '）負責：' + t.work.zh + '。', '<b>' + t.nick + ' (' + t.zh_name + ')</b>, ' + t.dept + ', works on: ' + t.work.en + '.'] }); }); });
+    if (d && d.aq && d.aq.items) d.aq.items.forEach(function (a) { var hit = 0; bigrams(norm(a.q_zh)).forEach(function (b) { if (q.indexOf(b) >= 0) hit++; }); if (hit >= 4) out.push({ s: 10 + hit * 2, go: [], a: [
+      '<b>' + a.q_zh + '</b><br>' + pz(a.a_zh) + '（' + (a.big || a.big_zh_text || '') + ' ' + (a.big_zh || '') + '）', '<b>' + a.q_en + '</b><br>' + pe(a.a_en) + ' (' + (a.big || a.big_en_text || '') + ' ' + (a.big_en || '') + ')'] }); });
+
+    if (x && x.audience && x.audience.persona && ['人物誌', '數位常客', 'persona', 'digital loyalist', '目標客群', '顧客是誰', '客群', 'target audience', 'customer segment'].some(function (w) { return q.indexOf(w) >= 0; })) {
+      var pe2 = x.audience.persona;
+      out.push({ s: 30, go: ['business-model'], a: [
+        '<b>目標客群</b>（團隊推論）：以 Rewards 會員為核心、重視便利與門市體驗的常客。年報沒有用年齡或收入定義顧客。<br><b>人物誌「' + pe2.name.zh + '」</b>（推論・示意）：' + pe2.traits.map(function (t) { return t.zh; }).join('、') + '。',
+        '<b>Target audience</b> (team inference): regular customers built around Rewards members who value convenience and the store experience. The annual report does not define customers by age or income.<br><b>Persona "' + pe2.name.en + '"</b> (inference, illustrative): ' + pe2.traits.map(function (t) { return t.en; }).join('; ') + '.'] });
+    }
+    if (x && x.kpis) x.kpis.forEach(function (k) {
+      var syn = { 6: ['重組', '減損', 'restructur', 'impairment'], 2: ['門市營運費用', '營運費用占', 'store operating', 'opex'], 5: ['拆解', 'bridge'] }[k.id] || [];
+      if (syn.some(function (w) { return q.indexOf(w) >= 0; })) out.push({ s: 28, go: ['financials'], a: [
+        '<b>' + k.zh + '</b>（' + k.period + '）：<b>' + k.value + '</b>。' + pz(k.note.zh) + '。', '<b>' + k.en + '</b> (' + k.period + '): <b>' + k.value + '</b>. ' + pe(k.note.en) + '.'] });
+    });
+    out.sort(function (a, b) { return b.s - a.s; });
+    return out[0] || null;
+  }
+  /* ---- last resort: search every sentence on the site and quote the best match ---- */
+  var STOP = ['為什麼', '什麼', '甚麼', '怎麼', '怎樣', '如何', '哪些', '哪個', '請問', '星巴克', '北美', '一下', '可以', '告訴', '是不是', '有沒有', '嗎', '呢', '的', '了', '是', '有', '我', '你', '在', '和', '與', '跟', '嗎', '？', '?', '，', '。', '!', '！'];
+  var STOPE = ['the', 'what', 'which', 'how', 'does', 'did', 'are', 'is', 'was', 'about', 'and', 'for', 'starbucks', 'north', 'america', 'with', 'this', 'that', 'there', 'can', 'you', 'tell', 'why', 'who', 'when', 'where', 'much', 'many', 'its'];
+  function bigrams(t) { var o = []; for (var i = 0; i < t.length - 1; i++) { var b = t.substr(i, 2); if (/^[一-鿿]{2}$/.test(b)) o.push(b); } return o; }
+  function lcs(a, b) { var m = 0; for (var i = 0; i < a.length; i++) for (var j = i + m + 1; j <= a.length; j++) { if (b.indexOf(a.slice(i, j)) >= 0) m = j - i; else break; } return m; }
+  var IDX = null;
+  function buildIdx() {
+    IDX = []; var seen = {};
+    document.querySelectorAll('.page p, .page li, .page .pt, .page dd, .page .kpi, .page .rival, .page details.ans, .page h3, .page .verdict, .page td, #foot p, #foot li').forEach(function (el) {
+      if (el.closest('#dgq') || el.querySelector('p, li, .pt')) return;
+      var pg = el.closest('.page'), pid = pg ? pg.dataset.page : 'overview';
+      ['zh', 'en'].forEach(function (l) {
+        var c = el.cloneNode(true); c.querySelectorAll(l === 'zh' ? '.en' : '.zh').forEach(function (n) { n.remove(); }); c.querySelectorAll('button, .gl, .src, .tags, .badge').forEach(function (n) { n.remove(); });
+        var t = c.textContent.replace(/\s+/g, ' ').trim(); if (t.length < 6 || t.length > 420 || seen[l + t]) return; seen[l + t] = 1;
+        IDX.push({ l: l, t: t, n: norm(t), p: pid });
+      });
+    });
+  }
+  function searchSite(text) {
+    if (!IDX) buildIdx();
+    var l = qlang(text) || (en() ? 'en' : 'zh'), q = norm(text), keys;
+    STOP.forEach(function (w) { q = q.split(w).join(' '); });
+    keys = bigrams(q.replace(/\s+/g, '|'));
+    var words = q.split(/[^a-z0-9.%$+-]+/).filter(function (w) { return w.length > 2 && STOPE.indexOf(w) < 0; });
+    if (!keys.length && !words.length) return null;
+    var best = IDX.filter(function (e) { return e.l === l || !/[一-鿿]/.test(text) === (e.l === 'en'); }).map(function (e) {
+      var s = 0; keys.forEach(function (b) { if (e.n.indexOf(b) >= 0) s += 2; }); words.forEach(function (w) { if (e.n.indexOf(w) >= 0) s += 3; });
+      return { e: e, s: s / (1 + e.t.length / 500) };
+    }).filter(function (x) { return x.s > 0; }).sort(function (a, b) { return b.s - a.s; });
+    var tot = keys.length * 2 + words.length * 3, need = Math.max(1.6, tot * 0.45);
+    if (!best.length || best[0].s < need) return null;
+    var picks = [best[0]]; for (var i = 1; i < best.length && picks.length < 2; i++) if (best[i].s >= best[0].s * 0.75 && best[i].e.t !== best[0].e.t) picks.push(best[i]);
+    var pages = []; picks.forEach(function (x) { if (pages.indexOf(x.e.p) < 0 && PG[x.e.p]) pages.push(x.e.p); });
+    return { lcs: lcs(norm(text), best[0].e.n), go: pages, a: [ '網站上相關的內容：<br>' + picks.map(function (x) { return '・' + esc(x.e.t); }).join('<br>'), 'From the site:<br>' + picks.map(function (x) { return '• ' + esc(x.e.t); }).join('<br>') ] };
+  }
+
+  function gStance(k) { try { var v = STN[k]; return v ? [v[0], v[1]] : null; } catch (e) { return null; } }
+  function gAiView() {
+    var b = brief(), w = lastWeekly(), zh = [], en = [];
+    if (b && b.ai && b.ai.stance !== 'unrelated') { var st = gStance(b.ai.stance), pts = (b.ai.points || []).slice(0, 3);
+      zh.push('<b>AI 每日分析（' + b.date + '）</b>' + (st ? '　' + st[0] : '') + '<br>' + b.ai.summary_zh + (pts.length ? '<br>' + pts.map(function (p) { return '・' + p.zh + (p.infer_zh ? '<br>　→ 可能代表（推論）：' + p.infer_zh : ''); }).join('<br>') : ''));
+      en.push('<b>AI daily analysis (' + b.date + ')</b>' + (st ? ' ' + st[1] : '') + '<br>' + b.ai.summary_en + (pts.length ? '<br>' + pts.map(function (p) { return '• ' + p.en + (p.infer_en ? '<br>&nbsp;&nbsp;→ May mean (inference): ' + p.infer_en : ''); }).join('<br>') : '')); }
+    if (w) { zh.push('<b>AI 最新週報（' + w.week[0] + '–' + w.week[1] + '）</b><br>' + w.ai.summary_zh); en.push('<b>Latest AI weekly report (' + w.week[0] + ' to ' + w.week[1] + ')</b><br>' + w.ai.summary_en); }
+    if (!zh.length) return null;
+    return ['<span class="dgq-tag">AI 產生・未經人工審核</span>' + zh.join('<br>'), '<span class="dgq-tag">AI-generated, not reviewed</span>' + en.join('<br>')];
+  }
+  function gInsight() {
+    var x = sec(); if (!x || !x.insight) return null; var I = x.insight;
+    var tg = function (t, l) { return '<span class="dgq-tag">' + (t === 'inference' ? (l ? 'Inference' : '推論') : (l ? 'Fact' : '事實')) + '</span>'; };
+    return ['<b>商業洞察：用短期利益率，換回服務和顧客。</b><br>' + pz(I.summary.zh) + '<br>' + I.points.map(function (p) { return tg(p.t, 0) + pz(p.zh); }).join('<br>') + '<br><b>結論</b>：改革先換回了顧客，還沒換回利潤。推論：這筆投資值不值得，要看銷售成長能不能持續超過門市成本。',
+            '<b>Business insight: trading short-term margin for service and customers.</b><br>' + pe(I.summary.en) + '<br>' + I.points.map(function (p) { return tg(p.t, 1) + pe(p.en); }).join('<br>') + '<br><b>Conclusion</b>: the plan has won customers back, but not yet profit. Inference: whether it pays off depends on sales growth staying ahead of store costs.'];
+  }
+  function gFuture() {
+    var x = sec(), d = data(), recs = x && x.insight ? x.insight.recs : [], a4 = d && d.aq ? d.aq.items.filter(function (a) { return a.id === 'AQ4'; })[0] : null, w = lastWeekly();
+    return ['<span class="dgq-tag">推論・不是投資建議</span>網站沒有替星巴克做決定，但分析指出方向和接下來要看的重點：' + (a4 ? '<br><b>方向</b>：' + pz(a4.a_zh) : '') +
+      '<br><b>關鍵取捨</b>：星巴克正用短期利潤換服務和來客；值不值得，要看銷售成長能不能持續超過門市成本。' +
+      '<br><b>接下來看三個數字</b><br>・營業利益率 12.0%：回到 19.8% 才算完全恢復<br>・門市營運費用占北美營收 51.5%：要開始下降<br>・來客數 +3.6%：要維持成長' +
+      (recs.length ? '<br><b>網站建議追蹤</b><br>' + recs.map(function (r) { return '・' + pz(r.zh); }).join('<br>') : '') +
+      (w ? '<br><b>AI 最新週報</b>：' + w.ai.summary_zh + '<span class="dgq-ref">（AI 產生）</span>' : '') +
+      '<br>能不能回到 FY2024 的 19.8% 利益率，目前證據還無法確定。',
+      '<span class="dgq-tag">Inference, not investment advice</span>The site does not decide for Starbucks, but the analysis points to a direction and what to watch:' + (a4 ? '<br><b>Direction</b>: ' + pe(a4.a_en) : '') +
+      '<br><b>The trade-off</b>: Starbucks is trading short-term profit for service and traffic; it pays off only if sales growth keeps outrunning store costs.' +
+      '<br><b>Three numbers to watch</b><br>• Operating margin 12.0%: back to 19.8% means full recovery<br>• Store operating costs 51.5% of North America revenue: need to start falling<br>• Transactions +3.6%: need to keep growing' +
+      (recs.length ? '<br><b>What the site recommends tracking</b><br>' + recs.map(function (r) { return '• ' + pe(r.en); }).join('<br>') : '') +
+      (w ? '<br><b>Latest AI weekly report</b>: ' + w.ai.summary_en + '<span class="dgq-ref"> (AI-generated)</span>' : '') +
+      '<br>Whether margin can return to FY2024\'s 19.8% is still uncertain on the evidence.'];
+  }
+  var MARGIN = ['利益率', '利潤率', '獲利率', '利潤', '獲利', '賺', 'margin', 'profit'];
+  var NEWSW = ['新聞', '報導', '標題', '消息', 'news', 'headline', 'coverage', 'media'];
+  var QA = [
+    { id: 'prof', q: ['指導教授是誰？', 'Who is the instructor?'], k: [['教授', '老師', '指導', 'professor', 'teacher', 'instructor', 'lecturer']],
+      a: ['指導教授是<b>駱世民老師</b>（Prof. Shihmin Lo），課程是 Business News and Analysis（BNA）。', 'The instructor is <b>Prof. Shihmin Lo</b> (駱世民), for the Business News and Analysis (BNA) course.'], go: ['team'] },
+    { id: 'fail', q: ['新聞來源失效怎麼辦？', 'What happens if the news source fails?'], k: [['失效', '失敗', '限流', '抓不到', '壞掉', '備用', 'fail', 'fails', 'failure', 'down', 'rate limit', 'backup', 'broken', 'source fails', 'source fail', 'news source']],
+      a: ['12/11 主要新聞來源 GDELT 限流，抓不到新聞。之後 Agent 加入<b>備用來源</b>：GDELT 失敗時改用 Google News RSS，再不行用餐飲業媒體 RSS；每次成功或失敗都寫進執行紀錄。排定 07:17 失敗的話，13:17、16:17、19:17 會自動補跑。', 'On 12/11 the main news source, GDELT, rate-limited the Agent. The Agent then added <b>backup sources</b>: if GDELT fails it uses Google News RSS, then restaurant-trade RSS feeds, and every success or failure is written to the run log. If the 07:17 run fails, it retries at 13:17, 16:17 and 19:17.'], go: ['how-it-works'] },
+    { id: 'ceo', q: ['星巴克的執行長是誰？', 'Who is Starbucks\' CEO?'], k: [['執行長', 'ceo', 'niccol', 'brian', '老闆', '總裁']],
+      a: ['星巴克執行長是 <b>Brian Niccol</b>，2024 年起推動「Back to Starbucks」改革：加人手改善服務、改造門市座位、關閉表現不佳的門市。', 'Starbucks\' CEO is <b>Brian Niccol</b>, who has led the "Back to Starbucks" plan since 2024: more staff for better service, remodeled stores and closing weak stores.'], go: ['glossary', 'overview'] },
+    { id: 'about', q: ['這個網站是做什麼的？', 'What is this website for?'],
+      k: [['網站', '這個站', '本站', '這網頁', '這個agent', 'daily grind', 'site', 'website', 'this page'], ['幹嘛', '做什麼', '幹什麼', '網站是什麼', '是什麼網站', '目的', '用途', '介紹', '用來', '在講', '功能', 'purpose', 'what is this', 'what does this', 'about this', 'what is daily grind', 'is for', 'site about', 'about the site', 'website about', 'what do you do']],
+      a: ['<b>Daily Grind 是一個 AI Agent</b>：每天讀北美星巴克的新聞、對照財報，整理成看得懂的商業分析，每個數字旁邊都標出來源。<br><b>它要回答的問題</b>：北美星巴克現在的經營狀況如何？<br><b>怎麼做的</b>：財報（SEC）＋兩年新聞＋每日 AI Agent，用 BMC、PESTEL 和價值鏈分析。<br><b>目前的答案</b>：顧客回來了，利潤還沒跟上。<br>這是 BNA 課程第 1 組的期末專題。',
+          '<b>Daily Grind is an AI agent</b> that reads Starbucks North America news and filings every day and turns them into plain business analysis, with a source next to every number.<br><b>Its question</b>: how is Starbucks North America doing right now?<br><b>How</b>: SEC filings + two years of news + a daily AI agent, analysed with the BMC, PESTEL and the value chain.<br><b>Current answer</b>: customers are back, profit has not caught up.<br>It is Group 1\'s final project for the BNA course.'],
+      go: ['overview', 'how-it-works'] },
+    { id: 'future', q: ['星巴克接下來可以怎麼做？', 'What should Starbucks do next?'],
+      k: [['之後', '未來', '接下來', '下一步', '建議', '該怎麼', '可以怎麼', '應該', '方向', '前景', '展望', '往哪', '會回來', '能不能恢復', '會恢復', '可以幹嘛', '要幹嘛', '要做什麼', '可以做什麼', 'next', 'future', 'recommend', 'should', 'outlook', 'will profit', 'going forward', 'heading']],
+      a: function () { return gFuture(); }, go: ['overview', 'updates'] },
+    { id: 'insight', q: ['網站的分析和洞察是什麼？', 'What is the site\'s main insight?'],
+      k: [['洞察', '結論', '分析結果', '重點', '主要發現', '總結', '摘要', '一句話', 'insight', 'conclusion', 'finding', 'takeaway', 'summary', 'bottom line']],
+      a: function () { return gInsight(); }, go: ['overview'], src: K10 },
+    { id: 'aiview', q: ['AI 最近怎麼分析星巴克？', 'What does the AI say lately?'],
+      k: [['ai', 'agent', '人工智慧', 'gemini'], ['分析', '怎麼看', '看法', '觀點', '解讀', '認為', '洞察', '週報', '日報', '說了', 'analysis', 'think', 'view', 'say', 'insight', 'report']],
+      a: function () { return gAiView(); }, go: ['updates'] },
+    { id: 'strength', q: ['星巴克的優勢是什麼？', 'What are Starbucks\' strengths?'],
+      k: [['優勢', '強項', '長處', '競爭力', '贏在', '特色', 'strength', 'advantage', 'edge', 'good at']],
+      a: ['星巴克主打<b>「第三空間」和客製化</b>：座位多、可久坐，用空間體驗和品質撐起較高的價格（中杯熱拿鐵 $5.47，比列出的對手都貴）。價值主張是「星巴克體驗」：服務、便利、第三空間；加上 Rewards 會員和 App 點餐。最新一季北美同店銷售 +7.9%，領先列出的對手（Dutch Bros +5.4%、Tim Hortons +1.5%）。',
+          'Starbucks leads with <b>the "third place" and customization</b>: plenty of seating and room to stay, using experience and quality to support higher prices (medium hot latte $5.47, the highest of the listed brands). Its value proposition is the Starbucks Experience: service, convenience and the third place, plus Rewards and app ordering. Latest-quarter North America comparable sales were +7.9%, ahead of the listed rivals (Dutch Bros +5.4%, Tim Hortons +1.5%).'],
+      go: ['competition', 'business-model'] },
+    { id: 'risk', q: ['星巴克現在的風險和挑戰是什麼？', 'What are the main risks?'],
+      k: [['風險', '挑戰', '問題', '威脅', '困難', '隱憂', '壓力', 'risk', 'challenge', 'threat', 'problem', 'pressure', 'weakness']],
+      a: ['主要有四個：<br>・<b>利潤</b>：營業利益率 12.0%，離 FY2024 的 19.8% 還很遠，門市營運費用占北美營收升到 51.5%。<br>・<b>人力與工會</b>：人力投資用掉約 1.8 個百分點的利益率；約 6% 美國自營門市已成立工會。<br>・<b>對手</b>：Dutch Bros 單季新開 48 家、快速展店；對手若用更低價搶客，星巴克可能要多做促銷（推論）。<br>・<b>外部環境</b>：關稅、通膨和氣候變遷推高咖啡與營運成本。',
+          'Four main ones:<br>• <b>Profit</b>: operating margin is 12.0%, far below 19.8% in FY2024, and store operating costs rose to 51.5% of North America revenue.<br>• <b>Labor and unions</b>: labor investment used about 1.8 points of margin; about 6% of U.S. company-operated stores are unionized.<br>• <b>Rivals</b>: Dutch Bros opened 48 shops in one quarter; if rivals compete on price, Starbucks may need more promotions (inference).<br>• <b>Outside forces</b>: tariffs, inflation and climate change push up coffee and operating costs.'],
+      go: ['overview', 'environment', 'competition'], src: K10 },
+    { id: 'evid', q: ['網站引用了幾筆資料？', 'How many sources does the site cite?'], k: [['幾筆', '證據', '引用了', '多少來源', '幾個來源', 'evidence', 'citations', 'how many sources']],
+      a: function () { var n = 0; try { n = Object.keys(EV).length; } catch (e) {} return ['網站頁尾的引用來源共有 <b>' + n + ' 筆證據</b>，主要是星巴克年報、財報新聞稿和 SEC 申報；另外也引用 GDELT 新聞資料、SEC EDGAR 和對手的官方資料。每個數字旁邊的 A／B／C 標籤可以點開原文。', 'The footer lists <b>' + n + ' evidence items</b>, mainly Starbucks\' annual report, earnings releases and SEC filings; the site also uses GDELT news data, SEC EDGAR and rivals\' official releases. Tap an A/B/C label next to a number to open the source.']; }, go: ['how-it-works'] },
+    { id: 'hello', q: ['你好', 'Hello'], k: [['你好', '哈囉', '嗨', '您好', 'hello', 'hi ', 'hey']],
+      a: ['你好！我可以回答這個網站上的內容，例如北美營收、利潤、競爭對手、BMC、PESTEL、名詞解釋或最新新聞。直接問就可以。', 'Hi! I can answer anything on this site: North America revenue and profit, competitors, the BMC, PESTEL, terms, or the latest news. Just ask.'], go: [] },
+    { id: 'pages', q: ['網站有幾頁？', 'How many pages does the site have?'], k: [['幾頁', '哪些頁', '頁面', '網站內容', '目錄', 'pages', 'sections', 'what is on']],
+      a: ['網站共 <b>9 頁</b>：01 總覽、02 外部環境、03 競爭分析、04 商業模式、05 財務表現、06 最新動態、07 運作方式、08 團隊分工、09 名詞解釋。', 'The site has <b>9 pages</b>: 01 Overview, 02 External environment, 03 Competition, 04 Business model, 05 Financials, 06 Latest updates, 07 How it works, 08 Team, 09 Glossary.'], go: ['overview'] },
+    { id: 'gm', q: ['毛利率多少？', 'What is the gross margin?'], k: [['毛利率', '毛利', 'gross margin']],
+      a: ['全公司毛利率（我們的計算值：營收 − 產品與配送成本）近 5 年穩定在<b>約 68%</b>；真正上升的是營業費用率（FY2023 53.1% → FY2026 58.8%），所以全公司營業利益率從 16.3% 降到 9.7%。', 'Company-wide gross margin (our calculation: revenue − product and distribution costs) has held at <b>about 68%</b> for five years; what rose is the operating-expense ratio (53.1% in FY2023 → 58.8% in FY2026), so company operating margin fell from 16.3% to 9.7%.'], go: ['financials'], src: K10 },
+    { id: 'staff', q: ['門市員工有多少人？', 'How many store employees are there?'], k: [['員工', '店員', '人力', 'employee', 'staff', 'partner'], ['多少', '幾個', '人數', 'how many', 'number']],
+      a: ['美國自營門市員工約 <b>214,000 人</b>；約 6% 的美國自營門市已成立工會（截至 2026/9/27）。FY2026 人力投資用掉約 1.8 個百分點的利益率。', 'About <b>214,000</b> people work in U.S. company-operated stores; about 6% of U.S. company-operated stores are unionized (as of Sep 27, 2026). Labor investment used about 1.8 points of margin in FY2026.'], go: ['overview', 'environment'], src: K10 },
+    { id: 'union', q: ['有多少門市成立工會？', 'How many stores are unionized?'], k: [['工會', 'union'], ['比例', '多少', '幾家', '幾%', 'how many', 'share', 'percent', '%']],
+      a: ['截至 2026/9/27，約 <b>6%</b> 的美國自營門市已成立工會。年報把工會化列為成本、文化與營運彈性的風險。', 'As of Sep 27, 2026, about <b>6%</b> of U.S. company-operated stores are unionized. The annual report lists this as a cost, culture and flexibility risk.'], go: ['environment'], src: K10 },
+    { id: 'ai', q: ['網站用什麼 AI？', 'Which AI does the site use?'], k: [['模型', 'claude', 'chatgpt', 'model', '哪個ai', '什麼ai', 'which ai', 'what ai'], ['什麼', '哪個', '用', 'which', 'what', 'use', 'ai']],
+      a: ['每日簡報由 <b>Google Gemini（gemini-3.1-flash-lite）</b>依證據庫撰寫，沒有人工審核；網站程式由 Claude 與 Codex 協助撰寫。組員用 ChatGPT、Gemini 或 Claude 對照原文複核。這個小幫手不是 AI，答案來自網站已整理的內容。', 'Daily briefs are written by <b>Google Gemini (gemini-3.1-flash-lite)</b> from the evidence store and not reviewed by a person; the site code was written with help from Claude and Codex. Members checked content with ChatGPT, Gemini or Claude. This guide is not AI: its answers come from the site\'s content.'], go: ['how-it-works'] },
+    { id: 'delivery', q: ['外送有影響嗎？', 'Does delivery matter?'], k: [['外送', 'delivery']],
+      a: ['有。FY2026 北美客單價 +3.0%，年報提到外送、漲價和多點餐點是原因；外送和數位點餐讓購買更方便。接下來要看外送成長有沒有帶來利潤，而不只是營收。', 'Yes. FY2026 North America average ticket rose 3.0%, and the annual report cites delivery, pricing and attached food; delivery and digital ordering make buying easier. The next question is whether delivery growth adds profit, not just sales.'], go: ['overview', 'business-model'], src: K10 },
+    { id: 'topnews', q: ['哪一類新聞最多？', 'Which news topic is the most common?'],
+      k: [['哪一', '哪類', '哪種', '哪個', '類別', '種類', '主題', '最多', '最常', '排名', 'which', 'most', 'top', 'category', 'topic', 'kind'], NEWSW],
+      a: function () { return topNews(); }, go: ['updates'] },
+    { id: 'catcount', q: ['工會新聞有多少？', 'How many union headlines are there?'],
+      k: [CATW, ['多少', '幾則', '幾篇', '數量', '幾條', 'how many', 'count', 'number'], NEWSW.concat(['則', '篇'])], a: function (t) { return catCount(t); }, go: ['updates'] },
+    { id: 'busyq', q: ['哪一季新聞最多？', 'Which quarter had the most news?'],
+      k: [['哪一季', '哪季', '季度', '哪個季', 'which quarter', 'quarter'], NEWSW.concat(['最多', '熱度', 'most', 'busiest'])], a: function () { return busyQuarter(); }, go: ['updates'] },
+    { id: 'core', q: ['北美星巴克現在經營得好嗎？', 'How is Starbucks North America doing right now?'],
+      k: [['經營', '狀況', '現在', '好嗎', '表現', '整體', '回來', '成功', 'doing', 'overall', 'performance', 'how is', 'back', 'working', 'succeed']],
+      a: ['總覽頁的答案是：<b>顧客回來了，利潤還沒跟上</b>。FY2026 北美來客數 +3.6%（FY2025 是 −4%），同店銷售 +6.6%；但營業利益率 12.0%，還沒回到 FY2024 的 19.8%。',
+          'The Overview\'s answer: <b>customers are back, profit has not caught up</b>. In FY2026, North America transactions rose 3.6% (−4% in FY2025) and comparable sales 6.6%, but operating margin was 12.0%, still below 19.8% in FY2024.'],
+      go: ['overview', 'financials'], src: K10 },
+    { id: 'margin', q: ['北美營業利益率這幾年怎麼變化？', 'How has the North America operating margin changed?'],
+      k: [MARGIN], a: ['北美營業利益率：FY2024 19.8% → FY2025 11.5% → FY2026 <b>12.0%</b>。大幅下滑後小幅回升。',
+          'North America operating margin: FY2024 19.8% → FY2025 11.5% → FY2026 <b>12.0%</b>. A big drop, then a small recovery.'],
+      go: ['financials'], src: K10 },
+    { id: 'why', q: ['顧客回來了，為什麼利潤沒跟上？', 'Customers are back — why hasn\'t profit followed?'],
+      k: [['為什麼', '原因', '沒跟上', '怎麼會', 'why', 'reason'], MARGIN.concat(['成本', '費用', '人力', '回來', 'cost', 'expense', 'labor', 'low', 'back'])],
+      a: ['FY2026 營收成長讓利益率多了約 <b>2.9 個百分點</b>，但其中約 <b>1.8 個</b>用在 Back to Starbucks 增加的門市人力，所以利益率只從 11.5% 升到 12.0%。最大的成本是門市營運費用，占北美營收 51.5%。',
+          'In FY2026, higher sales added about <b>2.9 points</b> of margin, but about <b>1.8</b> went into extra store labor under Back to Starbucks, so margin only rose from 11.5% to 12.0%. The biggest cost is store operating expenses, 51.5% of North America revenue.'],
+      go: ['overview', 'financials'], src: K10 },
+    { id: 'cost', q: ['最大的成本是什麼？', 'What is the biggest cost?'], k: [['成本', '費用', '人力', 'cost', 'expense', 'labor']], a: null, go: ['financials'], src: K10 },
+    { id: 'rev', q: ['北美營收有多少？成長多少？', 'How much is North America revenue?'],
+      k: [['營收', '收入', '營業額', '銷售額', 'revenue', 'sales']],
+      a: ['FY2026 北美營收 <b>$28,897.8M（約 289 億美元）</b>，比前一年 +5.6%。FY2024 是 $27,009.5M、FY2025 是 $27,373.1M。',
+          'FY2026 North America revenue was <b>$28,897.8M</b>, up 5.6% from the year before. FY2024: $27,009.5M; FY2025: $27,373.1M.'],
+      go: ['financials'], src: K10 },
+    { id: 'comp', q: ['同店銷售是成長還是衰退？', 'Are comparable store sales growing?'],
+      k: [['同店', '來客', '客單', 'comparable', 'comp', 'same-store', 'same store', 'transaction', 'traffic', 'ticket']],
+      a: ['FY2026 北美同店銷售 <b>+6.6%</b>（來客數 +3.6%、客單價 +3.0%），FY2024 和 FY2025 都是 −2%。最新一季（FY2026 Q4）是 +7.9%。',
+          'FY2026 North America comparable sales were <b>+6.6%</b> (transactions +3.6%, ticket +3.0%), after −2% in both FY2024 and FY2025. The latest quarter (Q4 FY2026) was +7.9%.'],
+      go: ['financials', 'competition'], src: K10 },
+    { id: 'stores', q: ['北美有幾家自營門市？', 'How many company-operated stores are there?'],
+      k: [['門市數', '幾家', '多少家', '店數', '關店', 'store count', 'how many stores', 'closure', 'closing']],
+      a: ['北美自營門市：FY2024 11,161 家 → FY2025 11,018 家 → FY2026 <b>10,902 家</b>（比前一年少 116 家），對應公司關閉表現不佳門市的重組。',
+          'North America company-operated stores: FY2024 11,161 → FY2025 11,018 → FY2026 <b>10,902</b> (116 fewer), reflecting the closure of underperforming stores.'],
+      go: ['financials', 'business-model'], src: K10 },
+    { id: 'rivals', q: ['星巴克的競爭對手有哪些？', 'Who are Starbucks\' competitors?'],
+      k: [['競爭', '對手', 'dunkin', 'tim hortons', 'dutch', 'mccaf', '麥當勞', 'competitor', 'rival']],
+      a: ['網站比較四家：<b>Dunkin\'、Tim Hortons、Dutch Bros、McCafé</b>。「03 競爭分析」有比較表、市場定位圖和同店銷售比較；星巴克屬於「第三空間型」，用空間和品質撐起較高的價格。',
+          'The site compares four brands: <b>Dunkin\', Tim Hortons, Dutch Bros and McCafé</b>. "03 Competition" has a comparison table, a positioning map and same-store sales; Starbucks is the "third place" type, using space and quality to support higher prices.'],
+      go: ['competition'] },
+    { id: 'price', q: ['星巴克比對手貴多少？', 'How much more expensive is Starbucks?'],
+      k: [['價格', '多少錢', '貴', '便宜', '拿鐵', 'price', 'latte', 'expensive', 'cheap']],
+      a: ['美國中杯熱拿鐵：Starbucks <b>$5.47</b>、Dutch Bros $5.20、McCafé $4.39、Dunkin\' $4.29、Tim Hortons 約 $4.2–4.6。價格是 C 級參考資料，只適合比較高低。',
+          'U.S. medium hot latte: Starbucks <b>$5.47</b>, Dutch Bros $5.20, McCafé $4.39, Dunkin\' $4.29, Tim Hortons about $4.2–4.6. Prices are tier-C references, good only for relative comparison.'],
+      go: ['competition'] },
+    { id: 'pestel', q: ['外部環境（PESTEL）在看什麼？', 'What does the PESTEL page show?'],
+      k: [['pestel', '外部環境', '外部壓力', 'external', 'environment']],
+      a: function () { var x = sec(); if (!x || !x.pestel) return null; return [
+        '外部環境用 PESTEL 六個面向看：<br>' + x.pestel.factors.map(function (f) { return '・<b>' + f.zh + '</b>：' + pz(f.summary.zh); }).join('<br>'),
+        'The six PESTEL factors:<br>' + x.pestel.factors.map(function (f) { return '• <b>' + f.en + '</b>: ' + pe(f.summary.en); }).join('<br>')]; },
+      go: ['environment'] },
+    { id: 'bmc', q: ['商業模式畫布（BMC）怎麼看？', 'How do I read the Business Model Canvas?'],
+      k: [['bmc', '商業模式', '畫布', '價值主張', '目標客群', '人物誌', 'canvas', 'business model', 'value proposition', 'persona']],
+      a: ['左邊說明星巴克怎麼<b>創造價值</b>（效率與基礎設施），右邊說明怎麼把價值<b>傳遞給顧客</b>，中間是價值主張「星巴克體驗」：服務、便利、第三空間。點任一格可以看分析和證據；頁面最下面有目標客群與人物誌「數位常客」。',
+          'The left side shows how Starbucks <b>creates value</b> (efficiency and infrastructure); the right side shows how it <b>delivers value</b> to customers. In the middle is the value proposition, the "Starbucks Experience": service, convenience and the third place. Tap any block for analysis and evidence; the persona "Digital Loyalist" is at the bottom of the page.'],
+      go: ['business-model'] },
+    { id: 'light', q: ['BMC 上的紅黃綠燈是什麼意思？', 'What do the red, yellow and green lights mean?'],
+      k: [['燈', '紅燈', '黃燈', '綠燈', 'light', 'signal']],
+      a: ['燈號由 Agent 每週自動標示：🟢 一般更新、🟡 特定變化、🔴 重大事件；沒有燈＝本週沒有相關消息。紅燈要有 A 級來源或 2 個獨立來源（C 級不算）。<b>燈號代表有什麼變化，不代表好壞</b>。',
+          'The Agent sets the lights automatically: 🟢 general update, 🟡 specific change, 🔴 major event; no light = no related news this week. Red needs an A-grade source or two independent sources (C does not count). <b>Lights show change, not good or bad.</b>'],
+      go: ['business-model', 'how-it-works'] },
+    { id: 'rewards', q: ['Rewards 會員是什麼？', 'What is Starbucks Rewards?'],
+      k: [['rewards', 'reward', '會員', '集點', '星星', 'loyalty', 'member', 'stars']],
+      a: ['<b>Starbucks Rewards</b> 是星巴克的會員計畫：用 App 點餐或付款可以累積「星星」兌換飲料或餐點。FY2026 第二季起，美國與加拿大改為分級制（Green、Gold、Reserve），用來提高來店頻率。',
+          '<b>Starbucks Rewards</b> is Starbucks\' loyalty program: members earn Stars when they order or pay in the app and redeem them for drinks or food. From Q2 FY2026 it became tiered (Green, Gold, Reserve) in the U.S. and Canada to raise visit frequency.'],
+      go: ['business-model', 'glossary'], src: K10 },
+    { id: 'news', q: ['最近有什麼重要新聞？', 'What is the key news lately?'],
+      k: [['新聞', '消息', '本週', '這週', '頭條', '最近發生', '發生什麼', '最新', 'news', 'headline', 'this week', 'latest', 'happening']],
+      a: function () { return latestNews(); },
+      go: ['updates'] },
+    { id: 'search', q: ['怎麼找以前的新聞？', 'How do I find older news?'],
+      k: [['搜尋', '查', '找', '篩選', '關鍵字', '以前', '趨勢', 'search', 'find', 'filter', 'keyword', 'trend', 'older']],
+      a: ['「06 最新動態」下方的<b>標記新聞紀錄</b>可以依季度、主題篩選，也可以輸入關鍵字搜尋；上面的<b>近兩年季度新聞趨勢</b>可以看每一季新聞集中在哪些主題。',
+          'In "06 Latest updates", the <b>tagged news log</b> can be filtered by quarter and topic or searched by keyword; the <b>two-year quarterly news trends</b> above show which topics each quarter focused on.'],
+      go: ['updates'] },
+    { id: 'how', q: ['網站多久更新？怎麼運作？', 'How often is the site updated?'],
+      k: [['更新', '多久', '運作', '自動', 'agent', '流程', 'update', 'how does', 'work', 'automatic', 'often']],
+      a: ['Agent <b>每天早上 07:17</b>（台灣時間）自動執行：抓資料 → 存證據 → AI 起草 → 程式檢查 → 自動發布 → 留下紀錄。失敗會在 13:17、16:17、19:17 補跑。季度財務數字由維護者登錄。',
+          'The Agent runs <b>every morning at 07:17</b> (Taiwan time): collect data → store evidence → AI draft → code checks → publish → log. If it fails, it retries at 13:17, 16:17 and 19:17. Quarterly financial figures are entered by the maintainer.'],
+      go: ['how-it-works'] },
+    { id: 'tier', q: ['A、B、C 來源標籤是什麼意思？', 'What do the A, B, C source labels mean?'],
+      k: [['來源', '等級', '可信', '引用', 'abc', 'citation', 'source', 'tier', 'reliable', 'trust']],
+      a: ['<b>A</b>＝官方（星巴克財報、SEC 申報、政府資料），可以單獨支持數字與結論；<b>B</b>＝主流媒體、研究報告或對手自己的資料；<b>C</b>＝其他網站，只供參考。點標籤可以打開原文。每日簡報由 AI 產生、沒有人工審核，推論都會標示「推論」。',
+          '<b>A</b> = official (Starbucks filings, SEC, government), enough on its own; <b>B</b> = major media, research or rivals\' own materials; <b>C</b> = other sites, reference only. Tap a label to open the source. Daily briefs are AI-written and not reviewed by a person; inferences are always labeled.'],
+      go: ['how-it-works'] },
+    { id: 'term', q: ['看不懂名詞（例如 bps、同店銷售）怎麼辦？', 'I don\'t understand a term (e.g., bps).'],
+      k: [['名詞', '看不懂', '術語', 'bps', '基點', '意思', 'term', 'jargon', 'define', 'glossary', 'mean']],
+      a: ['「09 名詞解釋」可以搜尋所有名詞，財務名詞附公式和實際數字。例如 <b>bps</b>＝基點，100 bps＝1 個百分點；<b>同店銷售</b>＝開業滿一段時間的門市，銷售比去年多或少。',
+          '"09 Glossary" lets you search every term; financial terms include a formula and real numbers. For example, <b>bps</b> = basis points, 100 bps = 1 percentage point; <b>comparable sales</b> = whether established stores sold more or less than last year.'],
+      go: ['glossary'] },
+    { id: 'team', q: ['這個網站是誰做的？', 'Who made this website?'],
+      k: [['組員', '團隊', '誰做', '作者', '分工', '幾個人', '幾位', '做網站', '誰負責', 'team', 'who made', 'member', 'author']],
+      a: ['BNA 課程第 1 組 Daily Grind 的 5 位組員，指導教授是駱世民老師。「08 團隊分工」有每位組員的分工和自我介紹影片。',
+          'The five members of Group 1, Daily Grind, in the BNA course, taught by Prof. Shihmin Lo. "08 Team" shows each member\'s role and intro video.'],
+      go: ['team'] },
+    { id: 'start', q: ['第一次來，應該從哪裡開始看？', 'First time here — where should I start?'],
+      k: [['開始', '第一次', '新手', '從哪', '怎麼看', '順序', 'start', 'first time', 'begin', 'where']],
+      a: ['建議先看「01 總覽」的 2 分鐘影片和核心問題，再依序看 02 外部環境 → 03 競爭分析 → 04 商業模式 → 05 財務表現（由外到內），最後看 06 最新動態了解最近的變化。',
+          'Start with the 2-minute video and core question on "01 Overview", then 02 External environment → 03 Competition → 04 Business model → 05 Financials (outside in), and finally 06 Latest updates for recent changes.'],
+      go: ['overview', 'environment'] },
+    { id: 'tools', q: ['怎麼切換英文、深色模式或語音導覽？', 'How do I switch language, dark mode or audio?'],
+      k: [['英文', '中文', '語言', '深色', '暗', '語音', '朗讀', '聲音', 'english', 'chinese', 'language', 'dark', 'audio', 'read aloud']],
+      a: ['都在右上角：<b>English／中文</b> 切換語言、<b>◐</b> 切換明亮／深色、<b>🔊</b> 語音導覽（再按一次停止）。每個區塊右上角的 🔊 可以只聽那一段。',
+          'All in the top-right corner: <b>English / 中文</b> switches language, <b>◐</b> switches light/dark, <b>🔊</b> plays the audio guide (press again to stop). The 🔊 on each section plays just that part.'],
+      go: [] }
+  ];
+  byIdRaw('cost').a = byIdRaw('why').a;
+  var SUGGEST = ['about', 'core', 'why', 'future', 'aiview', 'topnews'];
+  var S2T = '營营 業业 獲获 門门 競竞 爭争 對对 價价 聞闻 趨趋 勢势 銷销 數数 費费 運运 財财 報报 員员 組组 詞词 釋释 燈灯 級级 來来 時时 間间 會会 麼么 為为 這这 裡里 讀读 環环 經经 濟济 實实 論论 尋寻 語语 潤润 長长 億亿 萬万 體体 題题 關关 稅税 務务 應应 該该 從从 問问 嗎吗 麥麦 當当 勞劳 幾几 開开 現现 進进 態态 績绩 設设 計计 說说 個个 點点 還还 沒没 變变 誰谁 團团 隊队 與与 錢钱 貴贵 鐵铁 畫画 紅红 黃黄 綠绿 確确 動动 頁页 順顺 換换 聲声 標标 準准 誌志 擬拟 篩筛 選选 員员 歡欢 據据 證证 線线'.split(' ');
+  var T = {}; S2T.forEach(function (p) { if (p.length === 2 && p[0] !== p[1]) T[p[1]] = p[0]; });
+  function norm(s) { return s.toLowerCase().replace(/[一-鿿]/g, function (c) { return T[c] || c; }); }
+  function score(it, q) {
+    var tot = 0;
+    for (var g = 0; g < it.k.length; g++) {
+      var hit = 0; it.k[g].forEach(function (w) { if (has(q, w)) hit = Math.max(hit, w.length); });
+      if (!hit) return 0; tot += 10 + hit;
+    }
+    return tot;
+  }
+  function has(q, w) { if (/^[a-z]{1,3}$/.test(w)) return new RegExp('(^|[^a-z])' + w + '([^a-z]|$)').test(q); return q.indexOf(w) >= 0; }
+  function find(q) { q = norm(q); var best = null, bs = 0; QA.forEach(function (it) { var s = score(it, q); if (s > bs) { bs = s; best = it; } }); return best; }
+  function strip(t) { return norm(t).replace(/[\s?？!！。.,，、:：'’"「」—-]/g, ''); }
+  function resolve(text) {
+    var sq = strip(text), ex = QA.filter(function (it) { return strip(it.q[0]) === sq || strip(it.q[1]) === sq; })[0];
+    if (ex) return ex;
+    var q = norm(text), it = find(text), rs = it ? score(it, q) : 0, ent = entities(q);
+    if (ent && (!it || ent.s > rs)) return ent;
+    var hit = 0; if (it) it.k.forEach(function (g) { g.forEach(function (w) { if (has(q, w)) hit = Math.max(hit, w.length); }); });
+    var ss = (!it || hit <= 3) ? searchSite(text) : null;
+    if (ss && (!it || ss.lcs >= hit + 3)) return ss;
+    return it || ss;
+  }
+  var root, body, input, opened = false, lastLang = null, mode = 'faq';
+  var FAQ = [
+    { t: ['關於這個網站', 'About this site'], ids: ['about', 'start', 'pages', 'how', 'tier', 'evid', 'ai', 'team'] },
+    { t: ['北美經營表現', 'How North America is doing'], ids: ['core', 'why', 'margin', 'rev', 'comp', 'stores', 'gm', 'staff'] },
+    { t: ['策略、洞察與未來', 'Strategy, insight and what\'s next'], ids: ['insight', 'future', 'bmc', 'light', 'rivals', 'price', 'delivery', 'ceo'] },
+    { t: ['新聞與 AI 分析', 'News and AI analysis'], ids: ['aiview', 'news', 'topnews', 'busyq', 'search'] },
+    { t: ['名詞與操作', 'Terms and how to use'], ids: ['term', 'rewards', 'union', 'tools'] }
+  ];
+  var FL = null;
+  function qlang(t) { return /[一-鿿]/.test(t) ? 'zh' : (/[a-z]/i.test(t) ? 'en' : null); }
+  function en() { return FL ? FL === 'en' : document.body.dataset.lang === 'en'; }
+  function L(p) { return en() ? p[1] : p[0]; }
+  function esc(s) { return s.replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+  function byId(id) { return QA.filter(function (x) { return x.id === id; })[0]; }
+  function chips(ids) { return '<div class="dgq-chips">' + ids.map(function (id) { return '<button type="button" class="dgq-chip" data-q="' + id + '">' + esc(L(byId(id).q)) + '</button>'; }).join('') + '</div>'; }
+  function ansHtml(it) {
+    var av = typeof it.a === 'function' ? it.a(it._t || '') : it.a; if (!av) { av = ['目前讀不到這項資料，請到「06 最新動態」查看。', 'This data is not available right now; see "06 Latest updates".']; }
+    var h = '<div>' + L(av) + (it.src ? ' <a class="dgq-ref" href="' + it.src[2] + '" target="_blank" rel="noopener">[' + (en() ? it.src[1] : it.src[0]) + ']</a>' : '') + '</div>';
+    if (it.go && it.go.length) h += '<div class="dgq-go">' + it.go.map(function (p) { return '<a href="#' + p + '">' + (en() ? 'Go to → ' : '去看 → ') + L(PG[p]) + '</a>'; }).join('') + '</div>';
+    return h;
+  }
+  function add(html, who) { var d = document.createElement('div'); d.className = 'dgq-msg dgq-' + who; d.innerHTML = html; body.appendChild(d); body.scrollTop = body.scrollHeight; }
+  function chatMode() {
+    if (mode === 'chat') return; mode = 'chat';
+    body.innerHTML = '<button type="button" class="dgq-back">' + (en() ? '← Back to FAQ' : '← 回到常見問題') + '</button>';
+  }
+  function ask(text, it) {
+    FL = qlang(text);
+    try {
+    chatMode();
+    add(esc(text), 'me');
+    it = it || resolve(text);
+    if (it) { it._t = text; add(ansHtml(it), 'bot'); }
+    else add((en() ? 'Sorry, the site has nothing on that. I can only answer from this site\'s content. Try rephrasing, or one of these:' : '抱歉，網站上找不到這個問題的資料。我只能回答這個網站的內容，可以換個說法，或試試：') + chips(['about', 'core', 'future']), 'bot');
+      } finally { FL = null; }
+  }
+
+  function faq() {
+    mode = 'faq';
+    body.innerHTML = '<p class="dgq-hi">' + (en() ? 'Tap a question to see the answer, or type your own below.' : '點一個問題就能看到答案，也可以在下面直接輸入。') + '</p>' +
+      FAQ.map(function (g, gi) {
+        return '<details class="dgq-cat"><summary>' + esc(L(g.t)) + '<span>' + g.ids.length + '</span></summary>' +
+          g.ids.filter(byId).map(function (id) { return '<details class="dgq-qa" data-q="' + id + '"><summary>' + esc(L(byId(id).q)) + '</summary><div class="dgq-a"></div></details>'; }).join('') + '</details>';
+      }).join('');
+  }
+  function labels() {
+    root.querySelector('.dgq-title').textContent = en() ? 'Site Guide · FAQ' : '導覽小幫手・常見問題';
+    root.querySelector('.dgq-note').textContent = en() ? 'Answers come from this site, not live AI' : '答案來自本站內容，不是即時 AI';
+    input.placeholder = en() ? 'Ask a question…' : '輸入問題…';
+    root.querySelector('.dgq-send').setAttribute('aria-label', en() ? 'Ask' : '送出');
+    root.querySelector('.dgq-fab').setAttribute('aria-label', en() ? 'Open site guide' : '開啟導覽小幫手');
+    root.querySelector('.dgq-x').setAttribute('aria-label', en() ? 'Close' : '關閉');
+  }
+  function sync() { if (!root) return; labels(); var l = en(); if (l !== lastLang) { lastLang = l; faq(); } }
+  function build() {
+    root = document.createElement('div'); root.id = 'dgq';
+    root.innerHTML = '<button type="button" class="dgq-fab"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/><path d="M9.5 9.2a2.5 2.5 0 1 1 3.3 2.4c-.5.2-.8.6-.8 1.1v.3"/><circle cx="12" cy="15" r=".6" fill="#fff"/></svg></button>' +
+      '<div class="dgq-panel" role="dialog" aria-modal="false"><div class="dgq-head"><div><strong class="dgq-title"></strong><span class="dgq-note"></span></div><button type="button" class="dgq-x">✕</button></div><div class="dgq-body" aria-live="polite"></div>' +
+      '<form class="dgq-form"><input type="text" class="dgq-in" autocomplete="off" enterkeyhint="send"><button type="submit" class="dgq-send"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></form></div>';
+    document.body.appendChild(root);
+    body = root.querySelector('.dgq-body'); input = root.querySelector('.dgq-in');
+    root.querySelector('.dgq-fab').addEventListener('click', function () { opened = true; root.classList.add('dgq-open'); sync(); });
+    root.querySelector('.dgq-x').addEventListener('click', function () { opened = false; root.classList.remove('dgq-open'); });
+    var composing = false;
+    input.addEventListener('compositionstart', function () { composing = true; });
+    input.addEventListener('compositionend', function () { composing = false; });
+    root.querySelector('.dgq-form').addEventListener('submit', function (e) { e.preventDefault(); if (composing) return; var v = input.value.trim(); if (!v) return; input.value = ''; ask(v); });
+    body.addEventListener('toggle', function (e) { var d = e.target; if (!d.classList || !d.classList.contains('dgq-qa') || !d.open) return; var a = d.querySelector('.dgq-a'); if (!a.innerHTML) { var it = byId(d.getAttribute('data-q')); it._t = L(it.q); a.innerHTML = ansHtml(it); } }, true);
+    body.addEventListener('click', function (e) {
+      if (e.target.closest('.dgq-back')) { faq(); return; }
+      var c = e.target.closest('.dgq-chip'); if (c) { var it = byId(c.getAttribute('data-q')); ask(L(it.q), it); return; }
+      var a = e.target.closest('a[href^="#"]'); if (a && window.innerWidth <= 700) { opened = false; root.classList.remove('dgq-open'); }
+    });
+    new MutationObserver(sync).observe(document.body, { attributes: true, attributeFilter: ['data-lang'] });
+    sync();
+  }
+  window.DGGuide = { find: function (q) { var it = resolve(q); return it ? (it.id || (it.a && it.a[0] ? String(it.a[0]).replace(/<[^>]+>/g, '').slice(0, 60) : 'entity')) : null; } };
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', build); else build();
+})();
 </script></body></html>"""
 
 
