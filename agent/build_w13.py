@@ -87,12 +87,43 @@ def main() -> int:
     js = t[t.index("const esc="):t.index("const sections=[];")]
     js = js.replace("const D=JSON.parse(document.getElementById('payload').textContent),T=D.text||{},R=D.rscs||{},P=D.perf||{};", "")
     blob = json.dumps(payload, ensure_ascii=False).replace("</", "<\\/")
-    html = PAGE.replace("/*BASE_CSS*/", css).replace("/*W12_HELPERS*/", js).replace("__DATA__", blob)
+    html = PAGE.replace("/*BASE_CSS*/", css).replace("/*DARK_CSS*/", dark_css()).replace("/*W12_HELPERS*/", js).replace("__DATA__", blob)
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text(html, encoding="utf-8")
     print(f"Wrote {OUT} ({OUT.stat().st_size:,} bytes); evidence {len(evidence)}; "
           f"GDELT headlines {len(news_log)}; 8-K {len(payload['k8'])}")
     return 0
+
+
+# Dark-theme look (2026-12-16, scheme A green-gold): deeper green background with a soft glow, a gold
+# line under the header, the current page filled in green in the side menu, gradient page titles, lit
+# section cards, and each section's key line in gold with a highlighter band. It also replaces light-theme
+# colours that had no dark version (impact tags, red/amber KPI numbers, the B source badge, negative bars). {D} stands for the dark root; dark_css() writes the rules
+# once for the theme button and once for a device set to dark when the visitor has not chosen.
+DARK_CSS = r"""{D}{--bg:#08100c;--card:#1b2823;--line:#30433a;--ink:#eef4f1;--muted:#aebdb6;--green:#4bc08f}
+{D} body{background:radial-gradient(1100px 560px at 88% -80px,rgba(0,150,96,.50),transparent 70%) no-repeat fixed,radial-gradient(900px 520px at -8% 108%,rgba(203,162,88,.16),transparent 70%) no-repeat fixed,linear-gradient(180deg,#0d1c16 0%,#08100c 70%) fixed}
+{D} header{background:linear-gradient(90deg,#0a221b 0%,#1e3932 45%,#0d6343 100%)!important;box-shadow:0 2px 0 rgba(203,162,88,.8),0 12px 28px -12px rgba(0,0,0,.95)}
+{D} header button{background:rgba(255,255,255,.07);border-color:rgba(255,255,255,.22)}
+{D} #side{background:linear-gradient(180deg,#112620 0%,#0b1511 55%,#08100c 100%);border-right:1px solid rgba(75,192,143,.18)}
+{D} #side a.on{background:linear-gradient(90deg,#00704a,#18905f);color:#fff;box-shadow:0 8px 18px -8px rgba(0,150,96,.9),inset 0 1px 0 rgba(255,255,255,.18)}{D} #side a.on .n{color:rgba(255,255,255,.85)}
+{D} #side .grp,{D} .crumb{color:#e2bf6b}{D} #side .grp{letter-spacing:.08em}
+@media screen{{D} h1.ph{width:fit-content;max-width:100%;background:linear-gradient(90deg,#ffffff 0%,#c4f0db 45%,#5fd3a1 100%);-webkit-background-clip:text;background-clip:text;color:transparent}}
+{D} .hero,{D} section:where(:not(#timeline,#trends)){background:linear-gradient(160deg,#22392f 0%,#15251e 40%,#0e1814 100%);border-color:rgba(75,192,143,.26);border-top-color:rgba(130,225,182,.45);border-radius:20px;box-shadow:inset 0 1px 0 rgba(255,255,255,.08),0 0 0 1px rgba(0,0,0,.35),0 26px 50px -26px rgba(0,0,0,1)}
+{D} .hero{border-top-color:var(--green)}
+{D} section>h2{position:relative;padding-left:16px}{D} section>h2::before{content:"";position:absolute;left:0;top:.14em;bottom:.14em;width:5px;border-radius:3px;background:linear-gradient(180deg,#e2bf6b,#00704a);box-shadow:0 0 12px rgba(75,192,143,.6)}
+{D} p.take{color:#e2bf6b;text-decoration:underline;text-decoration-color:rgba(226,191,107,.26);text-decoration-thickness:.36em;text-underline-offset:-.16em;text-decoration-skip-ink:none}
+{D} :is(.xc,.chart,.kpi,.rival,.side,.wkc,.aq,.c),{D} section details{background:var(--card)}
+{D} :is(button.member,.gcard,.bmc .cell,.dhc):hover{box-shadow:0 0 0 1px rgba(75,192,143,.55),0 10px 26px -12px rgba(0,150,96,.7)}
+{D} .vid video{box-shadow:0 0 0 1px rgba(75,192,143,.26),0 22px 44px -22px #000}
+{D} .lt.red{background:rgba(228,126,120,.16);color:#f3a7a1}{D} .lt.yellow{background:rgba(228,180,103,.16);color:#efc985}{D} .lt.green{background:rgba(75,192,143,.16);color:#86dcb6}
+{D} .nt.down{border-top-color:var(--red)}{D} .nt.down b{color:var(--red)}{D} .nt.warn{border-top-color:var(--gold)}{D} .nt.warn b,{D} .kc.warn b.cu{color:var(--gold)}
+{D} .src.sB b{background:#3f6c96}{D} rect[fill="#c0392b"]{fill:var(--red)}"""
+
+
+def dark_css():
+    pick = DARK_CSS.replace("{D}", ':root[data-theme="dark"]')
+    auto = DARK_CSS.replace("{D}", ':root:not([data-theme="light"])')
+    return pick + "\n@media (prefers-color-scheme:dark){" + auto + "}"
 
 
 PAGE = r"""<!doctype html>
@@ -246,6 +277,7 @@ a.src.dot{padding:0;gap:0;width:18px;height:18px;justify-content:center;margin:0
 .pos{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:14px;align-items:start}.posmap{position:relative;height:360px;border:1px solid var(--line);border-radius:12px;padding:8px;background:var(--card)}.poscard{border:1px solid var(--line);border-left:4px solid var(--green);border-radius:12px;padding:12px 14px;background:var(--card)}.poscard h4{margin:6px 0 2px;font-size:18px}.poscard .quad{color:var(--green);font-weight:700;margin:0 0 6px}
 @media(max-width:760px){.pos{grid-template-columns:minmax(0,1fr)}.posmap{height:300px}}
 .qwrap{position:relative;height:260px;max-width:760px}
+/*DARK_CSS*/
 </style>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js" defer></script>
 </head>
