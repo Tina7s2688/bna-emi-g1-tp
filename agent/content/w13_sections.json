@@ -880,7 +880,7 @@
    },
    {
     "zh": "持續監測 8-K 的關店與重組公告，評估門市數下降對營收的影響。",
-    "en": "Keep monitoring 8-K closure and restructuring filings and their effect on revenue."
+    "en": "Keep monitoring the company's SEC filings on store closures and restructuring, and their effect on revenue."
    },
    {
     "zh": "Dutch Bros 成長快速，下一期加入同一期間的對手比較。",
@@ -1006,7 +1006,7 @@
   },
   {
    "zh": "10-K／8-K",
-   "en": "10-K / 8-K",
+   "en": "Annual report / current report",
    "d_zh": "美國上市公司向 SEC 申報的年報／重大事件報告。",
    "d_en": "U.S. annual report / current report of material events filed with the SEC.",
    "c": "data"
