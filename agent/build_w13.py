@@ -202,7 +202,7 @@ h1.ph{font-size:clamp(24px,3.2vw,32px);line-height:1.3;margin:0 0 8px}
 .pnav a{display:block;padding:14px 16px;border:1px solid var(--line);border-radius:12px;background:var(--card);text-decoration:none;color:var(--ink)}
 .pnav a b{display:block;font-size:16px;margin-bottom:4px}.pnav a span{font-size:13px;color:var(--muted)}
 .pnav a:hover{border-color:var(--green)}
-.nextp{display:flex;justify-content:flex-end;margin:28px 0 8px}
+.nextp{display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;margin:28px 0 8px}.nextp a:not(.prevp){margin-left:auto}.nextp a.prevp{font-weight:500;color:var(--muted)}
 .nextp a{padding:10px 16px;border-radius:10px;border:1px solid var(--line);background:var(--card);text-decoration:none;font-weight:600}
 header .bar button{white-space:nowrap}
 @media(max-width:480px){header .bar{gap:6px!important;padding-left:10px;padding-right:10px}header .bar button{padding:5px 8px!important;font-size:13px}#audioBtn .zh,#audioBtn .en{display:none!important}}
@@ -479,7 +479,7 @@ const GROUPS=[[null,['overview']],[['分析','Analysis'],['environment','competi
 PAGES.forEach(([id,n,zh,en,qz,qe,secs],k)=>{const d=document.createElement('div');d.className='page';d.dataset.page=id;d.innerHTML=`<div class="crumb">${n} ／ ${L(zh,en)}</div><h1 class="ph">${L(qz,qe)}</h1>${['team','glossary'].includes(id)?'':LEG}`;secs.forEach(sid=>{const el=sid==='hero'?hero:document.getElementById(sid);if(el)d.appendChild(el)});pg[id]=d});
 const left=[...app.children];app.innerHTML='';PAGES.forEach(p=>app.appendChild(pg[p[0]]));left.forEach(e=>pg.overview.appendChild(e));
 pg.overview.insertAdjacentHTML('beforeend',`<section id="pages"><h2>${L('各頁導覽','Explore the pages')}</h2><div class="pnav">${PAGES.slice(1,6).map(p=>`<a href="#${p[0]}"><b>${p[1]} ${L(p[2],p[3])} →</b><span>${L(p[4],p[5])}</span></a>`).join('')}</div></section>`);
-PAGES.forEach((p,k)=>{const nx=PAGES[k+1];if(nx)pg[p[0]].insertAdjacentHTML('beforeend',`<div class="nextp"><a href="#${nx[0]}">${L('下一頁','Next')}：${nx[1]} ${L(nx[2],nx[3])} →</a></div>`)});}
+PAGES.forEach((p,k)=>{const pv=PAGES[k-1],nx=PAGES[k+1];if(pv||nx)pg[p[0]].insertAdjacentHTML('beforeend',`<div class="nextp">${pv?`<a class="prevp" href="#${pv[0]}">← ${L('上一頁','Previous')}：${pv[1]} ${L(pv[2],pv[3])}</a>`:''}${nx?`<a href="#${nx[0]}">${L('下一頁','Next')}：${nx[1]} ${L(nx[2],nx[3])} →</a>`:''}</div>`)});}
 const side=document.getElementById('side');side.innerHTML=GROUPS.map(([g,ids])=>`${g?`<div class="grp">${L(...g)}</div>`:''}${ids.map(id=>{const p=PAGES.find(x=>x[0]===id);return `<a href="#${id}" data-p="${id}"><span class="n">${p[1]}</span>${L(p[2],p[3])}</a>`}).join('')}`).join('');
 const placeSide=()=>{const h=document.querySelector('header').getBoundingClientRect().height;side.style.top=h+'px'};placeSide();addEventListener('resize',placeSide);
 const menuBtn=document.getElementById('menuBtn');menuBtn.onclick=()=>{const o=side.classList.toggle('open');menuBtn.setAttribute('aria-expanded',o)};
