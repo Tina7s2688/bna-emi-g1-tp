@@ -127,7 +127,7 @@ def dark_css():
 
 
 PAGE = r"""<!doctype html>
-<html lang="zh-Hant">
+<html lang="en">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="light dark"><style>:root{color-scheme:light}:root[data-theme="dark"]{color-scheme:dark}@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark}}</style>
 <title>Daily Grind · Starbucks</title><link rel="icon" href="data:image/svg+xml,%3Csvg%20viewBox%3D%220%200%20200%20200%22%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%3E%3Ccircle%20cx%3D%2286%22%20cy%3D%2286%22%20r%3D%2256%22%20fill%3D%22%23f6efe2%22%20stroke%3D%22%231e3932%22%20stroke-width%3D%2216%22/%3E%3Cpath%20d%3D%22M128%20128l40%2040%22%20stroke%3D%22%231e3932%22%20stroke-width%3D%2224%22%20stroke-linecap%3D%22round%22/%3E%3Cg%20transform%3D%22rotate%2825%2086%2086%29%22%3E%3Cellipse%20cx%3D%2286%22%20cy%3D%2286%22%20rx%3D%2226%22%20ry%3D%2236%22%20fill%3D%22%236b3f22%22/%3E%3Cpath%20d%3D%22M86%2052c-9%2011%209%2020%200%2034s9%2022%200%2034%22%20fill%3D%22none%22%20stroke%3D%22%23f6efe2%22%20stroke-width%3D%226%22%20stroke-linecap%3D%22round%22/%3E%3C/g%3E%3C/svg%3E">
@@ -281,7 +281,7 @@ a.src.dot{padding:0;gap:0;width:18px;height:18px;justify-content:center;margin:0
 </style>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js" defer></script>
 </head>
-<body data-lang="zh">
+<body data-lang="en">
 <a class="skip" href="#app">Skip to content</a>
 <header><div class="bar"><button id="menuBtn" type="button" aria-label="Menu" aria-controls="side" aria-expanded="false">☰</button><a class="brand" href="#overview" onclick="if(location.hash==='#overview'||!location.hash){window.scrollTo({top:0,behavior:'instant'});return false}" aria-label="Overview"><svg viewBox="0 0 200 200" width="30" height="30" aria-hidden="true"><circle cx="86" cy="86" r="56" fill="#f6efe2" stroke="#1e3932" stroke-width="16"/><path d="M128 128l40 40" stroke="#1e3932" stroke-width="24" stroke-linecap="round"/><g transform="rotate(25 86 86)"><ellipse cx="86" cy="86" rx="26" ry="36" fill="#6b3f22"/><path d="M86 52c-9 11 9 20 0 34s9 22 0 34" fill="none" stroke="#f6efe2" stroke-width="6" stroke-linecap="round"/></g></svg>Daily Grind</a><span class="hspacer"></span><button id="audioBtn" type="button" aria-pressed="false">🔊 <span class="zh">語音導覽</span><span class="en">Audio guide</span></button><button id="langBtn" type="button">English</button><button id="themeBtn" type="button" aria-label="Toggle light/dark mode"><span lang="zh-Hant" aria-hidden="true">◐</span></button></div></header>
 <aside id="side" aria-label="Pages"></aside><main id="app"></main><footer id="foot"></footer>
@@ -587,8 +587,8 @@ try{const u='https://api.gdeltproject.org/api/v2/doc/doc?'+new URLSearchParams({
 showLive(hs,true)}
 catch(err){showLive([],false)}finally{liveBtn.disabled=false;liveMsg.textContent=''}};
 // language + theme
-const body=document.body,langBtn=document.getElementById('langBtn'),setLang=l=>{body.dataset.lang=l;document.documentElement.lang=l==='zh'?'zh-Hant':'en';langBtn.textContent=l==='zh'?'English':'中文';try{localStorage.setItem('dg-lang',l)}catch(e){}};langBtn.onclick=()=>{stopSpeak();setLang(body.dataset.lang==='zh'?'en':'zh')};try{setLang(localStorage.getItem('dg-lang')||'zh')}catch(e){setLang('zh')}
-document.getElementById('themeBtn').onclick=()=>{const root=document.documentElement,dark=root.dataset.theme?root.dataset.theme==='dark':matchMedia('(prefers-color-scheme: dark)').matches;root.dataset.theme=dark?'light':'dark';try{localStorage.setItem('dg-theme',root.dataset.theme)}catch(e){}};try{const t=localStorage.getItem('dg-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}
+const body=document.body,langBtn=document.getElementById('langBtn'),setLang=l=>{body.dataset.lang=l;document.documentElement.lang=l==='zh'?'zh-Hant':'en';langBtn.textContent=l==='zh'?'English':'中文';try{localStorage.setItem('dg-lang',l)}catch(e){}};langBtn.onclick=()=>{stopSpeak();setLang(body.dataset.lang==='zh'?'en':'zh')};try{setLang(localStorage.getItem('dg-lang')||'en')}catch(e){setLang('en')}
+document.getElementById('themeBtn').onclick=()=>{const root=document.documentElement,dark=root.dataset.theme?root.dataset.theme==='dark':matchMedia('(prefers-color-scheme: dark)').matches;root.dataset.theme=dark?'light':'dark';try{localStorage.setItem('dg-theme',root.dataset.theme)}catch(e){}};try{document.documentElement.dataset.theme=localStorage.getItem('dg-theme')||'light'}catch(e){document.documentElement.dataset.theme='light'}
 // audio guide (Web Speech API): EN British male, zh Taiwan Yating
 const synth=window.speechSynthesis,audioBtn=document.getElementById('audioBtn');let queue=[],speaking=false;
 const voiceFor=l=>{const vs=synth?synth.getVoices():[];if(l==='zh')return vs.find(v=>/yating/i.test(v.name))||vs.find(v=>/zh[-_]TW/i.test(v.lang)&&/hanhan|hsiao|yu|female|mei/i.test(v.name))||vs.find(v=>/zh[-_]TW/i.test(v.lang));return vs.find(v=>/en[-_]GB/i.test(v.lang)&&/\bmale|george|ryan|daniel|thomas|arthur/i.test(v.name)&&!/female/i.test(v.name))||vs.find(v=>/en[-_]GB/i.test(v.lang))||vs.find(v=>/^en/i.test(v.lang))};
