@@ -1,32 +1,110 @@
 {
- "run": "2026-12-16 18:56 UTC",
- "date": "2026-12-17",
+ "run": "2026-12-17 17:13 UTC",
+ "date": "2026-12-18",
  "stale": false,
  "headlines": [
   {
    "title": "Starbucks is giving away 9,900 Glass Bearista Ornaments for free: How to claim today",
    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPX3llb2lERTF1bUZCSEViaW1uNklaUS1YVWhTaFRNNG8wVUw1VkdwaEhMczBkV1FiZ1lJWUhKRXF5c3hkRXRpeVpNOVdXeGR1YmdFenUyWFRnLUtLWHlCSGoyc0hjbklaV2FEZ1VadGVXclU0NXJzcE5kbVdaWkVRa29hQkdYMG5sQlE?oc=5",
    "domain": "mashable.com",
-   "date": "20261216",
+   "date": "20261217",
    "tags": [],
    "via": "Google News RSS"
   },
   {
-   "title": "Cramer's Stop Trading: Starbucks",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5sWW4zWWozMkV6UUFIWUFXS0czMDFwWlJlbDNzaDRNUXpPT3VNR09NTnc1ZWNETlVSUFFLOGNtdTlYb1BZMEl1UVc3UElyLTEyQ1hJUjZnVnlKYXFXWC03Zk9KZWl1TEFjQWVnSHZMaG9xOHRPXzhTMjZSWl9yZw?oc=5",
-   "domain": "cnbc.com",
-   "date": "20261216",
-   "tags": [],
-   "via": "Google News RSS"
-  },
-  {
-   "title": "Starbucks Merry Berry Frappuccino Blended Beverage joins the holiday menu Dec. 17",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOTUItM3Z5T1FXSENOV2VCM01GYVJYV056TnBfVUJqY2NRRF81OUd4dVVXOVFIbHN5cjIwYjRkN19GbHhKRGpjMHBoOEwzRXZrWTMtUDROYzRBZ2Nnc2hraS1PdGt0M1ZtT1JCRGptdm5JVUNiYTNYV2JpTzJhU1ZhZV9COXotRmh6c1dJUWI3U2tWbWo0VDBhc29uVzVweXhrNWJ1bG9Cd3V1QXBIaEotVXYzNmxsX1FQNnpJYw?oc=5",
-   "domain": "about.starbucks.com",
-   "date": "20261216",
+   "title": "Starbucks Just Released A New Holiday Frappuccino—But Fans Have Another Flavor On Their Wish Lists",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWUNkN0U3SW9lNEptTGg4Tk5lTS1hVUI0TVdvVFZaNnBNNEVja1VkbDVrVVQzaUxUc3cxSkZMRnBXT2k5bDNSYk5DRHJ6aVJCNTVjcURJNm1jMW0yQkRqSER3Mm9WSEpBTERmS3NyaDNpRnpXZmpWdWg3VjlMYUNndjdlZXhPeDJYYl8wQVFISnZmSUZuUk83Tms1WQ?oc=5",
+   "domain": "delish.com",
+   "date": "20261217",
    "tags": [
     "menu"
    ],
+   "via": "Google News RSS"
+  },
+  {
+   "title": "Starbucks or Dunkin’? We Found the Better Hot Chocolate for When the Mall Has Broken Your Spirit",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1VVFVJMml2czZmdmJyRklqOGViMzZWdG4tNmc3NEhiOFdRUTY4bVhlLUJyT09wYXROd0hKSHhsYnpWV2EtM2lQY3hhSFI2SlNJLXBVN05RbGdyTWNYck1PNEc1Um1ZVlA1Y2pSc2N4WlgzUWhRUW9TLV9R?oc=5",
+   "domain": "seriouseats.com",
+   "date": "20261217",
+   "tags": [],
+   "via": "Google News RSS"
+  },
+  {
+   "title": "Starbucks Lunar New Year, matcha, and Valentine’s Day merch: First look and how to buy",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNSy0wRFBIYWZTZjlqdF9mems4cVZrY0VhVHdoOUd1MG05WnB5WVFiYjM5dDBCSHhPSGVIYzF6YkRJTzcxVkw3NVBHUmhWcTREVEpwQUx0NUxhQk45UHphNllmYTdiaFVaWFNPUy0td2RsUHZIeGk5bVFYbGsxV2FzeFdzektIMDc4LWtsNmF1OA?oc=5",
+   "domain": "mashable.com",
+   "date": "20261217",
+   "tags": [
+    "menu"
+   ],
+   "via": "Google News RSS"
+  },
+  {
+   "title": "Starbucks’ Merry Berry Frappuccino Is Here for the Holidays — and We Tried It",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPcWVXZGx3clVIVGoxWFdUNnpvb2FxR29rRFFWZnhydk1ub3pPTFV6SnNublFFVC1zOEFOTFFUM3dqMEFHNUdjMWNPOFdOSWJ5Q3pYR2dDRzBqY3Q1OXcxYlJRTkkxNGRVZlpOTHVCVGpUMDlLZW1VUUNWVkxNTmlCallnRlBsVFpsZ01sUHVDSQ?oc=5",
+   "domain": "people.com",
+   "date": "20261217",
+   "tags": [
+    "menu"
+   ],
+   "via": "Google News RSS"
+  },
+  {
+   "title": "Jim Cramer presses Starbucks CEO on a nagging customer problem",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPQjE2QUpETTZtajBLaWJUS3Utb3lJSElnS0pua1JmaWpIRWRXUm9PWGllQ1NSamg0ajBQY1RSMkxZZU8yRVI2MDFDREV6MmNwam9YOThvWGJ4QzJQZHhOeTQzd240VW03ajFZNS1PcFZXT0YwNnp4aUdhQ3RYUThaQ0JvS0FPLWt4WW45ZTBiVVZfdURsWDhZ?oc=5",
+   "domain": "thestreet.com",
+   "date": "20261217",
+   "tags": [
+    "strategy"
+   ],
+   "via": "Google News RSS"
+  },
+  {
+   "title": "Former Starbucks CEO Howard Schultz Invests in Pura Vida Miami",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQNWx6TGxnZ05pbXNLN3BLek5LejYteW5TbmNMV09La0thTUJhSjJMSUNpNjZmSDRwT1FmZzdRNlhNeklLMV8td2lTVnJzYXc4Vnd3OEd1QjZYODEwWEl1SWxVZDU4S2Q0YjVfTXZFQzFJMWRxSkZCam5WVmtibTlaOEFBLUVJREVvdWQyR1lxNjFkSy10YVZDVDhfVjBXZw?oc=5",
+   "domain": "qsrmagazine.com",
+   "date": "20261217",
+   "tags": [
+    "strategy"
+   ],
+   "via": "Google News RSS"
+  },
+  {
+   "title": "Starbucks founder Howard Schultz invests in, joins board of Pura Vida Miami",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONWRHRVN5ZEJ0T1Byd1hUOUtRTllfU1JZcU14NUVqYlJCMHh4cWQ3X3RVMk9nUFpfbGU2cmNmaHBYaGRQVUN0bmxwNFRraWJpdlRKWEtKQ3lqZzdTR3F3aHFwM2RaWGNMbnpmbkFTTGpYUVVSamgwUGs2a0ppSUJSYjFacmViMnMzcVFOdG43a0JFS3JoSGFuV0xzSmFIcHlWYjFLeGtOb04tOTBo?oc=5",
+   "domain": "app.dealroom.co",
+   "date": "20261217",
+   "tags": [
+    "strategy"
+   ],
+   "via": "Google News RSS"
+  },
+  {
+   "title": "Starbucks brings back a holiday menu favorite today with a new edible red bow",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPd3o4bUZ0cGlxM0dTc3JyVzZMWEJkdHR5LV84Rm9SYkN0dmpDdGlhUVFHOWdNbUVNX2Zob1Zkal9iZkltcGQ5YmpQcE9PazNqWkIyb0Q3cDg2bEdIWGJkZjg0UDVLWEtKMHRNUHR4RUlmRFo4a1RCN1VoRG1pcENQTERfTnJCbkdzQ2dGRFdsQ3RwVnhvc21lRU9LUzVKX1dyZ1JYaFhxSFBNLWo5U05wN1ZRR0NMUFhkR2tKOVVjcll0ekM2RWtaTDRR?oc=5",
+   "domain": "yahoo.com",
+   "date": "20261217",
+   "tags": [
+    "menu"
+   ],
+   "via": "Google News RSS"
+  },
+  {
+   "title": "Former Starbucks CEO Schultz invests in café chain Pura Vida Miami",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQSWlULXhRMXctZFZKN0dWTVhLUG5xT2VmRTRwRGVQMENEdTRlU2VqM2lyTnNMNUhvbk9aVUJub3NsTF9RZTFBcXRwR1dCN0kyWno2SzZUTF9Ld2JhN2x5bzQzMzBUQ2tSMzg5VEF4ajNpQjJjNzFnakYzQ2xoc0gxYWV3anM2MjFCUlFWSm1CR21HSzg?oc=5",
+   "domain": "chainstoreage.com",
+   "date": "20261217",
+   "tags": [
+    "strategy"
+   ],
+   "via": "Google News RSS"
+  },
+  {
+   "title": "The Grange Starbucks in Tumwater",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9pMHdkZVpKS3VhcGowWW9XNkwzTWE2QVRRcnluVGdJcEFDU2N3aTY5OUlUZzZ5Szd3cWNPWjNTbTQzMHFWTkY4SzdBQ3JiQ3Q5OGNmWVBWLXdDazBUWnBLTm1PVHQtRnd6ZlhoM2VkYw?oc=5",
+   "domain": "atlasobscura.com",
+   "date": "20261216",
+   "tags": [],
    "via": "Google News RSS"
   },
   {
@@ -40,11 +118,13 @@
    "via": "Google News RSS"
   },
   {
-   "title": "What Starbucks Doubters Overlooked",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOemI5TW5vLWtUMGJHejhvVXhfby1weldTVzc0dXhzWi14ZFdqVGZ2WHl1M3g2VXY4QmFCV2lyeUcwSmtZc2pWVTdIZVdtanplbk1JZ3lqNlNNMlQ3YXJnMXo3V0hCWXFheFRyU19tUjUwdXJPOHl6eUZobE05UGREYjllemc5VzZMWEZ3dk5neWxwSzJ5Ti11cGxR?oc=5",
-   "domain": "finance.yahoo.com",
+   "title": "Starbucks Merry Berry Frappuccino Blended Beverage joins the holiday menu Dec. 17",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOTUItM3Z5T1FXSENOV2VCM01GYVJYV056TnBfVUJqY2NRRF81OUd4dVVXOVFIbHN5cjIwYjRkN19GbHhKRGpjMHBoOEwzRXZrWTMtUDROYzRBZ2Nnc2hraS1PdGt0M1ZtT1JCRGptdm5JVUNiYTNYV2JpTzJhU1ZhZV9COXotRmh6c1dJUWI3U2tWbWo0VDBhc29uVzVweXhrNWJ1bG9Cd3V1QXBIaEotVXYzNmxsX1FQNnpJYw?oc=5",
+   "domain": "about.starbucks.com",
    "date": "20261216",
-   "tags": [],
+   "tags": [
+    "menu"
+   ],
    "via": "Google News RSS"
   },
   {
@@ -58,12 +138,48 @@
    "via": "Google News RSS"
   },
   {
+   "title": "What Starbucks Doubters Overlooked",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOemI5TW5vLWtUMGJHejhvVXhfby1weldTVzc0dXhzWi14ZFdqVGZ2WHl1M3g2VXY4QmFCV2lyeUcwSmtZc2pWVTdIZVdtanplbk1JZ3lqNlNNMlQ3YXJnMXo3V0hCWXFheFRyU19tUjUwdXJPOHl6eUZobE05UGREYjllemc5VzZMWEZ3dk5neWxwSzJ5Ti11cGxR?oc=5",
+   "domain": "finance.yahoo.com",
+   "date": "20261216",
+   "tags": [],
+   "via": "Google News RSS"
+  },
+  {
    "title": "Starbucks CEO Brian Niccol goes one-on-one with Jim Cramer",
    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNcnU3d1NqdHhBa0g5aHV1bDZ1WGhvMFkwanBfVHJDY3I1M2k1UmE4bGkwdUV0a29JbEt0dko3S2RLeU9qVXkyb29HRkhmY0FWXzZlRlcxajJnTHZnRU9ETU9hd0hpTENxVG9KbEdrWjlzaDRONHBBbVdUVWk3SlIzTkxPQmJYMGlmQlJJUjJEUzlyeXJHUktiSEhTV0NHTUZreDBv?oc=5",
    "domain": "cnbc.com",
    "date": "20261216",
    "tags": [
     "strategy"
+   ],
+   "via": "Google News RSS"
+  },
+  {
+   "title": "Cramer's Stop Trading: Starbucks",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5sWW4zWWozMkV6UUFIWUFXS0czMDFwWlJlbDNzaDRNUXpPT3VNR09NTnc1ZWNETlVSUFFLOGNtdTlYb1BZMEl1UVc3UElyLTEyQ1hJUjZnVnlKYXFXWC03Zk9KZWl1TEFjQWVnSHZMaG9xOHRPXzhTMjZSWl9yZw?oc=5",
+   "domain": "cnbc.com",
+   "date": "20261216",
+   "tags": [],
+   "via": "Google News RSS"
+  },
+  {
+   "title": "Starbucks Christmas Menu ’26 Review",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTHNHaVpoQ0hpWnZJcDF3ckF2MUh1OXJVWFlpejZtWTFMc0VlUFlSNlFjV1QwaTk0VWhrUXlNY3V2bUc3azhpb0JVZmNVVjgyRllRZnRCNG1BZk1TdTgzc2dfcG1hME9PUzluRW9QU2lXXzEteUw0Mm5KN1pGUnhFZg?oc=5",
+   "domain": "nashuproar.org",
+   "date": "20261216",
+   "tags": [
+    "menu"
+   ],
+   "via": "Google News RSS"
+  },
+  {
+   "title": "This Staten Island Starbucks just closed for good: Here’s what we know",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSVIzVnlOdExVd3hoU3VjZk9hWF8tLXhlWXpheVRyOXFHVVBQdEg5WGlqZy1nbm1PeEN0Rm5Xb3N1a3BTNXllY0ZnU1MwZ3Bqbk9mVVAwU2FTWUFzTUlva0stb2paR3lGaGVfQV9jcFEwTm9uZHRyX0RNVzdIR3k5VWVndFQ5bk9KSWFlVlVhSEVINWt6SVFJN19JMmZrVWlJT2NXbV9iSlMyUnJ0Umc?oc=5",
+   "domain": "silive.com",
+   "date": "20261216",
+   "tags": [
+    "closures"
    ],
    "via": "Google News RSS"
   },
@@ -76,21 +192,19 @@
    "via": "Google News RSS"
   },
   {
-   "title": "Starbucks Puts Local Personalities and Everyday Rituals at the Heart of MENA Campaign — LBB",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB6SWlUNDlkVFdBMlJlSm9vbFBWVXByQ1E2dHUtZkdrN0pvRkRGV1FKNTgxLUNmSHh4SFc2Z19RRklkWERrZDJHdEZyLW94YnZxemt5REt5RTczSUF3aEgwajVQNlRmU1FFU1V3VEJjcnpIQ2oyZ0E?oc=5",
-   "domain": "lbbonline.com",
+   "title": "Woman allegedly suffers seizure, crashes into Central Ohio Starbucks",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNMF9Mb0lfZzF2T3B1OGpnb2g3R0gzMVpmZDJMV1VsRUdnTU0xU3o2ZUUydXpQb0tEekJTY1JxRnJQUXFvWG1SRm01RVl6OXZJY2pUQU5jY3d3RVM5eDAyeThfTWpvQ3Z5RzZkcEJUVEU1S3hpOE1kZERYb3VIeUNoNndEUjJMb3dPQmR4Q2RJeXY4Zk9vX2tDUjRYajdrUGdaM0p1M0d3aWxXelc4YURSa0duU1NkUHRLTDJSTkdMaGE5a3d2RENrLQ?oc=5",
+   "domain": "614now.com",
    "date": "20261216",
    "tags": [],
    "via": "Google News RSS"
   },
   {
-   "title": "Market Chatter: Starbucks CEO Says'Back to Starbucks' Is Now a Growth Plan",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOalFTQTFWaGdNcV93X0tDYjE4alg1YV9SSm9vRVdKdmRvUDB3WDdoX19Ga2YtVmhyNUZ5ZFJPZlNYRnVicGdHTHFpZnpIcGVhcGF2WVJ2eHotMlpQOU90ODdmOW5lTDJFZms2REplaDBRZ1oxU0xIemtxYmF4Mk5NUzIxT0dINU9obnpaQXhzUHdoajFGTzhYaV9pM0dPUXY1eGNOTw?oc=5",
-   "domain": "moomoo.com",
+   "title": "Soon, Your Rivian Can Order Your Starbucks Before You Get There",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNRDloVXNOOVkwRHRiTGtJSUdfQUtCTEtHaEM5TVJNZElhZkNwMTdsczZ1OXVQYm8wanZLU042R2c2dE1MRjdSeTRCN3ZoNVdoaC04MU9IQkRZeGRtY0kxWE9GaFJCYmRZUEhGOU5tYXRMaVoyRE9BSzdwWEJadXRxd2hZWTcyWHgxeEMyQ1B2Zw?oc=5",
+   "domain": "motortrend.com",
    "date": "20261216",
-   "tags": [
-    "strategy"
-   ],
+   "tags": [],
    "via": "Google News RSS"
   },
   {
@@ -104,17 +218,9 @@
    "via": "Google News RSS"
   },
   {
-   "title": "Soon, Your Rivian Can Order Your Starbucks Before You Get There",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNRDloVXNOOVkwRHRiTGtJSUdfQUtCTEtHaEM5TVJNZElhZkNwMTdsczZ1OXVQYm8wanZLU042R2c2dE1MRjdSeTRCN3ZoNVdoaC04MU9IQkRZeGRtY0kxWE9GaFJCYmRZUEhGOU5tYXRMaVoyRE9BSzdwWEJadXRxd2hZWTcyWHgxeEMyQ1B2Zw?oc=5",
-   "domain": "motortrend.com",
-   "date": "20261216",
-   "tags": [],
-   "via": "Google News RSS"
-  },
-  {
-   "title": "Woman allegedly suffers seizure, crashes into Central Ohio Starbucks",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNMF9Mb0lfZzF2T3B1OGpnb2g3R0gzMVpmZDJMV1VsRUdnTU0xU3o2ZUUydXpQb0tEekJTY1JxRnJQUXFvWG1SRm01RVl6OXZJY2pUQU5jY3d3RVM5eDAyeThfTWpvQ3Z5RzZkcEJUVEU1S3hpOE1kZERYb3VIeUNoNndEUjJMb3dPQmR4Q2RJeXY4Zk9vX2tDUjRYajdrUGdaM0p1M0d3aWxXelc4YURSa0duU1NkUHRLTDJSTkdMaGE5a3d2RENrLQ?oc=5",
-   "domain": "614now.com",
+   "title": "Opinion: Walmart, Costco and Starbucks Multiples Are “Frankly Indefensible,” per Ed Elson. Who Falls First?",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMGpjbGZTY0tTMGVQM0g1aEpTOHpETE5jelAxYVRjcUVXMmtEYmg3VldCYU5DYTVNUFFER201NzVsQ243UkVjVms1cnFXMmRodnFBWk9IdkJtN0t1YS0tYVpVNGdyUnc0XzhNM3Y5MGxkcGZYTk5Ddjl1UkpRenFlV29BUGt0OWgtT051bEYwdWFYaXpVak15dXNWUVMyU1JVRWxvQjFoSWhqY00?oc=5",
+   "domain": "finance.yahoo.com",
    "date": "20261216",
    "tags": [],
    "via": "Google News RSS"
@@ -148,14 +254,6 @@
    "via": "Google News RSS"
   },
   {
-   "title": "Starbucks partnership helps ASU graduate learn balance, pursue her passion",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPRjYyWTZ2T0tWcU1DT2lKUzU3NmZwS1BOWlBZWmI4dG1KVlJLOFJzOWtLcUlkb1loNlBqN0xpNGg0T3M4cGpldzJ5RmJmWmp5UjBTblJZTDdiMVA2Zi1BN1Bad0Z1ZVRLa1F0UklCSHdfY05oM2hfTVJxVUhqckRQRmZVUEtIYmUtSVQyRW42Y0VjQ2pfWHlJT1VPdnJMWHRkclJ0RWpvcHZMd0VPcU9pN05RNUQwQQ?oc=5",
-   "domain": "news.asu.edu",
-   "date": "20261215",
-   "tags": [],
-   "via": "Google News RSS"
-  },
-  {
    "title": "Buffalo Starbucks workers still lack contract 5 years after union vote",
    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMWljR0w3QmRMdGN0X3lGRkNiT2hLd0I1NFQwaF9TWnNWR1MxcVI4VEZxNEloeFVUS0R1blR3U1NRbG1SdkI4bXNsbXhxTVN2aGx1S3ZFX2FzNVotUkMzVHJvS1VTcGEtcUhNUFdpa0tzY1RLaXBWRUxZZG1oT2g0aTd1eFNuV1J1MW9oTWFWbHpNSGhoczd6aXVXMTltSVpJUUFscGc0ZmRIYldUMmNETFlHa2VIMHdwc0ww?oc=5",
    "domain": "newyorkupstate.com",
@@ -184,92 +282,6 @@
     "strategy"
    ],
    "via": "Google News RSS"
-  },
-  {
-   "title": "Tennessee confirms proposed H-1B visa restrictions would not affect Starbucks' 30M deal",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOcXBpYzFTUmc5MGJsUGN1V1B4d09FUTVmdE5WSF9TUmFnMWpwbUc2cExobU1NdTJHNkR4VnZENjJtUDdPbG9KZUoyMUJzUHVOTkg3NElSbHFTWjFQakZ0OXozcHJsQUdfbzNvVExqTG5hS09PSnNsNEt1dW5fYktoTkpZQzFmOUJjUDV1cXRuMEg4QTNiVEtaU1YtazRBUklEZ2tyd2M2bV9jUEloWmFBVzFpdFZ2dw?oc=5",
-   "domain": "fox17.com",
-   "date": "20261215",
-   "tags": [],
-   "via": "Google News RSS"
-  },
-  {
-   "title": "Vision for 10-story development on Capitol Hill Starbucks Roastery site: preservation, ‘Sixth Migration,’ and long-term investment",
-   "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPWWZ1Rm5mWXpfYU8wRmJMckpWNmJwUUplRnRGU0ZCbHNaQUdiVXNNRm1ZOUlJdWFTY0U3RlRBLU94VEhCUHU1cWxjZE12Wl9ydzNNNlFnZEtnNUFITnRRSWQzSEU1MUtfUll3N1VIcTBlMm82aUpzWDkyRjJjUFFYWWtiVk1NZXgwUjgtdzREaVdaNFNIeFUyUDEwamlGZEpLZm5jQk90T0N1MUFDUUdnMG4zWG5YUDlzWnIxWXlIVElzX01CbnJzXy1KUGVoaEZmNVRTQ183N2U3QUVmTlVocjRYb0ZxcnF2NE1vOWxmZE9SZjdKMjNrVkx0eU04Zw?oc=5",
-   "domain": "capitolhillseattle.com",
-   "date": "20261215",
-   "tags": [],
-   "via": "Google News RSS"
-  },
-  {
-   "title": "Starbucks gives away nearly 10,000 limited-edition Glass Bearista Ornaments, there could still be time to snag one",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE4yQmhid2YxT1M4T29UME5xNmlwdk9ucUM3MnppMUM2dHJIZ1dKM2lPVGVuenRQc2cwczRjdjhydDhUSk5vTGtSYXR4YkctV1g0c2pTN2haWGVQdThzOVRqUE00MWtJYnFQeVdhelhJcEdnRjdJaDVsSQ?oc=5",
-   "domain": "mynorthwest.com",
-   "date": "20261215",
-   "tags": [],
-   "via": "Google News RSS"
-  },
-  {
-   "title": "Starbucks Workers Have Earned 21,000 Free Online Degrees. A Success?",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNMDhLUkJjUDBsLW5PVGtzOHVJTUhUWUp0cGJvZzhPOFRpSHlodmFWUmlPTE9IaEZSa0dRYjhlQTgwMDYzaFFPRDhmODVpbUd0YlFDZ01jNW5sbHdXNG5kaW1sZFRGd053ZUFzQ0pYTDFhVmVVcXNDN1NTTVVKdXM1cENrWG9rcmstM21Bc2owSUZaNG9WeEkxRzg0Z2RFOWg1VjNPMWtVeEQ5OFVFUmRDOURxQmp4NDFELV9oeTh3?oc=5",
-   "domain": "forbes.com",
-   "date": "20261215",
-   "tags": [
-    "labor"
-   ],
-   "via": "Google News RSS"
-  },
-  {
-   "title": "Plan emerges for former Starbucks Reserve roastery on Capitol Hill",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMl9pX2t2b19sSkdlR0MxeEJkeUJwQUNEOE83ZWZGWHQyX1pDakIxZDNSMjdRczVDT01lNURWSGlmT290cm4zSmZDN1plVkh3bGJ3dzB3ajZLQ0lYU3c0RmdubGx6MlRUUWt3WXVjSU1wYnRQTnFaZ0VtT3p4dmMzN25KbXdkVFc4Ry0tYUpTc3hvb1FCOUJlY1lEYlVKWVltd1N5b3VXemQ?oc=5",
-   "domain": "bizjournals.com",
-   "date": "20261215",
-   "tags": [
-    "strategy"
-   ],
-   "via": "Google News RSS"
-  },
-  {
-   "title": "Students and Others Pen New Artwork for Ketchum Starbucks",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQV1dwRmVLSjlvdlJCWE5zQUJZcUdxVTlkaTBnZEpFcnVfUXBkYzhDaGFGeFZaSWRMOWQyMUpzcUNJSkxudV84b1NqS3E2ZUVUOHBhYXBpM1dQS09tMEJFWVRwSGJEX2RySmVVc2Nrc0JDTXZ3ZW56UEdVT1pSUkRXcjNPRnRkclNvV1F4eGpVRUVibmdhQnBBLUNVNF9pTmJUTDVrVXFUNElfNDJZLVBhMHlnMDlrQmt0Umc?oc=5",
-   "domain": "eyeonsunvalley.com",
-   "date": "20261215",
-   "tags": [],
-   "via": "Google News RSS"
-  },
-  {
-   "title": "Dunkin' Vs Starbucks: Which Brand Sells Cheaper Coffee Pods?",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOZ2tZaTByVWk2VjBiaGljdVcycWs5NFJBblVfY3NlcGc5UmZDT0Q4cjVkc2NGdE03THBRTkZpUlBWeThaQTBaZWpHX3hEazVIVnBNUFpTOUdEZzFfZ01CeHI3UHpQQUVOUUFvSzlWVTl2UHk3aldaendLejZ3cDdOcUxXOGJ1Ykk?oc=5",
-   "domain": "thedailymeal.com",
-   "date": "20261215",
-   "tags": [],
-   "via": "Google News RSS"
-  },
-  {
-   "title": "Starbucks-Visitor Center a Place to Log In and Log Out",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdER0M0p2amJZVzZoSlFDOFYtSnZXWjA1YlhkaVdkSHBTZFZWd25XcUlQZE9CVXlMMXYxMEpCRHFONnBhVzA1VkRFMjhxVFhUQ0lYamZtXzFFdGdYRlMtZ04xTTB4SWk1MExxU1drajNxeG1zYW1ONmticVd6cFNmZlpaNFQ4eEx1cXQ4ZVZ3ajZ2OEF0NlNXWGNncWNNTkI5YU1R?oc=5",
-   "domain": "eyeonsunvalley.com",
-   "date": "20261215",
-   "tags": [],
-   "via": "Google News RSS"
-  },
-  {
-   "title": "This Guy Balks After He’s Expected To Pay $46 Starbucks Bill To Continue “Pay It Forward” Chain At Drive-Thru",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5KcExpSlhsdTlCOWxQRk4xc3hBOEtLT3VXa2YxQW8tVHJQZ2NkYkRXZklrM2FpbndVeFMtMFpCcUxWNVc1TThlek04SktGVWNPdEVETTRkcGkyamtYeXpCem90SFU3ajZxeTd5akJXSk9JUQ?oc=5",
-   "domain": "boredpanda.com",
-   "date": "20261215",
-   "tags": [],
-   "via": "Google News RSS"
-  },
-  {
-   "title": "Starbucks adds protein pancakes, seasonal sweets to winter menu",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQcnBtOVBMOVBwZ2phLXljNzM4UjhtNVU2YWtWbG54dm9WN1lUdE9RemRNVW1XQlcwODg3RmJTQjdSb1BzQUR0eHpsdG12MUdWdFJ5aGdsbzFyRk94Q3FIdkY1ZWRpdUlRSElLdU1nMnZocE5VR3hES2tzZkFZa1BRSWhtNFlLYk5oekJiZ3JjLVB4UWtHcUR3eWpBZ2JuY3k1QWFR?oc=5",
-   "domain": "bakemag.com",
-   "date": "20261215",
-   "tags": [
-    "menu"
-   ],
-   "via": "Google News RSS"
   }
  ],
  "tags": [
@@ -285,8 +297,8 @@
   },
   {
    "tag": "closures",
-   "count": 0,
-   "share": 0.0,
+   "count": 1,
+   "share": 0.033,
    "base": 0.076,
    "bmc": [
     "cost_structure",
@@ -296,8 +308,8 @@
   },
   {
    "tag": "labor",
-   "count": 3,
-   "share": 0.1,
+   "count": 2,
+   "share": 0.067,
    "base": 0.235,
    "bmc": [
     "key_resources",
@@ -307,8 +319,8 @@
   },
   {
    "tag": "menu",
-   "count": 5,
-   "share": 0.167,
+   "count": 9,
+   "share": 0.3,
    "base": 0.288,
    "bmc": [
     "value_propositions"
@@ -338,8 +350,8 @@
   },
   {
    "tag": "strategy",
-   "count": 6,
-   "share": 0.2,
+   "count": 8,
+   "share": 0.267,
    "base": 0.095,
    "bmc": [
     "key_activities"
@@ -348,65 +360,61 @@
   }
  ],
  "ai": {
-  "stance": "supports",
-  "summary_en": "Recent headlines support the 'Back to Starbucks' turnaround, highlighting CEO Brian Niccol's shift toward a growth-oriented strategy. While operational challenges like union negotiations persist, new technological integrations and menu innovations suggest a focus on long-term recovery for North America stores.",
-  "summary_zh": "近期新聞支持星巴克的「回歸星巴克」轉型計畫，強調執行長 Brian Niccol 已將重心轉向成長策略。儘管工會談判等營運挑戰依然存在，但新技術整合與菜單創新顯示出北美門市長期復甦的潛力。",
+  "stance": "mixed",
+  "summary_en": "Recent reports suggest Starbucks' turnaround is gaining momentum through menu innovation and leadership focus, though persistent labor tensions and store closures in North America highlight ongoing operational challenges that may continue to pressure profit margins.",
+  "summary_zh": "近期報導顯示星巴克的轉型正透過菜單創新與領導層聚焦獲得動能，然而北美持續的勞資緊張與門市關閉，凸顯了可能持續壓縮利潤率的營運挑戰。",
   "points": [
    {
-    "en": "CEO Brian Niccol has transitioned the 'Back to Starbucks' initiative into a formal growth plan, signaling a strategic shift for North America operations.",
-    "zh": "執行長 Brian Niccol 已將「回歸星巴克」計畫轉型為正式的成長策略，顯示北美營運的戰略調整。",
+    "en": "CEO Brian Niccol indicates the turnaround strategy is gaining steam, suggesting potential for improved operational efficiency in North America.",
+    "zh": "執行長 Brian Niccol 表示轉型策略正加速推進，顯示北美營運效率有望提升。",
     "headlines": [
-     7,
-     10,
-     14,
-     20
+     16,
+     25,
+     30
     ],
     "bmc": [
-     "key_activities",
-     "value_propositions"
+     "key_activities"
     ],
     "major": true,
     "pestel": [
      "economic"
     ],
-    "infer_en": "This strategic pivot could lead to improved operational efficiency and profitability in North America stores.",
-    "infer_zh": "此戰略轉向可能帶動北美門市營運效率與獲利能力的提升。"
+    "infer_en": "This leadership focus could eventually help stabilize North America operating margins.",
+    "infer_zh": "此領導層的聚焦可能最終有助於穩定北美營運利潤率。"
    },
    {
-    "en": "Ongoing labor disputes and unionization efforts in North America continue to present operational and reputational risks.",
-    "zh": "北美持續進行的勞資糾紛與工會化運動，仍對營運及品牌聲譽構成風險。",
+    "en": "Ongoing labor disputes and unionization efforts in North America remain a point of friction that may impact long-term operational stability.",
+    "zh": "北美持續的勞資糾紛與工會化努力仍是摩擦點，可能影響長期營運穩定性。",
     "headlines": [
-     4,
-     18
+     12,
+     28
     ],
     "bmc": [
-     "key_resources",
-     "key_activities"
+     "key_resources"
     ],
     "major": true,
     "pestel": [
-     "legal",
-     "social"
+     "social",
+     "legal"
     ],
-    "infer_en": "Persistent labor tensions could potentially impact store service consistency and labor costs in North America.",
-    "infer_zh": "持續的勞資緊張關係可能會影響北美門市的服務一致性與人力成本。"
+    "infer_en": "Persistent labor issues could continue to create cost headwinds for North America stores.",
+    "infer_zh": "持續的勞資問題可能會繼續為北美門市帶來成本阻力。"
    },
    {
-    "en": "The integration of Starbucks ordering into Rivian vehicles suggests a focus on enhancing digital convenience for North America customers.",
-    "zh": "將星巴克點餐系統整合至 Rivian 車輛中，顯示公司致力於提升北美顧客的數位便利性。",
+    "en": "Specific store closures in North America suggest a continued refinement of the physical footprint as part of the broader turnaround effort.",
+    "zh": "北美特定的門市關閉顯示作為廣泛轉型努力的一部分，實體版圖正持續進行調整。",
     "headlines": [
-     12
+     19
     ],
     "bmc": [
-     "channels",
-     "customer_relationships"
+     "channels"
     ],
-    "major": false,
+    "major": true,
     "pestel": [
-     "technological"
+     "economic"
     ],
-    "infer_en": "Technological partnerships may help increase transaction volume and customer loyalty in North America.",
-    "infer_zh": "技術合作夥伴關係可能有助於提升北美市場的交易量與顧客忠誠度。"
+    "infer_en": "Strategic closures might be an attempt to improve overall North America profitability.",
+    "infer_zh": "策略性的關店可能是為了改善北美整體的獲利能力。"
    }
   ]
  },
