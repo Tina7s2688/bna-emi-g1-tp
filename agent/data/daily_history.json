@@ -131,5 +131,16 @@
   "source": "Google News RSS",
   "done": "2026-12-18 16:49 UTC",
   "by": "backup"
+ },
+ {
+  "date": "2026-12-20",
+  "n": 30,
+  "stance": "mixed",
+  "summary_en": "Recent headlines highlight ongoing product innovation and expansion in North America, yet external investor shifts and social pressures suggest potential headwinds for the brand's recovery strategy.",
+  "summary_zh": "近期新聞強調了北美市場的產品創新與擴張，但外部投資者動向與社會壓力顯示品牌復甦策略可能面臨挑戰。",
+  "top": "menu",
+  "source": "Google News RSS",
+  "done": "2026-12-20 01:57 UTC",
+  "by": "main"
  }
 ]
