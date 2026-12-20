@@ -142,5 +142,16 @@
   "source": "Google News RSS",
   "done": "2026-12-20 01:57 UTC",
   "by": "main"
+ },
+ {
+  "date": "2026-12-21",
+  "n": 30,
+  "stance": "mixed",
+  "summary_en": "Recent headlines highlight ongoing product innovation and expansion efforts in North America, while also noting persistent operational challenges and investor skepticism regarding the company's strategic direction.",
+  "summary_zh": "近期新聞強調了北美市場的產品創新與擴張，同時也指出持續的營運挑戰以及投資人對公司策略方向的疑慮。",
+  "top": "menu",
+  "source": "Google News RSS",
+  "done": "2026-12-20 16:07 UTC",
+  "by": "backup"
  }
 ]
