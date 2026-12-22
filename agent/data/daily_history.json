@@ -164,5 +164,16 @@
   "source": "Google News RSS",
   "done": "2026-12-21 17:58 UTC",
   "by": "backup"
+ },
+ {
+  "date": "2026-12-23",
+  "n": 3,
+  "stance": "unrelated",
+  "summary_en": "Recent headlines regarding executive departures and private investments by former leadership do not directly impact the current financial performance or operational strategy of North America Starbucks stores.",
+  "summary_zh": "近期關於前高管離職與前領導層私人投資的新聞，並未直接影響星巴克在North America門市目前的財務表現或營運策略。",
+  "top": "strategy",
+  "source": "Nation's Restaurant News RSS",
+  "done": "2026-12-22 18:01 UTC",
+  "by": "backup"
  }
 ]
