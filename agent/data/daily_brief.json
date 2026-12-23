@@ -1,37 +1,16 @@
 {
- "run": "2026-12-22 17:58 UTC",
- "date": "2026-12-23",
+ "run": "2026-12-23 17:53 UTC",
+ "date": "2026-12-24",
  "stale": false,
  "headlines": [
   {
-   "title": "Church’s Texas Chicken names former Starbucks executive as CFO",
-   "url": "https://www.nrn.com/quick-service/church-s-texas-chicken-names-former-starbucks-executive-as-cfo",
-   "domain": "nrn.com",
+   "title": "Starbucks reveals its 5 most viral drinks of 2026",
+   "url": "https://www.wqad.com/article/news/nation-world/starbucks-5-most-viral-drinks-2026/507-a6b507d6-8671-464e-8998-73d10afa06a8",
+   "domain": "wqad.com",
    "date": "20261222",
    "tags": [
-    "strategy"
-   ],
-   "via": "Nation's Restaurant News RSS"
-  },
-  {
-   "title": "Church’s Texas Chicken hires Starbucks vet as CFO",
-   "url": "https://www.restaurantdive.com/news/churchs-texas-chicken-hires-marc-munson-cfo/886449/",
-   "domain": "restaurantdive.com",
-   "date": "20261221",
-   "tags": [
-    "strategy"
-   ],
-   "via": "Restaurant Dive RSS"
-  },
-  {
-   "title": "Former Starbucks CEO Howard Schultz invests in Pura Vida Miami",
-   "url": "https://www.nrn.com/fast-casual/former-starbucks-ceo-howard-schultz-invests-in-pura-vida-miami",
-   "domain": "nrn.com",
-   "date": "20261217",
-   "tags": [
-    "strategy"
-   ],
-   "via": "Nation's Restaurant News RSS"
+    "menu"
+   ]
   }
  ],
  "tags": [
@@ -69,8 +48,8 @@
   },
   {
    "tag": "menu",
-   "count": 0,
-   "share": 0.0,
+   "count": 1,
+   "share": 1.0,
    "base": 0.288,
    "bmc": [
     "value_propositions"
@@ -100,8 +79,8 @@
   },
   {
    "tag": "strategy",
-   "count": 3,
-   "share": 1.0,
+   "count": 0,
+   "share": 0.0,
    "base": 0.095,
    "bmc": [
     "key_activities"
@@ -110,25 +89,26 @@
   }
  ],
  "ai": {
-  "stance": "unrelated",
-  "summary_en": "Recent headlines regarding executive departures and private investments by former leadership do not directly impact the current financial performance or operational strategy of North America Starbucks stores.",
-  "summary_zh": "近期關於前高管離職與前領導層私人投資的新聞，並未直接影響星巴克在North America門市目前的財務表現或營運策略。",
+  "stance": "supports",
+  "summary_en": "Viral drink popularity in North America suggests sustained consumer interest, potentially supporting the reported increase in transaction volume.",
+  "summary_zh": "北美地區病毒式傳播飲品的受歡迎程度，顯示消費者興趣持續，可能支持了交易量增長的報告。",
   "points": [
    {
-    "en": "The departure of a former executive to Church’s Texas Chicken and Howard Schultz’s personal investment in Pura Vida do not alter Starbucks' current North America operational metrics or financial trajectory.",
-    "zh": "前高管轉職至Church’s Texas Chicken以及Howard Schultz對Pura Vida的個人投資，並未改變星巴克在North America目前的營運指標或財務軌跡。",
+    "en": "The viral success of specific beverages may drive the reported 3.6% increase in North America transaction volume.",
+    "zh": "特定飲品的病毒式成功可能推動了北美地區交易量增長 3.6% 的表現。",
     "headlines": [
-     1,
-     2,
-     3
+     1
     ],
     "bmc": [
-     "key_resources"
+     "value_propositions",
+     "customer_relationships"
     ],
     "major": false,
-    "pestel": [],
-    "infer_en": "These leadership changes may suggest ongoing talent turnover, but they do not directly influence the recovery of North America store margins.",
-    "infer_zh": "這些領導層變動可能顯示人才持續流動，但並未直接影響North America門市利潤率的復甦。"
+    "pestel": [
+     "social"
+    ],
+    "infer_en": "High demand for viral products could continue to boost North America store traffic.",
+    "infer_zh": "對病毒式產品的高需求可能持續提升北美門市的客流量。"
    }
   ]
  },

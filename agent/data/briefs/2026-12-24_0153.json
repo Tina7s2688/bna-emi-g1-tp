@@ -1,0 +1,122 @@
+{
+ "run": "2026-12-23 17:53 UTC",
+ "date": "2026-12-24",
+ "stale": false,
+ "headlines": [
+  {
+   "title": "Starbucks reveals its 5 most viral drinks of 2026",
+   "url": "https://www.wqad.com/article/news/nation-world/starbucks-5-most-viral-drinks-2026/507-a6b507d6-8671-464e-8998-73d10afa06a8",
+   "domain": "wqad.com",
+   "date": "20261222",
+   "tags": [
+    "menu"
+   ]
+  }
+ ],
+ "tags": [
+  {
+   "tag": "earnings",
+   "count": 0,
+   "share": 0.0,
+   "base": 0.047,
+   "bmc": [
+    "revenue_streams"
+   ],
+   "pestel": "E"
+  },
+  {
+   "tag": "closures",
+   "count": 0,
+   "share": 0.0,
+   "base": 0.076,
+   "bmc": [
+    "cost_structure",
+    "key_resources"
+   ],
+   "pestel": "E"
+  },
+  {
+   "tag": "labor",
+   "count": 0,
+   "share": 0.0,
+   "base": 0.235,
+   "bmc": [
+    "key_resources",
+    "cost_structure"
+   ],
+   "pestel": "S"
+  },
+  {
+   "tag": "menu",
+   "count": 1,
+   "share": 1.0,
+   "base": 0.288,
+   "bmc": [
+    "value_propositions"
+   ],
+   "pestel": "S"
+  },
+  {
+   "tag": "digital",
+   "count": 0,
+   "share": 0.0,
+   "base": 0.046,
+   "bmc": [
+    "channels",
+    "customer_relationships"
+   ],
+   "pestel": "T"
+  },
+  {
+   "tag": "intl",
+   "count": 0,
+   "share": 0.0,
+   "base": 0.0,
+   "bmc": [
+    "key_partners"
+   ],
+   "pestel": "P"
+  },
+  {
+   "tag": "strategy",
+   "count": 0,
+   "share": 0.0,
+   "base": 0.095,
+   "bmc": [
+    "key_activities"
+   ],
+   "pestel": ""
+  }
+ ],
+ "ai": {
+  "stance": "supports",
+  "summary_en": "Viral drink popularity in North America suggests sustained consumer interest, potentially supporting the reported increase in transaction volume.",
+  "summary_zh": "北美地區病毒式傳播飲品的受歡迎程度，顯示消費者興趣持續，可能支持了交易量增長的報告。",
+  "points": [
+   {
+    "en": "The viral success of specific beverages may drive the reported 3.6% increase in North America transaction volume.",
+    "zh": "特定飲品的病毒式成功可能推動了北美地區交易量增長 3.6% 的表現。",
+    "headlines": [
+     1
+    ],
+    "bmc": [
+     "value_propositions",
+     "customer_relationships"
+    ],
+    "major": false,
+    "pestel": [
+     "social"
+    ],
+    "infer_en": "High demand for viral products could continue to boost North America store traffic.",
+    "infer_zh": "對病毒式產品的高需求可能持續提升北美門市的客流量。"
+   }
+  ]
+ },
+ "check": [],
+ "model": "gemini-3.1-flash-lite",
+ "run_tw": "2026-12-24 01:53",
+ "period": [
+  "2026-12-17",
+  "2026-12-24"
+ ]
+}
