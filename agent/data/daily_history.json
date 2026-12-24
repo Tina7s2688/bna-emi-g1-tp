@@ -186,5 +186,16 @@
   "source": "GDELT",
   "done": "2026-12-23 17:54 UTC",
   "by": "backup"
+ },
+ {
+  "date": "2026-12-25",
+  "n": 30,
+  "stance": "mixed",
+  "summary_en": "Recent headlines highlight ongoing efforts to drive traffic through viral marketing and holiday promotions in North America. However, labor unionization efforts and legal challenges suggest potential operational headwinds that may impact future profitability.",
+  "summary_zh": "近期新聞強調透過病毒式行銷與節慶促銷來推動北美門市客流量。然而，工會化運動與法律挑戰顯示潛在的營運阻力，可能影響未來的獲利能力。",
+  "top": "menu",
+  "source": "Google News RSS",
+  "done": "2026-12-24 17:46 UTC",
+  "by": "backup"
  }
 ]
