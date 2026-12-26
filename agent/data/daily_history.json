@@ -208,5 +208,16 @@
   "source": "Google News RSS",
   "done": "2026-12-25 17:46 UTC",
   "by": "backup"
+ },
+ {
+  "date": "2026-12-27",
+  "n": 30,
+  "stance": "mixed",
+  "summary_en": "Recent headlines show ongoing operational expansion and product innovation in North America, but legal challenges and labor unionization efforts may continue to pressure profit margins.",
+  "summary_zh": "近期新聞顯示北美市場持續進行營運擴張與產品創新，但法律訴訟與工會化運動可能持續對利潤率造成壓力。",
+  "top": "menu",
+  "source": "Google News RSS",
+  "done": "2026-12-26 16:54 UTC",
+  "by": "backup"
  }
 ]
