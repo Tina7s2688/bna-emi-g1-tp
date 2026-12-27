@@ -1,0 +1,127 @@
+{
+ "run": "2026-12-27 17:22 UTC",
+ "date": "2026-12-28",
+ "stale": false,
+ "headlines": [
+  {
+   "title": "Are Starbucks, Tim Hortons open on Christmas and Boxing Day?",
+   "url": "https://www.orangeville.com/news/christmas-hours-tim-hortons-starbucks-ontario/article_ead0d399-9966-53a8-a51a-76e363bdedca.html",
+   "domain": "orangeville.com",
+   "date": "20261227",
+   "tags": []
+  },
+  {
+   "title": "Starbucks reveals its 5 most viral drinks of 2026",
+   "url": "https://www.wqad.com/article/news/nation-world/starbucks-5-most-viral-drinks-2026/507-a6b507d6-8671-464e-8998-73d10afa06a8",
+   "domain": "wqad.com",
+   "date": "20261222",
+   "tags": [
+    "menu"
+   ]
+  }
+ ],
+ "tags": [
+  {
+   "tag": "earnings",
+   "count": 0,
+   "share": 0.0,
+   "base": 0.047,
+   "bmc": [
+    "revenue_streams"
+   ],
+   "pestel": "E"
+  },
+  {
+   "tag": "closures",
+   "count": 0,
+   "share": 0.0,
+   "base": 0.076,
+   "bmc": [
+    "cost_structure",
+    "key_resources"
+   ],
+   "pestel": "E"
+  },
+  {
+   "tag": "labor",
+   "count": 0,
+   "share": 0.0,
+   "base": 0.235,
+   "bmc": [
+    "key_resources",
+    "cost_structure"
+   ],
+   "pestel": "S"
+  },
+  {
+   "tag": "menu",
+   "count": 1,
+   "share": 0.5,
+   "base": 0.288,
+   "bmc": [
+    "value_propositions"
+   ],
+   "pestel": "S"
+  },
+  {
+   "tag": "digital",
+   "count": 0,
+   "share": 0.0,
+   "base": 0.046,
+   "bmc": [
+    "channels",
+    "customer_relationships"
+   ],
+   "pestel": "T"
+  },
+  {
+   "tag": "intl",
+   "count": 0,
+   "share": 0.0,
+   "base": 0.0,
+   "bmc": [
+    "key_partners"
+   ],
+   "pestel": "P"
+  },
+  {
+   "tag": "strategy",
+   "count": 0,
+   "share": 0.0,
+   "base": 0.095,
+   "bmc": [
+    "key_activities"
+   ],
+   "pestel": ""
+  }
+ ],
+ "ai": {
+  "stance": "unrelated",
+  "summary_en": "The provided headlines regarding holiday operating hours and viral drink trends do not provide financial data or operational insights relevant to the stated North America sales and margin performance.",
+  "summary_zh": "所提供的關於節假日營業時間與熱門飲品趨勢的標題，並未提供與北美銷售及利潤表現相關的財務數據或營運洞察。",
+  "points": [
+   {
+    "en": "Holiday operating hours and viral product trends are operational details that do not directly correlate with the reported financial performance metrics in North America.",
+    "zh": "節假日營業時間與熱門產品趨勢屬於營運細節，與北美報告的財務績效指標並無直接關聯。",
+    "headlines": [
+     1,
+     2
+    ],
+    "bmc": [
+     "key_activities"
+    ],
+    "major": false,
+    "pestel": [],
+    "infer_en": "These operational updates may suggest that consumer engagement remains active, but they do not provide evidence regarding the recovery of North America operating margins.",
+    "infer_zh": "這些營運更新可能顯示消費者參與度依然活躍，但並未提供關於北美營業利潤率恢復的證據。"
+   }
+  ]
+ },
+ "check": [],
+ "model": "gemini-3.1-flash-lite",
+ "run_tw": "2026-12-28 01:22",
+ "period": [
+  "2026-12-21",
+  "2026-12-28"
+ ]
+}

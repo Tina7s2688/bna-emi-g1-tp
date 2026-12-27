@@ -219,5 +219,16 @@
   "source": "Google News RSS",
   "done": "2026-12-26 16:54 UTC",
   "by": "backup"
+ },
+ {
+  "date": "2026-12-28",
+  "n": 2,
+  "stance": "unrelated",
+  "summary_en": "The provided headlines regarding holiday operating hours and viral drink trends do not provide financial data or operational insights relevant to the stated North America sales and margin performance.",
+  "summary_zh": "所提供的關於節假日營業時間與熱門飲品趨勢的標題，並未提供與北美銷售及利潤表現相關的財務數據或營運洞察。",
+  "top": "menu",
+  "source": "GDELT",
+  "done": "2026-12-27 17:23 UTC",
+  "by": "backup"
  }
 ]
