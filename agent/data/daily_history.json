@@ -230,5 +230,16 @@
   "source": "GDELT",
   "done": "2026-12-27 17:23 UTC",
   "by": "backup"
+ },
+ {
+  "date": "2026-12-29",
+  "n": 30,
+  "stance": "mixed",
+  "summary_en": "While viral marketing and new store openings suggest continued brand relevance in North America, persistent legal challenges and unionization efforts indicate ongoing operational and cost pressures that may hinder margin recovery.",
+  "summary_zh": "儘管病毒式行銷與新店開設顯示品牌在North America仍具影響力，但持續的法律訴訟與工會化運動顯示營運與成本壓力仍在，可能阻礙利潤率回升。",
+  "top": "menu",
+  "source": "Google News RSS",
+  "done": "2026-12-28 19:03 UTC",
+  "by": "backup"
  }
 ]
