@@ -1,0 +1,146 @@
+{
+ "run": "2026-12-29 16:31 UTC",
+ "date": "2026-12-30",
+ "stale": false,
+ "headlines": [
+  {
+   "title": "Starbucks to test new food menu items in 2027",
+   "url": "https://www.cnbc.com/2026/12/29/starbucks-2027-food-menu-tests.html",
+   "domain": "cnbc.com",
+   "date": "20261229",
+   "tags": [
+    "menu"
+   ]
+  },
+  {
+   "title": "New York Serial Starbucks Thief Strikes a Fourth Time and Still Nobody Stops Him – RedState",
+   "url": "https://redstate.com/wardclark/2026/12/27/new-yorks-serial-starbucks-thief-keeps-coming-back-because-nobody-stops-him-n2210951",
+   "domain": "redstate.com",
+   "date": "20261228",
+   "tags": [
+    "labor"
+   ]
+  },
+  {
+   "title": "Are Starbucks, Tim Hortons open on Christmas and Boxing Day?",
+   "url": "https://www.orangeville.com/news/christmas-hours-tim-hortons-starbucks-ontario/article_ead0d399-9966-53a8-a51a-76e363bdedca.html",
+   "domain": "orangeville.com",
+   "date": "20261227",
+   "tags": []
+  },
+  {
+   "title": "Starbucks reveals its 5 most viral drinks of 2026",
+   "url": "https://www.wqad.com/article/news/nation-world/starbucks-5-most-viral-drinks-2026/507-a6b507d6-8671-464e-8998-73d10afa06a8",
+   "domain": "wqad.com",
+   "date": "20261222",
+   "tags": [
+    "menu"
+   ]
+  }
+ ],
+ "tags": [
+  {
+   "tag": "earnings",
+   "count": 0,
+   "share": 0.0,
+   "base": 0.047,
+   "bmc": [
+    "revenue_streams"
+   ],
+   "pestel": "E"
+  },
+  {
+   "tag": "closures",
+   "count": 0,
+   "share": 0.0,
+   "base": 0.076,
+   "bmc": [
+    "cost_structure",
+    "key_resources"
+   ],
+   "pestel": "E"
+  },
+  {
+   "tag": "labor",
+   "count": 1,
+   "share": 0.25,
+   "base": 0.235,
+   "bmc": [
+    "key_resources",
+    "cost_structure"
+   ],
+   "pestel": "S"
+  },
+  {
+   "tag": "menu",
+   "count": 2,
+   "share": 0.5,
+   "base": 0.288,
+   "bmc": [
+    "value_propositions"
+   ],
+   "pestel": "S"
+  },
+  {
+   "tag": "digital",
+   "count": 0,
+   "share": 0.0,
+   "base": 0.046,
+   "bmc": [
+    "channels",
+    "customer_relationships"
+   ],
+   "pestel": "T"
+  },
+  {
+   "tag": "intl",
+   "count": 0,
+   "share": 0.0,
+   "base": 0.0,
+   "bmc": [
+    "key_partners"
+   ],
+   "pestel": "P"
+  },
+  {
+   "tag": "strategy",
+   "count": 0,
+   "share": 0.0,
+   "base": 0.095,
+   "bmc": [
+    "key_activities"
+   ],
+   "pestel": ""
+  }
+ ],
+ "ai": {
+  "stance": "unrelated",
+  "summary_en": "Recent headlines focus on menu testing, viral trends, and holiday hours, which do not provide data on North America financial performance or operating margins.",
+  "summary_zh": "近期新聞標題聚焦於菜單測試、病毒式行銷趨勢與節日營業時間，並未提供關於北美財務績效或營業利潤率的數據。",
+  "points": [
+   {
+    "en": "Starbucks plans to test new food menu items in 2027, which may influence future product offerings in North America stores [1].",
+    "zh": "星巴克計畫於2027年測試新食品菜單，這可能影響北美門市未來的產品供應 [1]。",
+    "headlines": [
+     1
+    ],
+    "bmc": [
+     "value_propositions"
+    ],
+    "major": false,
+    "pestel": [
+     "technological"
+    ],
+    "infer_en": "Testing new menu items could potentially impact future North America store profitability by altering cost structures or driving transaction volume.",
+    "infer_zh": "測試新菜單項目可能會透過改變成本結構或推動交易量，進而影響北美門市未來的獲利能力。"
+   }
+  ]
+ },
+ "check": [],
+ "model": "gemini-3.1-flash-lite",
+ "run_tw": "2026-12-30 00:31",
+ "period": [
+  "2026-12-23",
+  "2026-12-30"
+ ]
+}

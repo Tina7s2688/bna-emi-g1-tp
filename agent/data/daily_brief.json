@@ -1,284 +1,48 @@
 {
- "run": "2026-12-28 18:59 UTC",
- "date": "2026-12-29",
+ "run": "2026-12-29 16:31 UTC",
+ "date": "2026-12-30",
  "stale": false,
  "headlines": [
   {
-   "title": "Exclusive | Outrageous shoplifter who stole from same NYC Starbucks three straight days strikes again: video",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPT1kwa0kyV1VUWm5sLWlRak5TYVcxeXpKeDhGMnVfTG9ncHY0eXQ0aVBGcWJ3dXo5VWJibTQ3cl8yUURvS0lxV3p1UW5xdlNXWXRoYUtMTmdVVmlZeGhMdXNqT3pFdUFaY2RxLVlpUW0xSFp2ZmZhRmp5OHJLeXFYNDNwa3pLTUloV2o0cEx2Y0pYOEZZWTRnTnBKSlBNSnAyYmU3R0R3WVBJNUdSM28xNWtJUjZSUXBZaXJF?oc=5",
-   "domain": "nypost.com",
+   "title": "Starbucks to test new food menu items in 2027",
+   "url": "https://www.cnbc.com/2026/12/29/starbucks-2027-food-menu-tests.html",
+   "domain": "cnbc.com",
+   "date": "20261229",
+   "tags": [
+    "menu"
+   ]
+  },
+  {
+   "title": "New York Serial Starbucks Thief Strikes a Fourth Time and Still Nobody Stops Him – RedState",
+   "url": "https://redstate.com/wardclark/2026/12/27/new-yorks-serial-starbucks-thief-keeps-coming-back-because-nobody-stops-him-n2210951",
+   "domain": "redstate.com",
    "date": "20261228",
    "tags": [
     "labor"
-   ],
-   "via": "Google News RSS"
+   ]
   },
   {
-   "title": "Here are 5 Starbucks drinks that broke the internet in 2026, ranked by the company itself",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPbUc5OGRHbno1elgxSGN3SzZLeWZleVhNWUEtaTQ4VGlCQVd6aVV6WUtkWWhNMWhXNzJFbmVMRXhjajRqYU5PUEo3Y1Z3UjhrWmdNUkpjdE9naTk2am4wdms0SFRpZ25OblJWVWk4UlFUS0M5djJrRjE1YmxscktrWllWS0FOLTVmTmtWOE91ZmpvdjNOZUlvYVc5c2VkYkxOaEJlcDBDMVRVTDZvc0NNUUVKVWo5eDA5VWMtc3lzVFBaYU3SAdcBQVVfeXFMTmJ0YTB3RUV6TUc4UFQxa2tzclhWaFVXbXlxT1I4V1k5Q3lyZXZPVVU1MkhsVVN6aU1ZaTNnWVd6ckl6bmhGb1B0dnlMVTFfdUg1WjNEcVlWLXFkb0ZaMXMzVnlERUExWUNCUVdtRFl6cnlkeDZUVWJKQlNNVmtqVHJVSU9Va3ZlcGhaZElsc3hObVVaVUNtemRXNWMwV25aa05WTmhnMlpIX1loSFF3aGlWY3NyQXJrY0lNbXk3V1ZVRVNMcndjRkFMQ1hXNHFLdnJBeGJWSDQ?oc=5",
-   "domain": "al.com",
-   "date": "20261228",
-   "tags": [
-    "menu"
-   ],
-   "via": "Google News RSS"
-  },
-  {
-   "title": "From Showplace Bowling to Starbucks: The Staten Island businesses that shuttered in 2026",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNSHk2SEVvSVpzdHp1WDg2dUVpLWlCZzBoOWFtUE5zS1VsVGYwc2U5X3drSzlmYkhUc1FpbDVIWVR0Tkd2cnRKbk9UbE5oNnE1ejc2dVFERXlKVFBQb2h6M2JfaG5ydXZfeFBWUVVhSkc4dEY5ZjFlaTdHV3hnUzdFOFRzWlczd0lzbnNyWWFNOEEtdW5BZEVyWXlmUXNaM0hwNkhJVmpKTklMa1dRaWpLWS0wVmNpb21JVDhmWGFjN25TRFlyMUVB?oc=5",
-   "domain": "silive.com",
-   "date": "20261228",
-   "tags": [
-    "closures"
-   ],
-   "via": "Google News RSS"
-  },
-  {
-   "title": "A $10 Giftcard, A Starbucks Employee's Kindness And A Lasting Impression: Letter",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPcXNHUTNsaWNBTkppMS1aT0F1UnUtQXRxSExfWkM4aTRKVEdjS0NrdlVDZ1l4VXBIazlzOHpCWHk5TlEwVFBYVnZQSmRXMXR1eVg1dmdWYWtlVFc3dnh2YjJxdTlGQWNzUjY1SDUyUU5McXhuX011a3hYaElTMWdYVTFPNF83MnNGNGp6UFE1RXduRV83aWNDUEpSRTM0LWREQ1HSAcABQVVfeXFMUG1YVE43T1VONUY2dnpmN3A1clBudUl4LS1LVGlHZjFrSDUwNzRGcVdnZEM0ZFh2d2gtNVFMMEpEUi1JUUZpajBmRW9GOTNsRzBIazc3MUdkNDVCcFh5YVNGc3dzczl2NHhzMUhlMGZEa1k4UWJyemlTZEd5QkdLUFBuendyWHcxa2NTd3hJdEwxZnFWUjZqMHlWaVQydFNjR1hDMjJmTHBBNE1uYlhzVENLRzFpcE9MWmY2Rko2Q2pV?oc=5",
-   "domain": "patch.com",
-   "date": "20261228",
-   "tags": [
-    "labor"
-   ],
-   "via": "Google News RSS"
-  },
-  {
-   "title": "Starbucks reveals its 5 most viral drinks. You can still try 3",
-   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPdGJwcVV4anBSbkQwMWVKQVVjbzFKWEYwWkhPYkJuV0RrTHA2VUwzdHdvUEJCajlUb0liams5ekxsQ1FxYmowakl2N0FlRkptVEFQSUU3VHdhckZRZ3FZMS1JVm5FRUJicDJ4b1gta3A2RUJhUE51X3hRZ2dTWVNheGI2V1NzVGdpdzdCR0dNdTVrRHVYdXhSR1dlYnNzeXlnUE9lMmo2OExHX0pIcmw5bFRZT3VZeFJVeERfYWZsa1l4NmNnUS1YajJpWWExYk5aMU9nUE1HOUxCMVliOFNqS0dlSTE3VEU?oc=5",
-   "domain": "app.com",
-   "date": "20261228",
-   "tags": [
-    "menu"
-   ],
-   "via": "Google News RSS"
-  },
-  {
-   "title": "Walt Disney World and Disneyland Resort Starbucks Stainless Steel Tumblers Now Discounted Online",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOQjRHVndLOFRVRHlHbGZHd0JISzVianRGQ0hMQVN4bTBmXzFPa3hBRC0zMjV4RmRNWjA4amI3azRESFl0dkp3X1ZneHRxSjQ5Vkwza09KQ1pUZlJyRUJQSFEwanh1MFRKOTBGYUxjVmRLcklxVGNxNWtrd051T21IWVFVeGo5UUtWU01HM3JnSlM5d2hjaHVvZ3RFVnlwLWVNMDE3VEp1OXQzMVJxSWYxOU52OWdNdGtDUlBtckQ3Z2o?oc=5",
-   "domain": "wdwnt.com",
-   "date": "20261228",
-   "tags": [],
-   "via": "Google News RSS"
-  },
-  {
-   "title": "Why Jim Cramer Favors Starbucks Despite Its Turnaround Challenges",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNbWpZVU5kdUZTT0k1MzhhZ3ZpOXd6SS1XZUUtNTBwOGl5V1RUbkpWRFhsTlRyU2xuc0FMcGM2Y0NyZ3JPMjZtdzI2OEd6Rk0tYUs4aTVfZlp3QWY5OWQ1ZkpKUUtoRWhmQVVvTmliUzVMblBhN0FfSm04aG9OS3UzdkRQVEg4TkFEd0UyVnBTSUJ1RXp3TDAzVzNiTWQ?oc=5",
-   "domain": "finance.yahoo.com",
+   "title": "Are Starbucks, Tim Hortons open on Christmas and Boxing Day?",
+   "url": "https://www.orangeville.com/news/christmas-hours-tim-hortons-starbucks-ontario/article_ead0d399-9966-53a8-a51a-76e363bdedca.html",
+   "domain": "orangeville.com",
    "date": "20261227",
-   "tags": [
-    "strategy"
-   ],
-   "via": "Google News RSS"
+   "tags": []
   },
   {
-   "title": "Starbucks Class Action: Faulty Background Check Cost Applicant a Job",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNSXNtWXFzd0lRZV91elFKRkRoU21xM2xkYnZ0eXRacE5wMzVIM3V4V3VveHdOMW9MVk9pdDF1Y3QzMEFsa095WERwck4wZWUyeDBvQ1Z6cHdsd3dQenpJdFJyYVhlRHMwa19TSXFfbFdSSFlMdndOU1hjOGw1cGl5akFITG5nQ19tbFN2WDgxWV9Sa2lJTGRvc3Q1ajN3NjdZeER3d1RpYmlTU0owWENNakJLLWRWS2hrZ01Ed2xpQldwUW1Benc?oc=5",
-   "domain": "topclassactions.com",
-   "date": "20261227",
-   "tags": [],
-   "via": "Google News RSS"
-  },
-  {
-   "title": "Dunkin’ adds to NYC store count, topping Starbucks, as city’s overall chain locations slip",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQQnh1OWZFOTNjWUUzbjVqeGN0dHE0a3YtWi11U0tYWXJyYXk2WFRob2pjNTk0aTdSLWQxNUhaNmNtX1JwcFlhenlvbWdoWmtWN05kRW96aFVLMGk1eFpPeFd6TmY4V1p4SWwxenZiS0VVTXpJTWVMcTU3a2ZzTERHMDAxMVR1ZGNReUd5ZTZ5TEZtU1hNOU4yNDNYbndSRm01LWRpeGtNeVRheTds?oc=5",
-   "domain": "nypost.com",
-   "date": "20261227",
-   "tags": [],
-   "via": "Google News RSS"
-  },
-  {
-   "title": "Masked shoplifter in plastic poncho hits NYC Starbucks with no repercussions",
-   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQMFA3eGdiZGFqUC00X2w2d0IwWjhqYjZyNkRCMGg3QVBhaFM4dHhzcWk0RHp1aVlrd1JSaWszX29JcFVoM1BaekZBMENVOFVCMjFqZnZTNmRaZGVrZFVqM2FubzUwaG5URWM2Yl9OVGNJUG1FWWRXMnZsQ3JTZllpaG5hM1NUWGxBQ2hXcmZ0MENBdWlOU0pRN0VubWlLazJNcGI4a2VuRGFYeklSNy1MNFlSNmpmMlo4ZTQwaHZhb2pUdjNnR2p2ald0Rmx2bTlDZTRPOW4zVTFibTBHbzd6eFpSWQ?oc=5",
-   "domain": "nypost.com",
-   "date": "20261226",
-   "tags": [],
-   "via": "Google News RSS"
-  },
-  {
-   "title": "Turkey launches competition investigation into Starbucks, Burger King and 25 other companies",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNMnVFVlhpQ0xQU1AtZkZjM2JJeC1QREZrYy1kbUxvV1hjdTBTSlg4LXhTOWc4c1V3YjU2SXZBUDJNdXVpeTF5SHMybFEzWUtrSXhxQkpaN0huQUxHcmlIQnIzdk01OS1ibEtEXzQ2YWR2RDdHOU9BTXdRLVRaOFA3bVVMUGlueTg4UHo2cWIzVVZlVGhXN0prbGNudUZmODJJaWJsZUY3Q21Lb3I0MFlYQWJJSVQ1SWE3US1SZXQ3cV9vckZYcEtReTlHN0hnd9IB0wFBVV95cUxNS2E3VVNKejFzRUlOTmo1cTM1MF82TU51ZDkzUGI3UW1lVGNqd2pQMHpPTVFlUjZoMlkwdnUyb2NPakxZUEQ0dG1TeDVDYTJFdWZ2THE0NFhZR0R1MU0yWUJJeFNqczc4YWFtc0JyeGEzZnBBQmZOTGc4aUF4U2Z1cGRBNUVMZzZwRkFFWmVKOE9reVFCOFB2WWFHQlRqaGN4T2diOFBkM2JlbEFmWW5ab3JWa1VOVEFEQV9ESThLbE9yZjJhdkxYbGFYejFwZVcyTVk0?oc=5",
-   "domain": "turkishminute.com",
-   "date": "20261226",
-   "tags": [],
-   "via": "Google News RSS"
-  },
-  {
-   "title": "‘My Worst Nightmare Happened’: San Diego Starbucks Customer Goes Gets Caught In Pay-It-Forward Chain While In Line In The Store",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5YYVVUcXpheURQZDFENUxHZjBucHVndjg1eGhGOTZ5SlZpUG1jc2dLSHBxWUcyeHczVUczY3MtS2c4WTR2VmtKMEhpLWl1Y2hDRmRzSUNRcjRwNjBCVlBheUY2Ym05RXpZdXRKVW95LW1xLU5SaVBmcnJxWQ?oc=5",
-   "domain": "brobible.com",
-   "date": "20261226",
-   "tags": [],
-   "via": "Google News RSS"
-  },
-  {
-   "title": "Starbucks Releases Festive New Album Holiday Blend Featuring Brandi Carlile, Leon Thomas, Coco Jones &...",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOUTMwQ0tHaHRzNEFEU01uTnQ1eDJiRXhsU1BLX1cySURpeDd1TExydktGTDlfS3BCMzViaDBNN3QtREtZTW5GdmtKX05KWm9vRjlyOHRfdlNsTjhVMzMzMmF2eHBoYXdTc2M1LWttdmNFeEt1SFZFNnBhVHlZLUVESnRwNUZIVEpoZF8zNmhKZWI4cUtxaWdqcHBTT2hjSmtXdjFXNXppelJpSWxmQk1odUtJRWZvWEhvZlJPR0hiVDd1YXMxeDFkYUtYRTFrZkZuUEc2YkJPYVEyR01X0gHiAUFVX3lxTE1OM2lQVFBmUk9Ob01hZ0FPZFRmYl80YnpoZWFjNnljS0UzVWpXc2FZZWlNMmZJNzNFY1pFdHNORzZyYlY0ZFJPUzJWdlRzQkpPdzRRajlLaEQ2dDdFam9WRnotamd2d1lhTGVzMVBxQUNuaVVpMXlrb0V4U05BRHczNi1uaGUzZmRkNzVrb0JZRGpqaE1Pc3ZlYVc2Mk1YcTM0d3BpcG5idm9VVzJHbW5KVEc5SXZGN1BPNWlMYklzbDBtbEdqcExkWU1jdWwtTXlSOGJLSmJrVlVTTTM0WWZyalE?oc=5",
-   "domain": "music.mxdwn.com",
-   "date": "20261226",
-   "tags": [],
-   "via": "Google News RSS"
-  },
-  {
-   "title": "Starbucks Winter Menu 2027: The New Drinks Coming January 4",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9xYjFEZDk1UkcwT3d6SGVXeGhodlprSUk0dXJlb0JhWFFnYjdhcEVmTVQ3SEQ3SUVmNGRQNUxxY3dhV3lXcFNPY0lNS20wUXp0dEZFMEE0TUVfV3RnNm9KNmUtSk1SZk04?oc=5",
-   "domain": "adigitalboom.com",
-   "date": "20261226",
+   "title": "Starbucks reveals its 5 most viral drinks of 2026",
+   "url": "https://www.wqad.com/article/news/nation-world/starbucks-5-most-viral-drinks-2026/507-a6b507d6-8671-464e-8998-73d10afa06a8",
+   "domain": "wqad.com",
+   "date": "20261222",
    "tags": [
     "menu"
-   ],
-   "via": "Google News RSS"
-  },
-  {
-   "title": "Coffee lovers have one question: Is Starbucks open on Christmas Day?",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNMmgtQWF2WUpfRGdzV29aUDlITEl3azVGT1pnLWRCYWllR0Z4cVJGR2laSFBmdU11VE9UOVdBRGJkZ0cxdzRrWGw0eVpvOU9lTk9qRFhid2lZU0M1a1RHX2ptNmRsc05ueUp6RkR6TFpnYm1qV21YazZobldTMmxNLXBORU1xUzNUZXNN?oc=5",
-   "domain": "mysanantonio.com",
-   "date": "20261225",
-   "tags": [],
-   "via": "Google News RSS"
-  },
-  {
-   "title": "Cinnamoroll Launches Next Starbucks Collaboration With Big New Collection",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPM0FBRG9abGk3U2czaU5ucVA5NlYyVTBKeDdURzNJTnVORXFHbmU3SnZtbmQ3bnpwRVB2dmlkQ29UTjk5SG54d2ljYUFVdUgyVTdUS2ZFWENUdHl0UDR3YW9pTm5QV0h2eTUzc3hQYmhFWkJwNEtSRFJCUmt4aDNrMA?oc=5",
-   "domain": "screenrant.com",
-   "date": "20261225",
-   "tags": [
-    "labor"
-   ],
-   "via": "Google News RSS"
-  },
-  {
-   "title": "Is Starbucks open on Christmas Day 2026? Some stores are, with short hours; most Dunkin' open",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxObllyR01MS0VCVnIyOEo0RU8wR3BPMXJXS3dvSlBuUXVrOWRnaDY0VHV3QnN3TkM0cWJLZkFHS3luNEZZWm14Ynh5OG01eWJLVEt6QUpyaUZsdEJVMXR0Tm1jcFBQTlVyYVl3cjRRZWRqaW83bjBNSjIxREdaQUN3eWI1QjBwLVkzd2YzVEpaY2VPSFJpajI5OEJFaUpYYjVmN3NfQjh4SQ?oc=5",
-   "domain": "nacionale.com",
-   "date": "20261225",
-   "tags": [],
-   "via": "Google News RSS"
-  },
-  {
-   "title": "Are Dunkin' and Starbucks open on Christmas Day in RI?",
-   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNYXRsU3VWdEk0dVNXRFJNaDl1VmRBZEcxb0YtV3lWbERMeDIyYllJUmJMeXd6bGpWMEVUcHNvbmljN3hEcjZjVEszSHpJTkFWUG9Gb3BMUzF5Y3RfRjE4VGVVSG00QTBtR1plMW5udmFuLVI1cC1WUXo3dk15MmdVeEo2amM0ZFBKbXM4RlZhQ1RUVTJFN3VjNnBXeGZOZkl5MlhRQWV4VFBnWms1STNoOXdrY3dYcFpmVENta3E4SFJMaDA4UXA2ZVNBTENpb2Q3cHFKa0l0T3VVck8tUUNPQWd3?oc=5",
-   "domain": "providencejournal.com",
-   "date": "20261225",
-   "tags": [],
-   "via": "Google News RSS"
-  },
-  {
-   "title": "Starbucks Bulk Coffee Bean Class Action Settlement",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOR0NicXFwd0Z1cU5ickU0SFZqWldKUUs4bUVtazhGRDZnbG5SOE1XOFd6UTMydWYyQnk2TzdPT1pwQ2FlT21UcVVYYjNlNHpSUUEzNUtHaWFTVUVPNjN1aXQxOTU3bk1BeFZBdzdNeUowdnEzdzBHR3BjRnZyQVh5UGxDR2lSTDlWY0RPX2NOVW1vWUdjcXNhSDh3US1POUR4UkZuN3dfN1d0Vjg1bFB1WVdB?oc=5",
-   "domain": "topclassactions.com",
-   "date": "20261225",
-   "tags": [],
-   "via": "Google News RSS"
-  },
-  {
-   "title": "Starbucks plans first Island storefront",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOTUhZaDU4TW1tOXJDd2ZzMllVc016QXQ0bGN5eUlIdVFpWTB3RUlZNlF3RTRxVnFBYmxNbEZxeVdFSVZjVFZnSzFzemVnM3ZQZ3A3UFY0YzM1ODBYS1hZZzUzb0F5Nm1iaENEQkszMEZ4ZVNpRDU1RkVFZ2dibVBsQmlyUjVMWDF0dzBmVkoyMVJYQQ?oc=5",
-   "domain": "portisabelsouthpadre.com",
-   "date": "20261225",
-   "tags": [
-    "strategy"
-   ],
-   "via": "Google News RSS"
-  },
-  {
-   "title": "Inside the Kardashian-Jenner family’s lavish annual Christmas bash: Toy station, Starbucks café and more",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQTFFSzFBSng3ZkRUV2VkVTNoSDRHYnlvRUNSNkg4QVg5ZXVfMTBnRFlTZm1zMWRGZDRlcW90VENVNF90VlhBaTJMWWlzaUtlWk1GYk4tSUVQdk9FUEwzaExwTGtHREZTdzdNZDR1Znk0X0VQWlNZT2NDQU05OV9DV1YzWWZPcXBhY1JlRjhXaFpSaF9MeFYyTm51UTFNTGE5Ujl4ZGczV1Q0SEdIdGdJVQ?oc=5",
-   "domain": "pagesix.com",
-   "date": "20261225",
-   "tags": [],
-   "via": "Google News RSS"
-  },
-  {
-   "title": "Average Starbucks Revenue Per Store (2026): ~$1.43M per Company-Operated Store",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5nRUxDY29acFVCdk0weUZIQkk5dGlMUmNSaXlvRFN1Mlk2Y0VvMFpOQUtoOVlLMk5VZkFIRzlxOXpzdlZwVHpGZFFPdFh6RlJKc0RTNG1sLXhKbG9qNVZ4c01B?oc=5",
-   "domain": "fourweekmba.com",
-   "date": "20261225",
-   "tags": [
-    "earnings"
-   ],
-   "via": "Google News RSS"
-  },
-  {
-   "title": "Are Dunkin' and Starbucks open on Christmas Day in NH?",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNNUxUaEM5WmQwTjFjalUzbHNjbUxpRHdYU09sYmdRRHJCRjh6QS1DSm1LWkszdGJ2VGtpRGxpckVjUEYzS3JGUmFQZ3ZxYmhfcmpZUzBxOS1tMU14bE1JOGRGcFBZLWtXNHFjSzBoRnZmdkpGUDREWGxfVExaZE9sVHhJTlczR0oxOGYtYnhPbnlxaFJpR1RueF9iNV92cXlKT1A5VnlMRXBSa202WWo0Zm5WR3FzU0lFeGRTNnYyeW96OE0xNWNGY21pN0ltbzg?oc=5",
-   "domain": "seacoastonline.com",
-   "date": "20261225",
-   "tags": [],
-   "via": "Google News RSS"
-  },
-  {
-   "title": "Is Starbucks Open On Christmas Eve And Christmas Day 2026? Holiday Hours",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5UeDdnWmotMWFDNjNPLXJsMUJvanVPRk1hU3lqdGtqaHZSSXlMcUtxN2hsR1pRNXhmcUhWZVNDcjlaVThQVHVKTzk3d3Bud0Y3VGhBbG1NRXl4aDBqS2xrNU1DZXl0ZjM3NE11SUxrQ3UwbjB4MmZ3?oc=5",
-   "domain": "tastingtable.com",
-   "date": "20261224",
-   "tags": [],
-   "via": "Google News RSS"
-  },
-  {
-   "title": "Starbucks releases new summer'Bearista' cup, new drinks",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOYmFWWm1CVEJGMkVoU1VNSlFWOFRJa193VVRvZmdERkt6ZW1HOUpYOE02VlB5S2NNMzAzNU5MVFRQM1ZkZFpWMnBnWGJxdWdCZTR2VWw1eTY5R3FLZEFRWHd0QUU0ZDBZUkllOVpjTnVEUkNKRHdvMWJycEtJVzJOUjI0WENJMGdXaWUycGhXQ25Fdks1Q2VoNVRRZ2VLeEVoMUHSAacBQVVfeXFMTVBxeE9VYmtWUjBNTGktMklwZ2dzQndQZTBOZGNMTUZTbkwtemJwY28wWUdJTmlHQnBkbDVIdEVzVUtacEVSODVxZ2FOSXpTaHJiTjRac1RSbnZlX2Q5M1U5RzlnRmxsOHlmWHlWVF9KS044Rjg3MzRRNE50VHdMMUtjWlQ3dGVhVGVUZXVjOHp5YWZCQU4xS0huVGFvN0F6anM3UTJkQVk?oc=5",
-   "domain": "abcnews.com",
-   "date": "20261224",
-   "tags": [
-    "menu"
-   ],
-   "via": "Google News RSS"
-  },
-  {
-   "title": "Philips Highway Starbucks building near Emerson sells for $2.99M",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPN0VJOWd1WFlxOEJWMjFoeWh1dFFjRmloQzRnd2VreU9yd0ZFZjNmdU9QdGxJZFZ1dnBsbTJGTlB4WWRqSzZLX1NTd3ZVT1didl9IUHpsSlQwQmRaSkpzdjFlaXRKNGJCZ3B4WWk2OE5rT3RhTGdUa1BWMWNuYlF6Mmk4Y0pvWjVnVHlzT2VWeG1LdDBtZUhUVDBjRFp5dnBqTlU0NjN1UU9yV3JGajFxYg?oc=5",
-   "domain": "jaxdailyrecord.com",
-   "date": "20261224",
-   "tags": [],
-   "via": "Google News RSS"
-  },
-  {
-   "title": "Fort Oglethorpe Starbucks workers vote to unionize",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMVc4VEdSYTJFZXBIaHU1UXZNblJNeFNDc1JBWXpZeHV1ZWJ0UGc5N1k2aWphWXQwaXBHbzU0Y2xMaTdtTmpCMk1sNm1ka3JwamRFeEdoakU4RHZiNWg0bVhTQTBTYnlfM1JkSU9oNmstWDNFRkM2dmVhcVhaY0x1ZERwOUxIZkl4Um5EUG10ZnUyaVQ5ZjRpWVlCd0p0bTBB?oc=5",
-   "domain": "timesfreepress.com",
-   "date": "20261224",
-   "tags": [
-    "labor"
-   ],
-   "via": "Google News RSS"
-  },
-  {
-   "title": "At Least We’re Not Fighting About Starbucks Cups Anymore",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQMmFzM0xJM0dLWGw2N1pkYk5JWFpZaURFZ0pKbmFLOTM4LTFFSE1MTFJva19WdUtHWUc2UTB5WDgwaUNNcEZQdFdEU2dTQ292bEZQb0NlcDVJZHgyajkzQ0xIc1FWZ3I4VFIwbkxhMmVVaHdZMnZOcnVOR3FPbjRGd3BGVmU3dw?oc=5",
-   "domain": "theatlantic.com",
-   "date": "20261224",
-   "tags": [
-    "menu"
-   ],
-   "via": "Google News RSS"
-  },
-  {
-   "title": "Starbucks Refreshers false advertising lawsuit escapes dismissal",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPYXd6Z0QtRUtvNUNSUjQ1emR1VGJwNHhQM1JxaFl1dWJUcXNoN3ZJT0htb0R3S1JpX2dtcl80ZW9ER29yUjNzUDNoRlhtZFZ6ZkVjeldNNEdmank2Y2pMNVhuRG9PVTFoNGxtX0c4X2Y4cUVuSC14NnBja0w3WHFVM2U3U3c2aV9jUFdfRkVVeGNNdGdhWWo3ZWZZeElvTmxHcEZFNWpsa3RrTjJQQVdjdERXbE5lbTJ2LUtmMEd6TmVadnFIdzk4Um5sVm1lUnhqc0E?oc=5",
-   "domain": "topclassactions.com",
-   "date": "20261224",
-   "tags": [
-    "menu"
-   ],
-   "via": "Google News RSS"
-  },
-  {
-   "title": "Fort Oglethorpe Starbucks baristas eye contract talks after union vote Wednesday",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNdUZ5RTFVM2MxcS0yelFVTXY5N3pqRElLQWdlQUltRUI4ZVY1cEozNVV0SXVHRjJCdklPSFdjdEFVbFZJNHJCTlJUcE1rOG0wOGkxQ0RzVDNSYUd1VjE0em9lbUJPM3BVSkgwNWw4N2gtQ2tFRG9oZEM5bWNoNF9XRTV0dTYzZDI2YnJHWVYzTDhjcmsxRHlxNG05UG0tcHFJeGtvckVCSUNubEpwLS14bFFlQ1pHTGM?oc=5",
-   "domain": "newschannel9.com",
-   "date": "20261224",
-   "tags": [
-    "labor"
-   ],
-   "via": "Google News RSS"
+   ]
   }
  ],
  "tags": [
   {
    "tag": "earnings",
-   "count": 1,
-   "share": 0.033,
+   "count": 0,
+   "share": 0.0,
    "base": 0.047,
    "bmc": [
     "revenue_streams"
@@ -287,8 +51,8 @@
   },
   {
    "tag": "closures",
-   "count": 1,
-   "share": 0.033,
+   "count": 0,
+   "share": 0.0,
    "base": 0.076,
    "bmc": [
     "cost_structure",
@@ -298,8 +62,8 @@
   },
   {
    "tag": "labor",
-   "count": 5,
-   "share": 0.167,
+   "count": 1,
+   "share": 0.25,
    "base": 0.235,
    "bmc": [
     "key_resources",
@@ -309,8 +73,8 @@
   },
   {
    "tag": "menu",
-   "count": 6,
-   "share": 0.2,
+   "count": 2,
+   "share": 0.5,
    "base": 0.288,
    "bmc": [
     "value_propositions"
@@ -340,8 +104,8 @@
   },
   {
    "tag": "strategy",
-   "count": 2,
-   "share": 0.067,
+   "count": 0,
+   "share": 0.0,
    "base": 0.095,
    "bmc": [
     "key_activities"
@@ -350,87 +114,25 @@
   }
  ],
  "ai": {
-  "stance": "mixed",
-  "summary_en": "While viral marketing and new store openings suggest continued brand relevance in North America, persistent legal challenges and unionization efforts indicate ongoing operational and cost pressures that may hinder margin recovery.",
-  "summary_zh": "儘管病毒式行銷與新店開設顯示品牌在North America仍具影響力，但持續的法律訴訟與工會化運動顯示營運與成本壓力仍在，可能阻礙利潤率回升。",
+  "stance": "unrelated",
+  "summary_en": "Recent headlines focus on menu testing, viral trends, and holiday hours, which do not provide data on North America financial performance or operating margins.",
+  "summary_zh": "近期新聞標題聚焦於菜單測試、病毒式行銷趨勢與節日營業時間，並未提供關於北美財務績效或營業利潤率的數據。",
   "points": [
    {
-    "en": "Viral menu items and collaborations continue to drive customer engagement and brand visibility in North America.",
-    "zh": "病毒式菜單項目與聯名合作持續推動North America的顧客參與度與品牌能見度。",
+    "en": "Starbucks plans to test new food menu items in 2027, which may influence future product offerings in North America stores [1].",
+    "zh": "星巴克計畫於2027年測試新食品菜單，這可能影響北美門市未來的產品供應 [1]。",
     "headlines": [
-     2,
-     5,
-     14,
-     16,
-     25
+     1
     ],
     "bmc": [
-     "value_propositions",
-     "customer_relationships"
+     "value_propositions"
     ],
     "major": false,
     "pestel": [
-     "social"
+     "technological"
     ],
-    "infer_en": "Strong product marketing may help sustain the transaction growth observed in North America.",
-    "infer_zh": "強勁的產品行銷可能有助於維持North America觀察到的交易量成長。"
-   },
-   {
-    "en": "Ongoing unionization efforts in North America may increase labor costs and complicate operational management.",
-    "zh": "North America持續的工會化運動可能會增加勞動力成本並使營運管理更加複雜。",
-    "headlines": [
-     27,
-     30
-    ],
-    "bmc": [
-     "key_activities",
-     "cost_structure"
-    ],
-    "major": true,
-    "pestel": [
-     "legal",
-     "social"
-    ],
-    "infer_en": "Increased labor-related expenses could further pressure the operating margins of North America stores.",
-    "infer_zh": "勞動力相關支出的增加可能會進一步壓縮North America門市的營業利潤率。"
-   },
-   {
-    "en": "Multiple class action lawsuits regarding advertising and hiring practices present potential legal and financial risks.",
-    "zh": "多項關於廣告與招聘行為的集體訴訟帶來了潛在的法律與財務風險。",
-    "headlines": [
-     8,
-     19,
-     29
-    ],
-    "bmc": [
-     "cost_structure",
-     "key_activities"
-    ],
-    "major": false,
-    "pestel": [
-     "legal"
-    ],
-    "infer_en": "Legal settlements or damages may negatively impact the financial recovery of North America operations.",
-    "infer_zh": "法律和解或賠償金可能會對North America業務的財務復甦產生負面影響。"
-   },
-   {
-    "en": "Strategic expansion continues with new store openings, even as some locations close.",
-    "zh": "儘管部分門市關閉，策略性擴張仍在持續，並有新店開設。",
-    "headlines": [
-     3,
-     20,
-     26
-    ],
-    "bmc": [
-     "channels",
-     "key_resources"
-    ],
-    "major": true,
-    "pestel": [
-     "economic"
-    ],
-    "infer_en": "Continued capital investment in new sites might delay the stabilization of operating margins in North America.",
-    "infer_zh": "對新據點持續的資本投入可能會延遲North America營業利潤率的穩定。"
+    "infer_en": "Testing new menu items could potentially impact future North America store profitability by altering cost structures or driving transaction volume.",
+    "infer_zh": "測試新菜單項目可能會透過改變成本結構或推動交易量，進而影響北美門市未來的獲利能力。"
    }
   ]
  },
