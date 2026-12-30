@@ -1,0 +1,247 @@
+{
+ "run": "2026-12-30 16:05 UTC",
+ "date": "2026-12-31",
+ "stale": false,
+ "headlines": [
+  {
+   "title": "Starbucks wants you to stay for lunch, and the coffee chain is cooking up a big plan to make it happen",
+   "url": "https://www.lehighvalleylive.com/entertainment/2026/12/beloved-coffee-chain-plans-major-food-menu-expansion-in-2027.html",
+   "domain": "lehighvalleylive.com",
+   "date": "20261230",
+   "tags": [
+    "strategy"
+   ]
+  },
+  {
+   "title": "Starbucks wants Americans to spend more on food. Here what changing in 2027",
+   "url": "https://americanbazaaronline.com/2026/12/30/starbucks-wants-americans-to-spend-more-on-food-495665/",
+   "domain": "americanbazaaronline.com",
+   "date": "20261230",
+   "tags": [
+    "menu"
+   ]
+  },
+  {
+   "title": "☕ Cappuccino Market Hits New High | Major Giants Starbucks, JDE",
+   "url": "https://www.openpr.com/news/4726112/cappuccino-market-hits-new-high-major-giants-starbucks-jde",
+   "domain": "openpr.com",
+   "date": "20261230",
+   "tags": []
+  },
+  {
+   "title": "Are Starbucks, Tim Hortons open on New Year Day?",
+   "url": "https://www.insideottawavalley.com/news/new-years-hours-tim-hortons-starbucks-ontario/article_6a80ea1d-5a3d-51d0-9048-12efb5439e69.html",
+   "domain": "insideottawavalley.com",
+   "date": "20261230",
+   "tags": []
+  },
+  {
+   "title": "Starbucks reveals plans for new food menu items in 2027",
+   "url": "https://www.aol.com/articles/starbucks-teases-pizza-inspired-bites-014851000.html",
+   "domain": "aol.com",
+   "date": "20261230",
+   "tags": [
+    "menu",
+    "strategy"
+   ]
+  },
+  {
+   "title": "Repeated Queens Starbucks thief cuffed after 100 arrests",
+   "url": "https://www.amny.com/news/queens-starbucks-thief-cuffed-100-arrests/",
+   "domain": "amny.com",
+   "date": "20261230",
+   "tags": []
+  },
+  {
+   "title": "Starbucks reveals plans for 2027 menu changes: Pizza-inspired bites, thicker bacon, new cookies",
+   "url": "https://abcnews.com/GMA/Food/starbucks-reveals-plans-2027-menu-pizza-inspired-bites/story?id=139249043",
+   "domain": "abcnews.com",
+   "date": "20261230",
+   "tags": [
+    "menu",
+    "strategy"
+   ]
+  },
+  {
+   "title": "Starbucks planning new food items in a bid to boost afternoon sales",
+   "url": "https://www.nbcconnecticut.com/entertainment/the-scene/starbucks-planning-new-food-items-bid-boost-afternoon-sales/3809489/",
+   "domain": "nbcconnecticut.com",
+   "date": "20261230",
+   "tags": [
+    "earnings",
+    "menu",
+    "strategy"
+   ]
+  },
+  {
+   "title": "Exclusive | Neighbors hail bust of NYC accused serial Starbucks shoplifter, pray for long lock-up -- but grinning ex-con has other plans",
+   "url": "https://nypost.com/2026/12/29/us-news/neighbors-hail-bust-of-nycs-accused-serial-starbucks-shoplifter-pray-for-long-lock-up-but-grinning-ex-con-has-other-plans/",
+   "domain": "nypost.com",
+   "date": "20261229",
+   "tags": [
+    "strategy"
+   ]
+  },
+  {
+   "title": "Starbucks Tests New Food Lineup to Lift Afternoon Sales",
+   "url": "https://www.newser.com/story/402449/starbucks-tests-new-food-lineup-to-lift-afternoon-sales.html",
+   "domain": "newser.com",
+   "date": "20261229",
+   "tags": [
+    "earnings",
+    "menu"
+   ]
+  },
+  {
+   "title": "Astonishing Crime Stat Revealed After NYPD Nabs Brazen Starbucks Repeat Offender",
+   "url": "https://redstate.com/sister-toldjah/2026/12/29/nypd-nabs-starbucks-repeat-offender-n2211023",
+   "domain": "redstate.com",
+   "date": "20261229",
+   "tags": []
+  },
+  {
+   "title": "Exclusive | NYC serial Starbucks shoplifter busted after making mockery of system: cops, sources",
+   "url": "https://nypost.com/2026/12/29/us-news/nycs-serial-starbucks-shoplifter-busted-after-making-mockery-of-system-cops-sources/",
+   "domain": "nypost.com",
+   "date": "20261229",
+   "tags": []
+  },
+  {
+   "title": "Starbucks to test new food menu items in 2027",
+   "url": "https://www.cnbc.com/2026/12/29/starbucks-2027-food-menu-tests.html",
+   "domain": "cnbc.com",
+   "date": "20261229",
+   "tags": [
+    "menu"
+   ]
+  },
+  {
+   "title": "New York Serial Starbucks Thief Strikes a Fourth Time and Still Nobody Stops Him – RedState",
+   "url": "https://redstate.com/wardclark/2026/12/27/new-yorks-serial-starbucks-thief-keeps-coming-back-because-nobody-stops-him-n2210951",
+   "domain": "redstate.com",
+   "date": "20261228",
+   "tags": [
+    "labor"
+   ]
+  },
+  {
+   "title": "Are Starbucks, Tim Hortons open on Christmas and Boxing Day?",
+   "url": "https://www.orangeville.com/news/christmas-hours-tim-hortons-starbucks-ontario/article_ead0d399-9966-53a8-a51a-76e363bdedca.html",
+   "domain": "orangeville.com",
+   "date": "20261227",
+   "tags": []
+  }
+ ],
+ "tags": [
+  {
+   "tag": "earnings",
+   "count": 2,
+   "share": 0.133,
+   "base": 0.047,
+   "bmc": [
+    "revenue_streams"
+   ],
+   "pestel": "E"
+  },
+  {
+   "tag": "closures",
+   "count": 0,
+   "share": 0.0,
+   "base": 0.076,
+   "bmc": [
+    "cost_structure",
+    "key_resources"
+   ],
+   "pestel": "E"
+  },
+  {
+   "tag": "labor",
+   "count": 1,
+   "share": 0.067,
+   "base": 0.235,
+   "bmc": [
+    "key_resources",
+    "cost_structure"
+   ],
+   "pestel": "S"
+  },
+  {
+   "tag": "menu",
+   "count": 6,
+   "share": 0.4,
+   "base": 0.288,
+   "bmc": [
+    "value_propositions"
+   ],
+   "pestel": "S"
+  },
+  {
+   "tag": "digital",
+   "count": 0,
+   "share": 0.0,
+   "base": 0.046,
+   "bmc": [
+    "channels",
+    "customer_relationships"
+   ],
+   "pestel": "T"
+  },
+  {
+   "tag": "intl",
+   "count": 0,
+   "share": 0.0,
+   "base": 0.0,
+   "bmc": [
+    "key_partners"
+   ],
+   "pestel": "P"
+  },
+  {
+   "tag": "strategy",
+   "count": 5,
+   "share": 0.333,
+   "base": 0.095,
+   "bmc": [
+    "key_activities"
+   ],
+   "pestel": ""
+  }
+ ],
+ "ai": {
+  "stance": "supports",
+  "summary_en": "Recent reports support the strategy to improve North America margins by expanding food offerings to drive afternoon traffic and increase average ticket size.",
+  "summary_zh": "近期報導支持透過擴大食品供應以提升北美下午時段客流量及客單價，進而改善利潤率的策略。",
+  "points": [
+   {
+    "en": "Starbucks is introducing new food items in 2027 to specifically target afternoon sales growth in North America.",
+    "zh": "星巴克計畫於2027年推出新食品，旨在針對北美市場提升下午時段的銷售額。",
+    "headlines": [
+     1,
+     2,
+     5,
+     7,
+     8,
+     10,
+     13
+    ],
+    "bmc": [
+     "value_propositions",
+     "revenue_streams"
+    ],
+    "major": false,
+    "pestel": [
+     "economic"
+    ],
+    "infer_en": "Expanding the food menu could help recover North America operating margins by increasing the average transaction value.",
+    "infer_zh": "擴大食品菜單可能透過提高平均客單價，協助恢復北美地區的營業利潤率。"
+   }
+  ]
+ },
+ "check": [],
+ "model": "gemini-3.1-flash-lite",
+ "run_tw": "2026-12-31 00:05",
+ "period": [
+  "2026-12-24",
+  "2026-12-31"
+ ]
+}

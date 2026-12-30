@@ -252,5 +252,16 @@
   "source": "GDELT",
   "done": "2026-12-29 16:32 UTC",
   "by": "backup"
+ },
+ {
+  "date": "2026-12-31",
+  "n": 15,
+  "stance": "supports",
+  "summary_en": "Recent reports support the strategy to improve North America margins by expanding food offerings to drive afternoon traffic and increase average ticket size.",
+  "summary_zh": "近期報導支持透過擴大食品供應以提升北美下午時段客流量及客單價，進而改善利潤率的策略。",
+  "top": "menu",
+  "source": "GDELT",
+  "done": "2026-12-30 16:05 UTC",
+  "by": "backup"
  }
 ]
