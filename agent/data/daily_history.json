@@ -263,5 +263,16 @@
   "source": "GDELT",
   "done": "2026-12-30 16:05 UTC",
   "by": "backup"
+ },
+ {
+  "date": "2027-01-01",
+  "n": 18,
+  "stance": "supports",
+  "summary_en": "Recent reports indicate Starbucks is actively expanding its food menu for 2027 to drive afternoon sales and increase customer spending in North America. These strategic initiatives align with the company's ongoing efforts to improve profitability and operational performance following recent sales growth.",
+  "summary_zh": "近期報導顯示，星巴克正積極擴展 2027 年食品菜單，旨在提升北美下午時段的銷售額與顧客消費。這些策略性舉措與公司在銷售成長後，持續致力於改善獲利能力與營運表現的目標相符。",
+  "top": "menu",
+  "source": "GDELT",
+  "done": "2026-12-31 16:25 UTC",
+  "by": "backup"
  }
 ]

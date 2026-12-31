@@ -1,16 +1,49 @@
 {
- "run": "2026-12-30 16:05 UTC",
- "date": "2026-12-31",
+ "run": "2026-12-31 16:24 UTC",
+ "date": "2027-01-01",
  "stale": false,
  "headlines": [
   {
-   "title": "Starbucks wants you to stay for lunch, and the coffee chain is cooking up a big plan to make it happen",
-   "url": "https://www.lehighvalleylive.com/entertainment/2026/12/beloved-coffee-chain-plans-major-food-menu-expansion-in-2027.html",
-   "domain": "lehighvalleylive.com",
+   "title": "Starbucks thefts: Jondell Harley allegedly stole from Queens store 7 times",
+   "url": "https://abc7ny.com/post/starbucks-thefts-jondell-harley-allegedly-stole-queens-store-7-times/20210732/",
+   "domain": "abc7ny.com",
+   "date": "20261231",
+   "tags": []
+  },
+  {
+   "title": "Serial NYC Starbucks thief awaiting arraignment after brief stint in hospital",
+   "url": "https://nypost.com/2026/12/30/us-news/serial-nyc-starbucks-thief-awaiting-arraignment-after-brief-stint-in-hospital/",
+   "domain": "nypost.com",
    "date": "20261230",
-   "tags": [
-    "strategy"
-   ]
+   "tags": []
+  },
+  {
+   "title": "Police Arrest Starbucks Thief After He Was Arrested and Released 100 Times",
+   "url": "https://wcbm.com/national-headline/police-arrest-starbucks-thief-after-he-was-arrested-and-released-100-times/",
+   "domain": "wcbm.com",
+   "date": "20261230",
+   "tags": []
+  },
+  {
+   "title": "Starbucks is full of surprises | Columnists | napavalleyregister. com",
+   "url": "https://napavalleyregister.com/opinion/column/kevin-courtney-napa-starbucks/article_bbdf047b-8f30-4493-85f7-7ac047bc2e2f.html",
+   "domain": "napavalleyregister.com",
+   "date": "20261230",
+   "tags": []
+  },
+  {
+   "title": "Are Starbucks, Tim Hortons open on New Year Day?",
+   "url": "https://www.yorkregion.com/news/new-years-hours-tim-hortons-starbucks-ontario/article_ab900696-868e-5a7f-98ad-ed701f37231d.html",
+   "domain": "yorkregion.com",
+   "date": "20261230",
+   "tags": []
+  },
+  {
+   "title": "The Best Breakfast Orders At McDonald, Starbucks & More If You Have High Cholesterol",
+   "url": "https://www.aol.com/articles/best-breakfast-orders-mcdonald-starbucks-130000000.html",
+   "domain": "aol.com",
+   "date": "20261230",
+   "tags": []
   },
   {
    "title": "Starbucks wants Americans to spend more on food. Here what changing in 2027",
@@ -22,16 +55,18 @@
    ]
   },
   {
+   "title": "Starbucks wants you to stay for lunch, and the coffee chain is cooking up a big plan to make it happen",
+   "url": "https://www.nj.com/food/2026/12/beloved-coffee-chain-plans-major-food-menu-expansion-in-2027.html",
+   "domain": "nj.com",
+   "date": "20261230",
+   "tags": [
+    "strategy"
+   ]
+  },
+  {
    "title": "☕ Cappuccino Market Hits New High | Major Giants Starbucks, JDE",
    "url": "https://www.openpr.com/news/4726112/cappuccino-market-hits-new-high-major-giants-starbucks-jde",
    "domain": "openpr.com",
-   "date": "20261230",
-   "tags": []
-  },
-  {
-   "title": "Are Starbucks, Tim Hortons open on New Year Day?",
-   "url": "https://www.insideottawavalley.com/news/new-years-hours-tim-hortons-starbucks-ontario/article_6a80ea1d-5a3d-51d0-9048-12efb5439e69.html",
-   "domain": "insideottawavalley.com",
    "date": "20261230",
    "tags": []
   },
@@ -114,29 +149,13 @@
    "tags": [
     "menu"
    ]
-  },
-  {
-   "title": "New York Serial Starbucks Thief Strikes a Fourth Time and Still Nobody Stops Him – RedState",
-   "url": "https://redstate.com/wardclark/2026/12/27/new-yorks-serial-starbucks-thief-keeps-coming-back-because-nobody-stops-him-n2210951",
-   "domain": "redstate.com",
-   "date": "20261228",
-   "tags": [
-    "labor"
-   ]
-  },
-  {
-   "title": "Are Starbucks, Tim Hortons open on Christmas and Boxing Day?",
-   "url": "https://www.orangeville.com/news/christmas-hours-tim-hortons-starbucks-ontario/article_ead0d399-9966-53a8-a51a-76e363bdedca.html",
-   "domain": "orangeville.com",
-   "date": "20261227",
-   "tags": []
   }
  ],
  "tags": [
   {
    "tag": "earnings",
    "count": 2,
-   "share": 0.133,
+   "share": 0.111,
    "base": 0.047,
    "bmc": [
     "revenue_streams"
@@ -156,8 +175,8 @@
   },
   {
    "tag": "labor",
-   "count": 1,
-   "share": 0.067,
+   "count": 0,
+   "share": 0.0,
    "base": 0.235,
    "bmc": [
     "key_resources",
@@ -168,7 +187,7 @@
   {
    "tag": "menu",
    "count": 6,
-   "share": 0.4,
+   "share": 0.333,
    "base": 0.288,
    "bmc": [
     "value_propositions"
@@ -199,7 +218,7 @@
   {
    "tag": "strategy",
    "count": 5,
-   "share": 0.333,
+   "share": 0.278,
    "base": 0.095,
    "bmc": [
     "key_activities"
@@ -209,20 +228,20 @@
  ],
  "ai": {
   "stance": "supports",
-  "summary_en": "Recent reports support the strategy to improve North America margins by expanding food offerings to drive afternoon traffic and increase average ticket size.",
-  "summary_zh": "近期報導支持透過擴大食品供應以提升北美下午時段客流量及客單價，進而改善利潤率的策略。",
+  "summary_en": "Recent reports indicate Starbucks is actively expanding its food menu for 2027 to drive afternoon sales and increase customer spending in North America. These strategic initiatives align with the company's ongoing efforts to improve profitability and operational performance following recent sales growth.",
+  "summary_zh": "近期報導顯示，星巴克正積極擴展 2027 年食品菜單，旨在提升北美下午時段的銷售額與顧客消費。這些策略性舉措與公司在銷售成長後，持續致力於改善獲利能力與營運表現的目標相符。",
   "points": [
    {
-    "en": "Starbucks is introducing new food items in 2027 to specifically target afternoon sales growth in North America.",
-    "zh": "星巴克計畫於2027年推出新食品，旨在針對北美市場提升下午時段的銷售額。",
+    "en": "Starbucks is launching new food items in 2027 to increase afternoon sales and boost average ticket size in North America.",
+    "zh": "星巴克將於 2027 年推出新食品，旨在提升北美下午時段的銷售額並增加平均客單價。",
     "headlines": [
-     1,
-     2,
-     5,
      7,
      8,
      10,
-     13
+     12,
+     13,
+     15,
+     18
     ],
     "bmc": [
      "value_propositions",
@@ -232,8 +251,8 @@
     "pestel": [
      "economic"
     ],
-    "infer_en": "Expanding the food menu could help recover North America operating margins by increasing the average transaction value.",
-    "infer_zh": "擴大食品菜單可能透過提高平均客單價，協助恢復北美地區的營業利潤率。"
+    "infer_en": "The introduction of new food options could help improve North America operating margins by driving higher-margin food sales during off-peak hours.",
+    "infer_zh": "引入新食品選項可能透過提升離峰時段的高毛利食品銷售，進而改善北美地區的營業利益率。"
    }
   ]
  },
