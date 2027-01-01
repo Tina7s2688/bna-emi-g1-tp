@@ -274,5 +274,16 @@
   "source": "GDELT",
   "done": "2026-12-31 16:25 UTC",
   "by": "backup"
+ },
+ {
+  "date": "2027-01-02",
+  "n": 30,
+  "stance": "supports",
+  "summary_en": "Starbucks is actively pursuing growth in North America by expanding its food menu and targeting afternoon traffic to improve financial performance.",
+  "summary_zh": "星巴克正積極透過擴大食品菜單與鎖定下午時段客群，以提升其在North America的財務表現。",
+  "top": "menu",
+  "source": "Google News RSS",
+  "done": "2027-01-01 16:45 UTC",
+  "by": "backup"
  }
 ]
