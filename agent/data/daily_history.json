@@ -285,5 +285,16 @@
   "source": "Google News RSS",
   "done": "2027-01-01 16:45 UTC",
   "by": "backup"
+ },
+ {
+  "date": "2027-01-03",
+  "n": 30,
+  "stance": "supports",
+  "summary_en": "Recent reports suggest Starbucks is aggressively expanding its food menu to drive afternoon traffic and revenue growth in North America, aligning with efforts to recover margins despite ongoing legal and competitive pressures.",
+  "summary_zh": "近期報導顯示星巴克正積極擴展食品菜單，以推動北美下午時段的客流量與營收成長，此舉旨在應對法律與競爭壓力，並改善獲利能力。",
+  "top": "menu",
+  "source": "Google News RSS",
+  "done": "2027-01-02 17:27 UTC",
+  "by": "backup"
  }
 ]

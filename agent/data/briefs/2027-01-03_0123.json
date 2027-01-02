@@ -1,0 +1,435 @@
+{
+ "run": "2027-01-02 17:23 UTC",
+ "date": "2027-01-03",
+ "stale": false,
+ "headlines": [
+  {
+   "title": "Starbucks debuts 5 new Bearista cups for the holiday season",
+   "url": "https://news.google.com/rss/articles/CBMi7w5BVV95cUxOUm1NTnFrR19iY2JfMU9ucjZhWnQxMVBwbmpJRXd6MmIwRHdfNWliOFlYdEdpTTN3a2FJYXRpZ3doWERlRUo0YmpjUUNQVzZPdDJ1SXBkaUU3d2FXa2lPWS1zRk1JcjZ3WW4yRmViMjBSY05sMmxIWTJUSWpJTllWOVY1LWg5eVlXMzBLVG9lNGdjbU5LQ09pYkhrUWp0R29WNURqRGtOMDdTWTEwZGFfN2FNczNGVmU1bFVOckQ5WjhBZHJ4RlJSQWFrdEhkc19fX083bU5rSDlwV29od0QxenBHdkxpLXlDMzN3bmNDTmxXNEVWNWpiN1d3VDZyTmhEbnFrZ01neGdDQWRuWjdSa0tYcW9TVGdldUNFT09mUlJfYnhqNFNOR0lxQXljdGVRdjVGWmtHRVVrUXVIVFZrdDdWVFJOLWo1cDFRX0REanRMZlZwU2JFcEV3RGJNXzI5OHh2bFZNZnJmN0FoeTlub2hkdTg3STJSbnlWVTRRaUFueVp5cVlhUldCQWw2MnBuUHJqQmtaLVRJaUVhMzRSTnJSN094VkFJLVBaREctZHFrM01ibGozM1ZSZ0lXQWwtRzY5dEV1X3hTTFRBWTktZlZUMjdmTktMZURlTWsxeW5kSnEwZVJlNFVKYUlsMURIRUhweDJ5N0tjME8yajVkNElVdU1OaWs2OF9mOXFyeXJYX09VYTNvTTZSb0lKLVVFYlJXSF9vODg5WHNyNF9ROHJlSmhaeUNkZXd2dk0yTVdOLUk5WjBwajc3N3ZGb29wbzhBY2VuRXhFQzhRSTh4TDdhaU5CSDMxZlB5cXIyTTludGJsOHBqUmpTbndTcE9nU1JocFlDTjVORWNfSDV0TFV0eGlxTEFJb0s5UHRuX0w5cFp1RHhPNHZ0OURLaC1ONUpqbldDNVYwVlJucjlGVDZ5X09sazc1dmFxeWNqa2g0TkJfUGEwM3NiX0x4RjRoeXBhdkFhbmI5aFBkZVNlbk1MS3pzR1o0b0RrSHk4S3BTYnA5QlNsVzY5MjVaSVlpN2dsbldRMkJPeXk5VzNTVkx2dVp4bWhpUS1uQS1Wa3hkQ1VWNU9DWUNFSWR6V2huSU85aThQYnNLYmFITWtNLWFjZXpBQmJOTmxEX2ZLc1E3OGlzbWJ0NlIzUDF2NDIxRVllWjN2Y2xNZXlUMUtXNk9CcVJfbjU5Wkt3N0Rad21HSGNLNVE2T1hDSklvMWFQcGlYT0pVdFFaNGc0TG1kVmFZZjZ3aUJzZ05GZ2xMQUFqc1BOUG5ma0NRT3lvVWcxTXhyaVhpRzRjWUhfOTJSUHkxc295ZUxmaklnQ3I1bG1TMG9oZGZpaUlCbndGbW5QaVpVcTdSdjRGb1ZrS0EyZWc3YS11RDBJSWtHdHVaSDNrbFVmNHpheGVaNmxwbDZMN3lIUV9HaDI3Rnp6UG9HbmluVjFkWWtSMndaOFlSR0dmVTBjZzR2WFNsSWd2QkFjelN3QUNMS3I1cU5uem51ei1jcWw4aFBIcTZwRDhNX1BzU21IMW0zaU1TQ0thaG1xSVdNZnVxSUV1d2NLcFdWRVFhM3lOZVQtYmEyZ3ByREV4QS02Tk9pTW9oX1hITWM0ZURQWVZzdVZSRUdSbXMwMlRlYU1mbHBzWGRoRWpCWEFCQWVMUXA2SFRNbHpGUlpIano5a0M0QnNOVzB1LUc5S1BITnBxYVJtdkliUW5uOWhDcXNPUV9jQ2lPT01iaWM5THJmSHM4d2ZrRjd5WmgyUWhuaW0wS1BSQWphZW4wZFJfVmVqeC1LaUEtWVhLdmQyM05qQlFaWm1PZmhMOVdOYThyVUlOV0VXRFdkUTNlWkxXTGJpMnBlcU4wbWpoMmx0S1paUm1IVFlwaEhzb1RHaWZhdmVleV85VVNyVzFlZzFDX2R6QkN4RjZxdGV1WHQwSkw5SmNFUUdSX25VOHlDWDBkaTBIcXc4U0NsRlVWVW1FQXJ1SVNRRl95bUFEelI0TG5tMVJ0ZEZVZkkwbjdDdDYyM1VDaGFvSERRZTVyMDd5UHBGNmxia1RCMHdhQXd3QndaVkpKR2hROXZqUlJxaU16UDlTdElQVWtrdEtxQm9WSUU0Tmo1S1VMQTkwSGo4MzVjUWdNX1pHOXJybng5RjlLQ1ZUTE1WWTgxSXdHLUh4ZV9yUzU1a0ZHSEZlMzJJTFYyZDVUakV5aFhOYjRaQ19fZm9adXJ1Ym1sbnZDYWVWc19MSkE0WFhyTGp0ajJLWm9yRE5BQmZrM3ZUM3RENVdHeFV6TllGaURLMmN0TEVwa3c2UGRwTi1SY1Y5ZEZTbHQySzlLVjVjVmd5M2ZNQ0EtX2IzS2F5aHFqSFNXc1Jkdl9FNUlqSzVYa2I1Y0ptOG1VdjEwNkZBUDZQdFNpMnM5YXlfY3RiRDZOMlVSbnhWNnYxVVpjZHJNcnFPX3hzNlg5bmZXVGJpT3Q0Nzlsd2lpLU00c3VuVDFwOERKcW93aEpPV21Rc1dqUXozZUZTRU9Bdkt0ejRFSVYzMHVn?oc=5",
+   "domain": "abc7.com",
+   "date": "20270102",
+   "tags": [
+    "menu"
+   ],
+   "via": "Google News RSS"
+  },
+  {
+   "title": "Starbucks Refreshers false advertising lawsuit escapes dismissal",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPYXd6Z0QtRUtvNUNSUjQ1emR1VGJwNHhQM1JxaFl1dWJUcXNoN3ZJT0htb0R3S1JpX2dtcl80ZW9ER29yUjNzUDNoRlhtZFZ6ZkVjeldNNEdmank2Y2pMNVhuRG9PVTFoNGxtX0c4X2Y4cUVuSC14NnBja0w3WHFVM2U3U3c2aV9jUFdfRkVVeGNNdGdhWWo3ZWZZeElvTmxHcEZFNWpsa3RrTjJQQVdjdERXbE5lbTJ2LUtmMEd6TmVadnFIdzk4Um5sVm1lUnhqc0E?oc=5",
+   "domain": "topclassactions.com",
+   "date": "20270101",
+   "tags": [
+    "menu"
+   ],
+   "via": "Google News RSS"
+  },
+  {
+   "title": "Starbucks makes a surprising move beyond coffee in 2027",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPM3lURnV3TUhsZjBQWmVBLWl0bzJwSFlNVmJMdElDc3lWQkh6Zl9vSkVDUzE3YU1mWGRuVm55OG82cHQ0aVpxWVRsMVlVOGZZcFBSTWYxQUR2Q2JzdFJIWFl3YTBQdkhUQ3ZTbVh1SWRMZ2hrc0NialJad1oyOHdMUDNBZHNEdw?oc=5",
+   "domain": "thestreet.com",
+   "date": "20270101",
+   "tags": [],
+   "via": "Google News RSS"
+  },
+  {
+   "title": "Starbucks Bulk Coffee Bean Class Action Settlement",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOR0NicXFwd0Z1cU5ickU0SFZqWldKUUs4bUVtazhGRDZnbG5SOE1XOFd6UTMydWYyQnk2TzdPT1pwQ2FlT21UcVVYYjNlNHpSUUEzNUtHaWFTVUVPNjN1aXQxOTU3bk1BeFZBdzdNeUowdnEzdzBHR3BjRnZyQVh5UGxDR2lSTDlWY0RPX2NOVW1vWUdjcXNhSDh3US1POUR4UkZuN3dfN1d0Vjg1bFB1WVdB?oc=5",
+   "domain": "topclassactions.com",
+   "date": "20270101",
+   "tags": [],
+   "via": "Google News RSS"
+  },
+  {
+   "title": "Starbucks thefts: Jondell Harley allegedly stole from Queens store 7 times",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQVVYcUdCUkJ0UkwxaE42bHdrR282bjBQdTZXcDFNc2xDVDdfd3Q1VnAxejBKcDVEZ1JwTF80ck1ISEthSG5hUFVCc1hVa05MZ2hqMkdYTjhNSzhacEpGNzBSQUdKUG1kejluR2VYRFo5UGFrdzhiUWU3VTFvNnBVWDJVLWRwZnNBa0RYZi1KR0RKYmhwTmx3czV2V25PaGQxb09TaNIBqgFBVV95cUxQenlFeXh3LWJ1cDFLT25USjRyWFdxZUpDdXZkVWkyNWlmTzl5SVJqYzEySFlNLWlFc2dhN0lXR1lsUVhSMWpaVXQxSGtmc3ZoZmhXSHU0bFYxT19wT0ZOMEY5R01fakFrTDRLZ0hrd0tHMXV2M19ZUFZ6RjFVLXFFWFMtTFV0WTdrb1JTZXQzR19IajNjQnduWFlzaUMwQWJLb0hGblBvbHRaQQ?oc=5",
+   "domain": "abc7ny.com",
+   "date": "20261231",
+   "tags": [],
+   "via": "Google News RSS"
+  },
+  {
+   "title": "Starbucks Has Big Plans For Its Food Menu In 2027—Including Some Unexpected Snacks",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNSjJYbUJpX0FtaExjX2t3cjBJU1lxVVd4TUhWVUNoQllqWVB1YVpmS2ZZeHhxb3FRZjkzM2tkRXlMYlJRUWhQRHEwQUZESHVaYUxabEtMX3cySDFZZ1NZYzRXTnNCT2RiOW5GSmNBZ19xd1JXd3AtZF80blV1bUEycEFsVU5wcDZtUnNsUWFzWQ?oc=5",
+   "domain": "delish.com",
+   "date": "20261231",
+   "tags": [
+    "menu",
+    "strategy"
+   ],
+   "via": "Google News RSS"
+  },
+  {
+   "title": "Man accused of stealing from Queens Starbucks 7 times could face life in prison",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORW83UDhadERiVEZ2OHZUTE1uMkZxNlBqX1VodWVjdFZiVm9SZHRCY0ZINmlCa2hla1dnNnlqYzljR1ZLQjlwcEY3b3FSNkhuQzRlNU9kb1h2VWExSzN3NTQzZ3J2cUNfMENqTXF3Sklsc1ctYzhyQ0l1VndIRXR1X3A5RlJXRkVORlZEcFFVRXNmRzN6MHVrcEQwcnRsWXk2eFA2ZjVtYmpfUQ?oc=5",
+   "domain": "gothamist.com",
+   "date": "20261231",
+   "tags": [],
+   "via": "Google News RSS"
+  },
+  {
+   "title": "Starbucks makes a New Year’s decision coffee drinkers will want to know",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMVVNYlFqRXYtZ0JfZXZOc1RZQzIyc1ZBR0NfZjVnakFjOGxzQmN3YTNJRk12em1taU1Pdy1iRVVRWkU2TmF5R0xwc0xJRmlmS1FQVWprV180UE5QUktmcUV5VUhZTmltYVdrMFdQT1d4YVhoQmo5N1ptejROZlBCbU82S0ZzZ2JMcTVlLV9TYjI2TnE2NHZ1QlJwLW03Zw?oc=5",
+   "domain": "thestreet.com",
+   "date": "20261231",
+   "tags": [
+    "menu"
+   ],
+   "via": "Google News RSS"
+  },
+  {
+   "title": "Serial NYC Starbucks thief finally locked up after brazen one-man crime spree",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPYzgzWnpUX0FjejNLWVVmSVRfdmZRYm5nVTlEb2V2NXJ1dEh2Q05NOW4tVWlQX2pUX3ZKcjlmV1pkVThvT1Vad1RuRnlfem56VTJ3bGtMbHVnblVZbUVNX0tHc1NzWlc1NzBoeWtSYTN3MlQzX0VsSXFOVFpxeVJsUlFvVTQ4ckRXQS1DZFRuNWtjNFBBMFBLZG9ONGhtSVN5YW5YeWlHb1AxLUgzNXVjQ3JlTVdtQ00?oc=5",
+   "domain": "nypost.com",
+   "date": "20261231",
+   "tags": [],
+   "via": "Google News RSS"
+  },
+  {
+   "title": "Starbucks releases new summer'Bearista' cup, new drinks",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOYmFWWm1CVEJGMkVoU1VNSlFWOFRJa193VVRvZmdERkt6ZW1HOUpYOE02VlB5S2NNMzAzNU5MVFRQM1ZkZFpWMnBnWGJxdWdCZTR2VWw1eTY5R3FLZEFRWHd0QUU0ZDBZUkllOVpjTnVEUkNKRHdvMWJycEtJVzJOUjI0WENJMGdXaWUycGhXQ25Fdks1Q2VoNVRRZ2VLeEVoMUHSAacBQVVfeXFMTVBxeE9VYmtWUjBNTGktMklwZ2dzQndQZTBOZGNMTUZTbkwtemJwY28wWUdJTmlHQnBkbDVIdEVzVUtacEVSODVxZ2FOSXpTaHJiTjRac1RSbnZlX2Q5M1U5RzlnRmxsOHlmWHlWVF9KS044Rjg3MzRRNE50VHdMMUtjWlQ3dGVhVGVUZXVjOHp5YWZCQU4xS0huVGFvN0F6anM3UTJkQVk?oc=5",
+   "domain": "abcnews.com",
+   "date": "20261231",
+   "tags": [
+    "menu"
+   ],
+   "via": "Google News RSS"
+  },
+  {
+   "title": "Long Island City Starbucks hit by alleged serial thief 7 times, prosecutors say",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOV0FXaXRxSnlEWVVvdDA0bndJc1R6N1V2QmZfQjNjOEJhTkZCOTUyWldVdFNkVnpSel9Dc1pSaHBGcXdyR3BFRFdQX1pXRlNmVDkxb2VUNWU5Nmk1SndKcWpGZ0FxdU9xYzVTLUVuNnhLWmZvZWdNSGRlaHVucjc1c1JUeTJFOExYZjh5WlA1Tnp6LVRwVVAwcXFVb2sxcWI4U2dDUy1LT3MxWk0?oc=5",
+   "domain": "abc7ny.com",
+   "date": "20261231",
+   "tags": [],
+   "via": "Google News RSS"
+  },
+  {
+   "title": "Will Dunkin, Starbucks be open on New Year's Eve?",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPQjU1TGlzR3dCZEVsMS1PdHN6cjhuWnN1NWNQd2hlRUdXZ0NxYzZzV3JaaHpTekVjSVo0ZkRVMTZoWkJlUTdRWmZwRk94MzEzNGlOdWpWaWpFM0dTTXJ1SVhaM3o5RGVaVFdZTzMwbzR5SC1DNjZIZDVLNUxQTzlHZHZ6V1lVMDJmNjZBUW1JOWRQWHdBMmVhOWJ5OW9kOWxaQXl5MjBHSXFOVWtCeC1GMzd0bm9QUUJmN29sOVA0cmVHUlRGMnc?oc=5",
+   "domain": "telegram.com",
+   "date": "20261231",
+   "tags": [],
+   "via": "Google News RSS"
+  },
+  {
+   "title": "Starbucks reveals plans for 2027 menu changes:'Pizza-inspired bites,' thicker bacon, new cookies",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOeTFfRzY4WXQ4c0NkdXVNVWFpYzJmaVRpaE5BM3FZOUp5SkNHVFp3UHVocmR4R3ZrV0Nfbk5XSHkzcEliVnZ4ZnRRaklQYk9jVmRJNXk4NzQxb2g0TWplTU5hMFktRDhlR0dOZks2TE1XQk0xOWhZcFlsR0RRU1BDcjBpVS1WY1dEdmpqLW1iaTZhWUQweWkxUmIzcVpUTFducE9nUtIBqgFBVV95cUxNc1RFR015YjdrRy10ZzZ3ekFwN3FLTy1qRy15dXkySkNKWlNISnZWVTZRNl92THpuaE1JVGZGNUVKOFFSeDBmVnNxWjNDVHUyeGkwZndVMXQyTXViNzJCMGFNOVhiY1A1UC1CZEEzNHktMV9RbHk5YjBXMF9sY3V5Z3A2dW0yanlnTGxmenZZMUgteklQTnZ0a09teE5EclhSQmZES3Y3U1hPQQ?oc=5",
+   "domain": "abcnews.com",
+   "date": "20261230",
+   "tags": [
+    "menu",
+    "strategy"
+   ],
+   "via": "Google News RSS"
+  },
+  {
+   "title": "What Are Starbucks' New Year's Hours for 2027?",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE96VERpSktWUE9qNzdHTFBnX3NRRy1mNjVNTy1MMmRRR0NPYW9RUkJHN0ZDUVNQNlZCQ1BTdUJLMnMtemJqbnhJMkJSWXM3VVBTc2hodDItaTlob0M4VDlaU09oUk0?oc=5",
+   "domain": "parade.com",
+   "date": "20261230",
+   "tags": [],
+   "via": "Google News RSS"
+  },
+  {
+   "title": "Starbucks Does 65% of Its Business Before Noon. Here's How It Plans to Get Afternoon Customers.",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPT3dXYWg4UEpzOGlwWEplWlRFb0JCLUI0UzBRMlpMSGh6dWhnMUxlajIxNFkyQ25RVk1FNl9CZUJFcDNJNG40eEJMZGdETDlBd05uVFdkLVJVdUV6blpwRzBGUjJXVlAyRlZBeHI1VjA5TnhlQzBYNzRndDFZNi1RWDI4dVNLMHRDclJIQ3cyb051dW9tMHFBTzFLblZRSjRyNGxZZ0ZoUzA5cy1ySlNsYUZzdk9sT05XZkZIa2hndVBLS09TaEhtblJjeE9nM0k?oc=5",
+   "domain": "entrepreneur.com",
+   "date": "20261230",
+   "tags": [
+    "strategy"
+   ],
+   "via": "Google News RSS"
+  },
+  {
+   "title": "Starbucks’ Big Move in 2027 Has Nothing to Do With Coffee",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNVHlKWEwwS1lrTjY2WFNtYlh0S1pXRnVoLWI0NFlMSTlSXzdWY05Bd1JjVVpldU9paWVGVzhRS1JkRTR2ZkNkV2FLcTlCYThHdVU3VFQxQ3ZUTndvM1ZvSUctdEVRamJKQjBuS01WWjdMaGQ4MnhGbjFQWTAxMGVxMy1Ud2pISDdUb0VpV2R5Rmo0NDZ6NjdPRk14STlKOW8?oc=5",
+   "domain": "inc.com",
+   "date": "20261230",
+   "tags": [],
+   "via": "Google News RSS"
+  },
+  {
+   "title": "Starbucks Holiday Drinks 2026: The Full Menu List",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE44ZE5ZVU84elNTb2RvOUprVFN1Qk5OZlc5U2VLU2ZaVVRYN2tLWGVvVFhVWkVhS1FNOXdOdmliTFBZYjFrWHBuYkhTUEdZMURQOUpRWlFiTkNnaFB4U0plejJJUzl1NXJjM2c?oc=5",
+   "domain": "adigitalboom.com",
+   "date": "20261230",
+   "tags": [
+    "menu"
+   ],
+   "via": "Google News RSS"
+  },
+  {
+   "title": "Starbucks reveals new food items coming in 2027",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUXZ3Y21kd3htNTZpUGFMZ01NNzF4Q2xiTW5rbVBYMjJnZ3ljZE4ta1M2b1o4X0FaU0x2TC1BMjUzdDdyNHJ4NktjN19uOHZBZTR6TnFseTZERFdlbUkxNlFjUVJOUG9GQ05YQnlJd29FQW1wRG5hbmRDck42NVptUHBwYW1NTkNRelAySkE2Y3gxWWRVMmNNWlo2a3VFQVE2bHVKQzdLak_SAbwBQVVfeXFMUEk3VWNHcEFXNHgtWXlFRDF2SGhWcTJDOENEdTluZFNjRHRBNnR6N2JDWjRINjNEXzhieExXUmRBQmtQdXRoYlhPS0ExR25CQVdqSDNkMHJtUlhxcGhuSTRpaFVldzJSOUFXVzAzMUhwQWJVZnVTSktvUmtXQmN4djY3OGdfLU1zMGM1ODdOa2hWMVV2UFhOWEVYNjhHbmxKLWhjZFNuLVE1a2tLZ01VTHNpUTFobU15VmtuWkU?oc=5",
+   "domain": "kiro7.com",
+   "date": "20261230",
+   "tags": [
+    "menu"
+   ],
+   "via": "Google News RSS"
+  },
+  {
+   "title": "New Medina Starbucks expected to be completed in April",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNT0NXX0kyN2hxWVVwS0Znek1KWmY3bEhEQ2M0Z1V2RlBIOXFWRXEwdDJkY2Q0RGQyM2ZQYjJRVlVxWmFEcS00MHBabTJhazYzNjdtTElRbHFGVExqSURPZmR5cHV6UjlidjdHMUVUSVhQbUp3dnVsVV9CclUyMjNsU3U1MmdYWThFeWl2UWZzdnM5SmxxeHB2S1VB?oc=5",
+   "domain": "medina-gazette.com",
+   "date": "20261230",
+   "tags": [],
+   "via": "Google News RSS"
+  },
+  {
+   "title": "Starbucks Owners Need Time: $100,000 Once Fell To $18,000",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMTFfM21MMndVbDVwWDQzM0FFNWczNG5BbGQ0R0F2Zk5BS2k2dXdNYlJ2V1dBcmZycVZXSkI3eHlYcDRPc2lzZmgxaVBWMFdJNGRsNEdTcDdMdGdrak1sY1JrOTQ3UG82UXlkdURhY1J3eGNtcHZ1S3p4UEh6aXhkNnIxTzl3SUdEcWpXQ0dqMm1LVDBfS1FLdkVsVEJ3V2U1aDVqSTU4bGpnRUVfenh0WHFuZ0YwQQ?oc=5",
+   "domain": "trefis.com",
+   "date": "20261230",
+   "tags": [],
+   "via": "Google News RSS"
+  },
+  {
+   "title": "Starbucks sees three ways to grow food sales",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPYlE0NklnVzRsZHRUajhWZXN1RmJJVmRBdk1BUU85bmxENnczNDhKaG5VYXpCbFBqYXdvZk5lM3M5cFV5NWFqSmpOVDE5VWFmSWtuSGtqUDZhYlZYa3NXbThXc0tmUFVJUDctMjhuMklHY3cxZVlIZy1tWEl3ZW5QNHd4UXNRNFFTU0tyR1RxR3FrNFZv?oc=5",
+   "domain": "bakingbusiness.com",
+   "date": "20261230",
+   "tags": [
+    "earnings",
+    "menu"
+   ],
+   "via": "Google News RSS"
+  },
+  {
+   "title": "Starbucks Looks to Grow its $6 Billion Food Business (Video)",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPeklnTS1CZko1d01mRTgxb2JER3poYkVuYWt2ay1sM0lBa08wM1lpaHFMcmhXZ0xPdmR2Mjd2YWJXYkdXVEwtTlJUWmx4UndvbnFJY0tuMGpLS1RtM3o4a3c3dmthQXZ5d3hWcy14b0VQMlNkQ0xlZFFwSWxvNWQxUGxIOA?oc=5",
+   "domain": "heraldonline.com",
+   "date": "20261230",
+   "tags": [
+    "menu"
+   ],
+   "via": "Google News RSS"
+  },
+  {
+   "title": "Starbucks Looks to Grow its $6 Billion Food Business",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQNlpQaXFBeHRFU1o0QWVWUVQ4RGFaaFdUQUJuYkJ2cDRxZXA1U2xTTlBBckpJV1FNR0trR2xNbWVlR1VrUzdFN2RtUHRCODRDZjFfVkF4NEdDc3FlMVZvbUhhc1pGU3FKR0lyTHRsREdscTZjbW9SdlJtZ3k0cjNyM3l3?oc=5",
+   "domain": "cheddar.com",
+   "date": "20261230",
+   "tags": [
+    "menu"
+   ],
+   "via": "Google News RSS"
+  },
+  {
+   "title": "Starbucks bets on better food to boost sales",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE10NGpNUHVaV1k3VW5RZl9NQlZUOUZiLTc5ZHpnM0h2bXd6N1AydnRfeUc3U3RGeFdabi00dnZNU0NWU3NTVWxjdkFDeHJVb1Z0dFdHWnozcVI0VDJ6ZWZJTU9yTkU5aUZieWN6QjdZSnN0R2prS2Nr?oc=5",
+   "domain": "sjvsun.com",
+   "date": "20261230",
+   "tags": [
+    "earnings",
+    "menu"
+   ],
+   "via": "Google News RSS"
+  },
+  {
+   "title": "Starbucks plans massive menu overhaul",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNb1laSmZPWkUwNkdoVGhlTzFRRF8wZFFRUEhlU2psT1VIRGdyYXdjN2d6TWw2cHlQcFg2dWJISHNsWTd0MDlDckh4cFBPb0dNNGlfTFlHeDRNMEJpM1ZoNV9BNkJQM3V6bjBfRWJqMFZRTkJqQW81QkZYMUhZNTFkOHNHYm0za3Fra1ZLRzNZWHFjV0Q4cXF6UmJWNnhFZ0NfcGo2VUMtV3VmWFNOcXEwbDVtSnh2cGZTRVRteEdn?oc=5",
+   "domain": "thestreet.com",
+   "date": "20261230",
+   "tags": [
+    "menu",
+    "strategy"
+   ],
+   "via": "Google News RSS"
+  },
+  {
+   "title": "Pizza Bites Could Be Coming To Starbucks In 2027: What We Know About The New Menu",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAxVmh4ZHI3YnNrVG9DSVAwal9xUElXLURPTklDRVZTclFVTHY4QWJoLTI2akpzUXJqQ1FSV2lIVkVGRlZvdTl3VFhhU1FMT3ZWRVBCYWcwQmpCRi1IUng4aXlR?oc=5",
+   "domain": "sporked.com",
+   "date": "20261230",
+   "tags": [
+    "menu"
+   ],
+   "via": "Google News RSS"
+  },
+  {
+   "title": "Starbucks Does 65% of Its Business Before Noon. Here’s How It Plans to Get Afternoon Customers.",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbGo4bjNHVXZiUVJ6bEwxeHV2RkxOanFOblNxZ2tpVFlPODRZTjdLUUtENFdud05USndOaU9WS1B6TUdPVEctcDk5QUR4RllSU0VpTktvaXJhWTE3STZvTURNd3hqdnJ1dE9md2tILVhkYVBfNkVfNHVlVW8tLUwwS0xsNzhfdFRqcU5zMnhRSjEtLWl5YThqS01xNk8?oc=5",
+   "domain": "finance.yahoo.com",
+   "date": "20261230",
+   "tags": [
+    "strategy"
+   ],
+   "via": "Google News RSS"
+  },
+  {
+   "title": "Starbucks wants Americans to spend more on food. Here’s what’s changing in 2027",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSk9yN1hJVVlIRl9LQWV3MF9KWDFuY3JuamFwVWMxSTk2a05KMDB1TFlhb0swN2NGMWxUVXU0U2gtRHZENzdrb3VUWks0QURqd3czUnZpS00wdWNLSlZZOURzZ2VjTGQtUlYtQjNPWndwZFNrN2N3TlVCenhzNDhLRGVEMnVzeDhCckxMTTU0alEweFBjMlpJR2hPVk01LThy?oc=5",
+   "domain": "americanbazaaronline.com",
+   "date": "20261230",
+   "tags": [
+    "menu"
+   ],
+   "via": "Google News RSS"
+  },
+  {
+   "title": "Not Starbucks, Not Dunkin' — This Beloved Booming Coffee Chain Opened Over 500 Locations In Just One Year",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOaGdnVi1mMWpzQy1Qc1NLZ0NodnFINm9pN1BxZkNrWVoxWUlLeklTLWJyVFg4R2o2N0llUlBEdnIxeVJxVklrZUxtLVZqc1pKbDI1UnZlWkJ2YVVwd21BVDJ3OEpvTC1pWXZ6NUZsY1ZWRm84OFZpcVBfVkJlLXItaU5ucEtaa0ZITUMw?oc=5",
+   "domain": "tastingtable.com",
+   "date": "20261230",
+   "tags": [],
+   "via": "Google News RSS"
+  },
+  {
+   "title": "Starbucks to test new menu items in 2027",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdE42MzlXejF0MWRVRTN1UkVXbVB1ZWFMV01pZVpEaUFYSUpKVGs1MlB4LU9ya0JfcGdZOS1lb1E0VXdpNUxGd2VJWmEzcmkyMmlCWkJhN0hQUFJLSW1EWUc1UDBUeTFpR1ZueFc4SnprblloUUZFLWV5cTkzRFlhWXJWVHNUVkhxNnhOMWtxbWtOdDVpdXc4dWk1Y3NwSkN3OGZma0pXckpNYlZvbk1kdzI5TFdWUQ?oc=5",
+   "domain": "kxly.com",
+   "date": "20261230",
+   "tags": [
+    "menu"
+   ],
+   "via": "Google News RSS"
+  }
+ ],
+ "tags": [
+  {
+   "tag": "earnings",
+   "count": 2,
+   "share": 0.067,
+   "base": 0.047,
+   "bmc": [
+    "revenue_streams"
+   ],
+   "pestel": "E"
+  },
+  {
+   "tag": "closures",
+   "count": 0,
+   "share": 0.0,
+   "base": 0.076,
+   "bmc": [
+    "cost_structure",
+    "key_resources"
+   ],
+   "pestel": "E"
+  },
+  {
+   "tag": "labor",
+   "count": 0,
+   "share": 0.0,
+   "base": 0.235,
+   "bmc": [
+    "key_resources",
+    "cost_structure"
+   ],
+   "pestel": "S"
+  },
+  {
+   "tag": "menu",
+   "count": 16,
+   "share": 0.533,
+   "base": 0.288,
+   "bmc": [
+    "value_propositions"
+   ],
+   "pestel": "S"
+  },
+  {
+   "tag": "digital",
+   "count": 0,
+   "share": 0.0,
+   "base": 0.046,
+   "bmc": [
+    "channels",
+    "customer_relationships"
+   ],
+   "pestel": "T"
+  },
+  {
+   "tag": "intl",
+   "count": 0,
+   "share": 0.0,
+   "base": 0.0,
+   "bmc": [
+    "key_partners"
+   ],
+   "pestel": "P"
+  },
+  {
+   "tag": "strategy",
+   "count": 5,
+   "share": 0.167,
+   "base": 0.095,
+   "bmc": [
+    "key_activities"
+   ],
+   "pestel": ""
+  }
+ ],
+ "ai": {
+  "stance": "supports",
+  "summary_en": "Recent reports suggest Starbucks is aggressively expanding its food menu to drive afternoon traffic and revenue growth in North America, aligning with efforts to recover margins despite ongoing legal and competitive pressures.",
+  "summary_zh": "近期報導顯示星巴克正積極擴展食品菜單，以推動北美下午時段的客流量與營收成長，此舉旨在應對法律與競爭壓力，並改善獲利能力。",
+  "points": [
+   {
+    "en": "Starbucks is prioritizing food menu expansion to capture afternoon sales and grow its $6 billion food business in North America.",
+    "zh": "星巴克正優先擴展食品菜單，以爭取北美下午時段的銷售額並擴大其60億美元的食品業務。",
+    "headlines": [
+     13,
+     15,
+     22,
+     23,
+     24,
+     27,
+     28
+    ],
+    "bmc": [
+     "value_propositions",
+     "revenue_streams"
+    ],
+    "major": false,
+    "pestel": [
+     "economic"
+    ],
+    "infer_en": "The focus on food could potentially improve North America operating margins by increasing the average transaction value.",
+    "infer_zh": "專注於食品業務可能透過提高平均客單價，進而改善北美地區的營業利益率。"
+   },
+   {
+    "en": "Ongoing class action lawsuits regarding advertising and product settlements may impact legal costs and brand perception in North America.",
+    "zh": "針對廣告與產品的和解訴訟可能會影響北美地區的法律成本與品牌形象。",
+    "headlines": [
+     2,
+     4
+    ],
+    "bmc": [
+     "customer_relationships",
+     "cost_structure"
+    ],
+    "major": false,
+    "pestel": [
+     "legal"
+    ],
+    "infer_en": "These legal challenges could continue to weigh on North America operating margins in the near term.",
+    "infer_zh": "這些法律挑戰可能會在短期內持續對北美地區的營業利益率造成壓力。"
+   },
+   {
+    "en": "Increased competition from other coffee chains suggests a challenging environment for maintaining market share in North America.",
+    "zh": "來自其他咖啡連鎖店的競爭加劇，顯示在北美維持市占率面臨挑戰。",
+    "headlines": [
+     29
+    ],
+    "bmc": [
+     "customer_segments",
+     "value_propositions"
+    ],
+    "major": false,
+    "pestel": [
+     "economic"
+    ],
+    "infer_en": "Heightened competition might force Starbucks to increase marketing or promotional spending, potentially impacting North America profitability.",
+    "infer_zh": "競爭加劇可能迫使星巴克增加行銷或促銷支出，進而影響北美地區的獲利能力。"
+   }
+  ]
+ },
+ "check": [],
+ "model": "gemini-3.1-flash-lite",
+ "run_tw": "2027-01-03 01:23",
+ "period": [
+  "2026-12-27",
+  "2027-01-03"
+ ]
+}
